@@ -573,14 +573,12 @@ nav a:hover {
     transition: 0.2s;
 }
 
-/* Hover */
 .rating-stars label:hover,
 .rating-stars label:hover~label {
     color: #E6A817;
     transform: scale(1.15);
 }
 
-/* Selected rating */
 .rating-stars input:checked~label {
     color: #E6A817;
 }
