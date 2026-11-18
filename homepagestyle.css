@@ -1,0 +1,732 @@
+:root {
+    --deep-blue: #123B50;
+    --ocean-teal: #287C85;
+    --sand: #E8C99B;
+    --cream: #F7F4EC;
+    --charcoal: #263238;
+    --muted-text: #68757A;
+    --soft-light: #DCE5E6;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--cream);
+    color: var(--charcoal);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+section {
+    padding: 80px 8%;
+}
+
+h2 {
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 15px;
+    color: var(--deep-blue);
+}
+
+section>p {
+    text-align: center;
+    color: var(--muted-text);
+    margin-bottom: 35px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background-color: #ffffff;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo a {
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: var(--deep-blue);
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--ocean-teal);
+}
+
+.account a {
+    background-color: var(--deep-blue);
+    color: white;
+    padding: 11px 22px;
+    border-radius: 25px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.account a:hover {
+    background-color: var(--ocean-teal);
+}
+
+.hero {
+    min-height: 620px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background:
+        linear-gradient(rgba(16, 39, 53, 0.55),
+            rgba(16, 39, 53, 0.55)),
+        url("images/hero.jpg") center/cover no-repeat;
+    color: white;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    color: #f1f1f1;
+}
+
+.btn {
+    display: inline-block;
+    background-color: var(--deep-blue);
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: var(--ocean-teal);
+    transform: translateY(-3px);
+}
+
+.search-bar {
+    display: flex;
+    background-color: white;
+    padding: 8px;
+    border-radius: 40px;
+    margin-top: 35px;
+    max-width: 550px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.search-bar input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 12px 18px;
+    border-radius: 30px;
+    font-size: 14px;
+}
+
+.search-bar button {
+    border-radius: 30px;
+}
+
+.budget-filter {
+    max-width: 650px;
+    margin: 25px auto 0;
+    padding: 25px;
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 18px;
+    color: var(--charcoal);
+}
+
+.budget-filter h3 {
+    color: var(--deep-blue);
+    font-size: 21px;
+    margin-bottom: 5px;
+}
+
+.budget-filter p {
+    color: var(--muted-text);
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.budget-options {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.budget-option {
+    flex: 1 1 150px;
+    cursor: pointer;
+}
+
+.budget-option input {
+    display: none;
+}
+
+.budget-option span {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 15px 10px;
+    border: 1px solid var(--soft-light);
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.budget-option strong {
+    color: var(--deep-blue);
+    font-size: 14px;
+}
+
+.budget-option small {
+    color: var(--muted-text);
+    font-size: 12px;
+}
+
+.budget-option input:checked+span {
+    border: 2px solid var(--ocean-teal);
+    background-color: #EAF3F2;
+}
+
+.budget-option:hover span {
+    border-color: var(--ocean-teal);
+}
+
+.budget-btn {
+    width: 100%;
+    margin-top: 20px;
+    padding: 13px;
+    background-color: var(--deep-blue);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.budget-btn:hover {
+    background-color: var(--ocean-teal);
+    transform: translateY(-3px);
+
+}
+
+.destinations {
+    text-align: center;
+}
+
+.destination-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.destination-card {
+    flex: 1 1 280px;
+    max-width: 350px;
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: left;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+    transition: 0.3s;
+}
+
+.destination-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+}
+
+.destination-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.destination-card h3 {
+    padding: 15px 18px 5px;
+    font-size: 20px;
+}
+
+.destination-card p {
+    padding: 0 18px;
+    color: var(--muted-text);
+}
+
+.destination-card a {
+    display: inline-block;
+    margin: 15px 18px 20px;
+    color: var(--ocean-teal);
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.destination-card a:hover {
+    color: var(--deep-blue);
+}
+
+.travel-style {
+    background-color: var(--cream);
+    text-align: center;
+}
+
+.style-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 35px;
+}
+
+.style-card {
+    flex: 1 1 200px;
+    max-width: 250px;
+    padding: 30px 15px;
+    background-color: white;
+    border-radius: 15px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.style-card:hover {
+    background-color: var(--deep-blue);
+    color: white;
+    transform: translateY(-5px);
+}
+
+.style-card span {
+    font-size: 35px;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.style-card h3 {
+    font-size: 16px;
+}
+
+.experiences {
+    text-align: center;
+}
+
+.experience-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.experience-card {
+    flex: 1 1 280px;
+    max-width: 350px;
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: left;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+    transition: 0.3s;
+}
+
+.experience-card:hover {
+    transform: translateY(-6px);
+}
+
+.experience-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.experience-card h3 {
+    padding: 15px 18px 5px;
+}
+
+.experience-card p {
+    padding: 0 18px 20px;
+    color: var(--muted-text);
+}
+
+.guides {
+    background-color: var(--cream);
+}
+
+.guide-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.guide-container h2 {
+    width: 100%;
+}
+
+.guide-card {
+    flex: 1 1 250px;
+    max-width: 320px;
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    padding-bottom: 20px;
+    transition: 0.3s;
+}
+
+.guide-card:hover {
+    transform: translateY(-6px);
+}
+
+.guide-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.guide-card h3 {
+    padding: 15px;
+    font-size: 18px;
+}
+
+.guide-card a {
+    margin-left: 15px;
+    color: var(--ocean-teal);
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.chooseUs {
+    text-align: center;
+}
+
+.benefits {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.benefit {
+    flex: 1 1 220px;
+    max-width: 270px;
+    padding: 30px 20px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: 0.3s;
+}
+
+.benefit:hover {
+    transform: translateY(-5px);
+}
+
+.benefit h3 {
+    color: var(--deep-blue);
+    margin-bottom: 12px;
+}
+
+.benefit p {
+    color: var(--muted-text);
+    font-size: 14px;
+}
+
+.reviews {
+    background-color: var(--cream);
+    text-align: center;
+}
+
+.review-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.review-card {
+    flex: 1 1 250px;
+    max-width: 330px;
+    background-color: white;
+    padding: 30px 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    text-align: left;
+}
+
+.review-card h3 {
+    margin-bottom: 8px;
+    color: var(--deep-blue);
+}
+
+.review-card p {
+    color: var(--muted-text);
+    font-size: 14px;
+}
+
+.review-card .stars {
+    color: #E6A817;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.add-review {
+    max-width: 650px;
+    margin: 60px auto 0;
+    padding: 35px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.07);
+}
+
+.add-review h2 {
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.add-review>p {
+    color: var(--muted-text);
+    margin-bottom: 20px;
+}
+
+.add-review form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.add-review input[type="text"],
+.add-review textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid var(--sand);
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+.add-review input:focus,
+.add-review textarea:focus {
+    border-color: var(--ocean-teal);
+}
+
+.add-review textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.add-review label {
+    font-weight: 600;
+}
+
+.rating-stars {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+    gap: 8px;
+}
+
+.rating-stars input {
+    display: none;
+}
+
+.rating-stars label {
+    font-size: 35px;
+    color: #ccc;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* Hover */
+.rating-stars label:hover,
+.rating-stars label:hover~label {
+    color: #E6A817;
+    transform: scale(1.15);
+}
+
+/* Selected rating */
+.rating-stars input:checked~label {
+    color: #E6A817;
+}
+
+.add-review button {
+    padding: 14px;
+    background-color: var(--deep-blue);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.add-review button:hover {
+    background-color: var(--ocean-teal);
+}
+
+#reviewMessage {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+footer {
+    background-color: var(--deep-blue);
+    color: white;
+    padding: 60px 8% 20px;
+}
+
+.footer-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.footer-about {
+    flex: 1 1 200px;
+}
+
+.footer-about h2 {
+    color: white;
+    text-align: left;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.footer-about p {
+    color: var(--soft-light);
+}
+
+.footer-links {
+    flex: 1 1 130px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-links h3 {
+    margin-bottom: 8px;
+    color: var(--sand);
+    font-size: 17px;
+}
+
+.footer-links a {
+    color: var(--soft-light);
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: white;
+    padding-left: 5px;
+}
+
+.copyright {
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    margin-top: 45px;
+    padding-top: 20px;
+    text-align: center;
+    color: var(--soft-light);
+    font-size: 13px;
+}
+
+@media (max-width: 1000px) {
+
+    header {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+}
+
+@media (max-width: 720px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul {
+        justify-content: center;
+    }
+
+    .hero {
+        min-height: 500px;
+        padding: 50px 5%;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    section {
+        padding: 55px 5%;
+    }
+
+    .search-bar {
+        flex-direction: column;
+        border-radius: 15px;
+        gap: 8px;
+    }
+
+    .search-bar button {
+        padding: 12px;
+    }
+
+    .add-review {
+        padding: 25px 18px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+    }
+}
