@@ -39,37 +39,38 @@
                 <button type="button" class="btn" id="searchBtn">Search</button>
             </div>
 
+
             <div class="budget-filter">
-                <h3>What's Your Travel Budget?</h3>
-                <p>Find destinations that match your budget</p>
-                <div class="budget-options">
-                    <label class="budget-option">
-                        <input type="radio" name="budget" value="low">
-                        <span>
-                            <strong>Budget Friendly</strong>
-                            <small>Under $500</small>
-                        </span>
-                    </label>
-                    <label class="budget-option">
-                        <input type="radio" name="budget" value="medium">
-                        <span>
-                            <strong>Moderate</strong>
-                            <small>$500-$1500</small>
-                        </span>
-                    </label>
-                    <label class="budget-option">
-                        <input type="radio" name="budget" value="high">
-                        <span>
-                            <strong>Luxury</strong>
-                            <small>Above $1500</small>
-                        </span>
-                    </label>
+
+                <div class="budget-heading">
+                    <h3>What's Your Travel Budget?</h3>
+                    <p>Enter your budget and discover the travel style that suits you.</p>
                 </div>
+
+                <div class="budget-input">
+                    <label for="budgetAmount">Your Total Budget</label>
+
+                    <div class="input-wrapper">
+                        <span>$</span>
+                        <input type="number" id="budgetAmount" placeholder="Enter your budget" min="0">
+                    </div>
+                </div>
+
+                <div id="budgetResult" class="budget-result">
+                    <span class="result-icon">✦</span>
+                    <div>
+                        <strong>Your Budget Category</strong>
+                        <p>Your category will appear here.</p>
+                    </div>
+                </div>
+
                 <button type="button" class="budget-btn" id="budgetBtn">
-                    Find My Destination
+                    Find My Destination →
                 </button>
+
             </div>
         </div>
+      
     </section>
     <section id="destinations" class="destinations">
         <h2>Popular Destinations</h2>
