@@ -630,7 +630,11 @@ nav a:hover {
     transform: scale(1.15);
 }
 
+<<<<<<< HEAD
 .rating-stars input:checked ~ label {
+=======
+.rating-stars input:checked~label {
+>>>>>>> 00a2a8ec72cec574632103f855cdafd26ab9c39b
     color: #E6A817;
 }
 
@@ -815,6 +819,7 @@ footer {
         flex-direction: column;
     }
 }
+<<<<<<< HEAD
 
 @media (max-width: 720px) {
     body {
@@ -965,3 +970,5 @@ footer {
         font-size: 22px;
     }
 }
+=======
+>>>>>>> 00a2a8ec72cec574632103f855cdafd26ab9c39b
