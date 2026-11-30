@@ -32,7 +32,7 @@ section {
 }
 
 h2 {
-    font-size: 32px;
+    font-size: 45px;
     text-align: center;
     margin-bottom: 15px;
     color: var(--deep-blue);
@@ -42,6 +42,7 @@ section>p {
     text-align: center;
     color: var(--muted-text);
     margin-bottom: 35px;
+    font-size: 20px;
 }
 
 header {
@@ -116,7 +117,7 @@ nav a:hover {
 }
 
 .hero p {
-    font-size: 18px;
+    font-size: 20px;
     margin-bottom: 30px;
     color: #f1f1f1;
 }
@@ -128,7 +129,7 @@ nav a:hover {
     border: none;
     padding: 14px 28px;
     border-radius: 30px;
-    font-size: 15px;
+    font-size: 20px;
     cursor: pointer;
     transition: 0.3s;
 }
@@ -155,7 +156,7 @@ nav a:hover {
     outline: none;
     padding: 12px 18px;
     border-radius: 30px;
-    font-size: 14px;
+    font-size: 18px;
 }
 
 .search-bar button {
@@ -173,13 +174,13 @@ nav a:hover {
 
 .budget-filter h3 {
     color: var(--deep-blue);
-    font-size: 21px;
+    font-size: 25px;
     margin-bottom: 5px;
 }
 
 .budget-filter p {
     color: var(--muted-text);
-    font-size: 14px;
+    font-size: 18px;
     margin-bottom: 20px;
 }
 
@@ -211,12 +212,12 @@ nav a:hover {
 
 .budget-option strong {
     color: var(--deep-blue);
-    font-size: 14px;
+    font-size: 18px;
 }
 
 .budget-option small {
     color: var(--muted-text);
-    font-size: 12px;
+    font-size: 15px;
 }
 
 .budget-option input:checked+span {
@@ -236,7 +237,7 @@ nav a:hover {
     color: white;
     border: none;
     border-radius: 25px;
-    font-size: 15px;
+    font-size: 20px;
     cursor: pointer;
     transition: 0.3s;
 }
