@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Language Dictionary | Travel Planner</title>
+
+    <link rel="stylesheet" href="general.css">
+    <link rel="stylesheet" href="language-dictionary.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap"
+        rel="stylesheet">
+
+    <script src="language-dictionary.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <a href="homepage.html"><img src="images\TripFolioGo Travel Logo (1).png" alt="TripFolioGo Logo"></a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="homepage.html">Home</a></li>
+                <li><a href="#destinations">Explore Destinations</a></li>
+                <li><a href="#experiences">Experiences</a></li>
+                <li><a href="#guides">Travel Guides</a></li>
+                <li><a href="language-dictionary.html">Language Dictionaries</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="account">
+            <a href="login.html">Login</a>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="language-hero">
+
+            <div class="hero-content">
+
+                <span class="hero-label">YOUR PASSPORT TO NEW WORDS</span>
+
+                <h1>
+                    Speak the Language.<br>
+                    <span>Explore the World.</span>
+                </h1>
+
+                <p>
+                    A little language goes a long way!
+                    Discover useful words, everyday expressions,
+                    and travel phrases to make every journey easier.
+                </p>
+
+                <a href="#languages" class="hero-button">
+                    Explore Languages ↓
+                </a>
+
+            </div>
+
+            <div class="hero-decoration">
+                <div class="floating-card card-one">Bonjour! 🇫🇷</div>
+                <div class="floating-card card-two">Ciao! 🇮🇹</div>
+                <div class="floating-card card-three">Hola! 🇪🇸</div>
+                <div class="globe">🌍</div>
+                <div class="hero-stamp">TRAVEL<br>LEARN<br>EXPLORE</div>
+            </div>
+
+        </section>
+
+
+        <section class="language-intro" id="languages">
+
+            <span class="section-label">DISCOVER & LEARN</span>
+
+            <h2>Choose Your Language</h2>
+
+            <p>
+                Select a language to discover the essential vocabulary
+                you need when visiting a new country.
+            </p>
+
+        </section>
+
+
+        <section class="language-container">
+
+            <div class="language-grid" id="languageGrid">
+                <!-- Language cards are created using JavaScript -->
+            </div>
+
+        </section>
+
+
+        <section class="dictionary-section" id="dictionarySection">
+
+            <div class="dictionary-top">
+
+                <button class="back-button" id="backButton">
+                    ← All Languages
+                </button>
+
+                <div class="selected-language" id="selectedLanguage">
+                </div>
+
+            </div>
+
+
+            <div class="dictionary-heading">
+
+                <span class="section-label">YOUR MINI TRAVEL GUIDE</span>
+
+                <h2 id="dictionaryTitle"></h2>
+
+                <p id="dictionaryDescription"></p>
+
+            </div>
+
+
+            <div class="dictionary-search">
+
+                <span>⌕</span>
+
+                <input type="text" id="phraseSearch" placeholder="Search a word or phrase...">
+
+                <button id="clearSearch">Clear</button>
+
+            </div>
+
+
+            <div class="category-container" id="categoryContainer">
+            </div>
+
+
+            <div class="phrase-grid" id="phraseGrid">
+            </div>
+
+            <p class="no-results" id="noResults">
+                No matching phrases found. Try another word!
+            </p>
+
+
+            <div class="dictionary-tip">
+                <span>💡</span>
+                <div>
+                    <strong>Travel Tip</strong>
+                    <p>
+                        Learning even a few local expressions can help
+                        you connect with people and enjoy your trip more.
+                    </p>
+                </div>
+            </div>
+
+        </section>
+
+
+        <section class="language-bottom">
+
+            <div>
+                <span class="section-label">READY FOR YOUR NEXT ADVENTURE?</span>
+                <h2>Every word opens a new door.</h2>
+                <p>Learn a little. Travel a lot. Make unforgettable memories.</p>
+            </div>
+
+            <span class="bottom-globe">🗺️</span>
+
+        </section>
+
+    </main>
+
+
+    <footer id="contact">
+        <div class="footer-content">
+
+            <div class="footer-about">
+                <img src="images\TripFolioGo Travel Logo (1).png" alt="TripFolioGo Logo" class="footer-logo">
+                <p>Explore the world, Create memories</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Explore</h3>
+                <a href="#destinations">Destinations</a>
+                <a href="#experiences">Experiences</a>
+                <a href="#guides">Travel Guides</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>About</h3>
+                <a href="#about">About Us</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Support</h3>
+                <a href="#">Contact Us</a>
+                <a href="#">FAQ</a> // also here we can do a page for FAQ
+            </div>
+
+            <div class="footer-links">
+                <h3>Legal</h3>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>© 2026 NAME. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>

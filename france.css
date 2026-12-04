@@ -1,15 +1,5 @@
 
-/* =========================================
-   FRANCE PAGE — TRAVEL PLANNER
-   Matching Italy's header and footer design
-========================================= */
-
-/* ---------- GOOGLE FONTS ---------- */
-
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700;800&family=Caveat:wght@400;500;600;700&display=swap');
-
-
-/* ---------- GLOBAL VARIABLES ---------- */
 
 :root {
     --paper: #f8eee2;
@@ -27,29 +17,39 @@
     --shadow: 0 12px 30px rgba(67, 38, 28, .08);
 }
 
+:root {
+    --deep-blue: #123B50;
+    --ocean-teal: #287C85;
+    --sand: #E8C99B;
+    --cream: #F7F4EC;
+    --charcoal: #263238;
+    --muted-text: #53666D;
+    --soft-light: #DCE5E6;
 
-/* ---------- RESET ---------- */
+    --glass: rgba(255, 255, 255, 0.65);
+    --glass-light: rgba(255, 255, 255, 0.48);
+    --glass-border: rgba(255, 255, 255, 0.75);
+    --glass-shadow: 0 8px 30px rgba(0, 35, 55, 0.15);
+}
+
 
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-}
-
-html {
+    font-family: 'Segoe UI', sans-serif;
     scroll-behavior: smooth;
 }
 
-body {
-    font-family: 'DM Sans', sans-serif;
-    background: var(--paper);
-    color: var(--ink);
-    line-height: 1.6;
+html {
+    min-height: 100%;
 }
 
-img {
-    max-width: 100%;
-    display: block;
+body {
+    min-height: 100vh;
+    background: var(--cream);
+    color: var(--charcoal);
+    line-height: 1.6;
 }
 
 a {
@@ -57,98 +57,100 @@ a {
     color: inherit;
 }
 
-button {
-    font-family: inherit;
+section {
+    padding: 80px 8%;
+    background: transparent;
 }
 
 
-/* =========================================
-   HEADER — SAME AS ITALY
-========================================= */
+h2 {
+    font-size: 42px;
+    text-align: center;
+    margin-bottom: 15px;
+    color: var(--deep-blue);
+    text-shadow: none;
+}
+
+section>p {
+    text-align: center;
+    color: var(--muted-text);
+    margin-bottom: 35px;
+    font-size: 19px;
+    text-shadow: none;
+}
+
 
 header {
-    width: 100%;
-    height: 82px;
-    padding: 0 clamp(22px, 5vw, 76px);
-
     display: flex;
-    align-items: center;
     justify-content: space-between;
+    align-items: center;
+    padding: 18px 7%;
+
+    background: rgba(255, 255, 255, 0.62);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    border-bottom: 1px solid var(--glass-border);
+    box-shadow: 0 4px 20px rgba(0, 30, 50, 0.12);
 
     position: sticky;
     top: 0;
     z-index: 1000;
-
-    background: rgba(248, 238, 226, .94);
-    backdrop-filter: blur(14px);
-
-    border-bottom: 1px solid var(--line);
 }
 
-.logo,
 .logo a {
-    font-family: 'Playfair Display', serif;
-    font-size: 22px;
-    font-weight: 800;
-    color: var(--red);
-    letter-spacing: -.5px;
+    font-size: 27px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: var(--deep-blue);
 }
 
-nav {
-    display: flex;
-    align-items: center;
-    gap: 5px;
+.logo img {
+    width: 150px;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
 
-    padding: 7px;
-    background: #efe0d1;
-    border: 1px solid #e2cdbc;
-    border-radius: 50px;
+
+.footer-logo {
+    width: 170px;
+    height: auto;
+    display: block;
+    margin-bottom: 15px;
+    object-fit: contain;
+}
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
 }
 
 nav a {
-    font-size: 11px;
-    font-weight: 700;
-    color: var(--muted);
-
-    padding: 10px 15px;
-    border-radius: 50px;
-
-    transition: .3s ease;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--deep-blue);
+    transition: 0.3s;
 }
 
-nav a:hover,
-nav a.active {
-    color: var(--red);
-    background: #fff8f0;
+nav a:hover {
+    color: var(--ocean-teal);
 }
 
-.login-btn,
-.login,
-header .login-btn {
-    border: 1px solid var(--red);
-    border-radius: 50px;
-
-    padding: 10px 22px;
-
-    color: var(--red);
-    font-size: 11px;
-    font-weight: 700;
-
-    background: transparent;
-    transition: .3s ease;
-}
-
-.login-btn:hover,
-.login:hover,
-header .login-btn:hover {
-    background: var(--red);
+.account a {
+    background: rgba(18, 59, 80, 0.9);
     color: white;
+    padding: 11px 23px;
+    border-radius: 25px;
+    font-size: 14px;
+    transition: 0.3s;
 }
 
+.account a:hover {
+    background: var(--ocean-teal);
+    transform: translateY(-3px);
+}
 
-/* =========================================
-   MAIN CONTENT
-========================================= */
 
 main {
     width: 100%;
@@ -183,10 +185,6 @@ section {
     line-height: 1.8;
 }
 
-
-/* =========================================
-   HERO SECTION
-========================================= */
 
 .hero {
     min-height: 590px;
@@ -386,10 +384,6 @@ section {
 }
 
 
-/* =========================================
-   BUTTONS
-========================================= */
-
 .btn,
 .primary-btn {
     display: inline-block;
@@ -450,9 +444,6 @@ section {
 }
 
 
-/* =========================================
-   HISTORICAL PLACES
-========================================= */
 
 .history-section {
     background: #fff8f0;
@@ -493,10 +484,6 @@ section {
 }
 
 
-/* =========================================
-   TRAVEL TIPS / INFORMATION
-========================================= */
-
 .info-grid,
 .tips-grid {
     display: grid;
@@ -529,9 +516,6 @@ section {
 }
 
 
-/* =========================================
-   WEATHER / BEST TIME
-========================================= */
 
 .weather-section {
     background: var(--paper2);
@@ -559,10 +543,6 @@ section {
 }
 
 
-/* =========================================
-   TRANSPORTATION
-========================================= */
-
 .transport-section {
     background: #fff8f0;
 }
@@ -588,80 +568,74 @@ section {
 }
 
 
-/* =========================================
-   FOOTER — SAME AS ITALY
-========================================= */
-
 footer {
-    background: #511724;
-    color: #f8eadd;
+    background: rgba(10, 45, 62, 0.88);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
 
-    padding: 35px clamp(22px, 5vw, 76px) 20px;
+    color: white;
+    padding: 60px 8% 20px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.25);
 }
 
 .footer-content {
     display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    gap: 40px;
     flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 35px;
 }
 
-.footer-brand h2,
-.footer-logo {
-    font-family: 'Playfair Display', serif;
-    font-size: 25px;
-    font-weight: 700;
-    color: #f8eadd;
-    margin-bottom: 10px;
+.footer-about {
+    flex: 1 1 200px;
 }
 
-.footer-brand p {
-    max-width: 330px;
-    color: #d8bda9;
-    font-size: 12px;
-    line-height: 1.8;
+.footer-about h2 {
+    color: white;
+    text-align: left;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+    text-shadow: none;
+}
+
+.footer-about p {
+    color: var(--soft-light);
+    font-size: 14px;
+    font-style: italic;
+}
+
+.footer-links {
+    flex: 1 1 130px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
 }
 
 .footer-links h3 {
-    font-family: 'Playfair Display', serif;
+    margin-bottom: 8px;
+    color: var(--sand);
     font-size: 17px;
-    color: #f8eadd;
-    margin-bottom: 13px;
 }
 
 .footer-links a {
-    display: block;
-    color: #d8bda9;
-    font-size: 12px;
-    margin-bottom: 9px;
-    transition: .3s ease;
+    color: var(--soft-light);
+    font-size: 14px;
+    transition: 0.3s;
 }
 
 .footer-links a:hover {
     color: white;
-    transform: translateX(3px);
+    padding-left: 5px;
 }
 
-.footer-bottom {
-    margin-top: 30px;
-    padding-top: 17px;
-
-    border-top: 1px solid rgba(248, 234, 221, .2);
-
-    display: flex;
-    justify-content: space-between;
-    gap: 15px;
-    flex-wrap: wrap;
-
-    color: #d8bda9;
-    font-size: 11px;
+.copyright {
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    margin-top: 45px;
+    padding-top: 20px;
+    text-align: center;
+    color: var(--soft-light);
+    font-size: 13px;
 }
-
-
-/* =========================================
-   RESPONSIVE DESIGN — TABLETS
-========================================= */
 
 @media (max-width: 900px) {
 
@@ -711,11 +685,6 @@ footer {
         grid-template-columns: repeat(2, 1fr);
     }
 }
-
-
-/* =========================================
-   RESPONSIVE DESIGN — MOBILE
-========================================= */
 
 @media (max-width: 650px) {
 

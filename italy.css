@@ -116,6 +116,22 @@ header nav ul li a:hover {
     font-weight: 700;
 }
 
+.logo img {
+    width: 150px;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+
+.footer-logo {
+    width: 170px;
+    height: auto;
+    display: block;
+    margin-bottom: 15px;
+    object-fit: contain;
+}
+
 
 .hero {
     min-height: 590px;
@@ -1005,63 +1021,72 @@ h2 {
 
 
 footer {
-    background: #511724;
-    color: #f8eadd;
-    padding: 35px clamp(22px, 5vw, 76px) 20px;
+    background: rgba(10, 45, 62, 0.88);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    color: white;
+    padding: 60px 8% 20px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.25);
 }
 
 .footer-content {
     display: flex;
-    align-items: flex-start;
-    justify-content: space-between;
-    gap: 28px;
     flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.footer-about {
+    flex: 1 1 200px;
 }
 
 .footer-about h2 {
-    font: 700 25px "Playfair Display", serif;
-    color: #edc49f;
-    margin-bottom: 8px;
+    color: white;
+    text-align: left;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+    text-shadow: none;
 }
 
 .footer-about p {
-    font: italic 15px "Playfair Display", serif;
-    color: #d9b6a4;
+    color: var(--soft-light);
+    font-size: 14px;
+    font-style: italic;
 }
 
 .footer-links {
+    flex: 1 1 130px;
     display: flex;
     flex-direction: column;
-    gap: 9px;
+    gap: 12px;
 }
 
 .footer-links h3 {
-    font: 600 15px "Playfair Display", serif;
-    color: #edc49f;
-    margin-bottom: 4px;
+    margin-bottom: 8px;
+    color: var(--sand);
+    font-size: 17px;
 }
 
 .footer-links a {
-    font-size: 11px;
-    color: #f8eadd;
-    transition: .2s;
+    color: var(--soft-light);
+    font-size: 14px;
+    transition: 0.3s;
 }
 
 .footer-links a:hover {
-    color: #edc49f;
+    color: white;
+    padding-left: 5px;
 }
 
 .copyright {
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    margin-top: 45px;
+    padding-top: 20px;
     text-align: center;
-    color: #c9a9a0;
-    font-size: 9px;
-    border-top: 1px solid #ffffff25;
-    padding-top: 16px;
-    margin-top: 20px;
-}
-
-.copyright p {
-    margin: 0;
+    color: var(--soft-light);
+    font-size: 13px;
 }
 
 

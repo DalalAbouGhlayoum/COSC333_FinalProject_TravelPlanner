@@ -116,7 +116,20 @@ nav a:hover {
     background: var(--ocean-teal);
     transform: translateY(-3px);
 }
+.logo img {
+    width: 150px;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
 
+.footer-logo {
+    width: 270px;
+    height: auto;
+    display: block;
+    margin-bottom: 15px;
+    object-fit: contain;
+}
 
 .hero {
     min-height: 650px;
@@ -688,6 +701,8 @@ footer {
 
 .footer-about p {
     color: var(--soft-light);
+    font-size: 14px;
+    font-style: italic;
 }
 
 .footer-links {
