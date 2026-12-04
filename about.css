@@ -101,14 +101,14 @@ section {
 .section-label {
     display: inline-block;
     color: var(--ocean-teal);
-    font-size: 12px;
+    font-size: 15px;
     font-weight: bold;
     letter-spacing: 3px;
     margin-bottom: 15px;
 }
 
 h2 {
-    font-size: 38px;
+    font-size: 46px;
     line-height: 1.25;
     color: var(--deep-blue);
     margin-bottom: 22px;
@@ -156,7 +156,7 @@ p {
 }
 
 .hero-content h1 {
-    font-size: clamp(40px, 6vw, 68px);
+    font-size: 72px;
     line-height: 1.15;
     margin: 25px 0;
 }
@@ -164,7 +164,7 @@ p {
 .hero-content p {
     max-width: 650px;
     margin: 0 auto 30px;
-    font-size: 16px;
+    font-size: 19px;
     color: #f0f3f2;
 }
 
@@ -209,7 +209,7 @@ p {
 
 .intro-text p {
     color: var(--muted-text);
-    font-size: 14px;
+    font-size: 19px;
     line-height: 1.9;
     margin-bottom: 18px;
 }
@@ -305,7 +305,7 @@ p {
 }
 
 .mission-text p {
-    font-size: 14px;
+    font-size: 19px;
     color: var(--soft-light);
     margin-bottom: 18px;
 }
@@ -340,7 +340,7 @@ p {
 
 .offer-heading p {
     color: var(--muted-text);
-    font-size: 14px;
+    font-size: 19px;
 }
 
 .offer-grid {
@@ -382,14 +382,14 @@ p {
 
 .offer-content h3 {
     color: var(--deep-blue);
-    font-size: 19px;
+    font-size: 21px;
     line-height: 1.4;
     margin: 12px 0;
 }
 
 .offer-content p {
     color: var(--muted-text);
-    font-size: 13px;
+    font-size: 19px;
     line-height: 1.8;
 }
 
@@ -408,9 +408,9 @@ p {
 }
 
 .vision-content p {
-    font-size: 14px;
+    font-size: 16px;
     color: var(--muted-text);
-    margin-bottom: 18px;
+    margin-bottom: 19px;
 }
 
 .vision-images {
@@ -449,7 +449,7 @@ p {
 
 .values-heading p {
     color: var(--muted-text);
-    font-size: 14px;
+    font-size: 19px;
 }
 
 .values-grid {
@@ -487,12 +487,12 @@ p {
 .value-item h3 {
     color: var(--deep-blue);
     margin-bottom: 12px;
-    font-size: 18px;
+    font-size: 21px;
 }
 
 .value-item p {
     color: var(--muted-text);
-    font-size: 13px;
+    font-size: 19px;
     line-height: 1.8;
 }
 
@@ -540,7 +540,7 @@ p {
 
 .cta-content p {
     color: var(--soft-light);
-    font-size: 14px;
+    font-size: 19px;
     margin-bottom: 30px;
 }
 
