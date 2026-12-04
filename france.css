@@ -261,9 +261,6 @@ section {
 }
 
 
-/* =========================================
-   INTRO / OVERVIEW
-========================================= */
 
 .overview,
 .intro {
@@ -299,9 +296,6 @@ section {
 }
 
 
-/* =========================================
-   CARDS / DESTINATIONS
-========================================= */
 
 .cards,
 .destination-grid,
@@ -427,9 +421,6 @@ section {
 }
 
 
-/* =========================================
-   FOOD / LOCAL CUISINE
-========================================= */
 
 .food-section {
     background: var(--paper2);
@@ -600,7 +591,7 @@ footer {
 
 .footer-about p {
     color: var(--soft-light);
-    font-size: 14px;
+    font-size: 16px;
     font-style: italic;
 }
 
@@ -619,7 +610,7 @@ footer {
 
 .footer-links a {
     color: var(--soft-light);
-    font-size: 14px;
+    font-size: 19px;
     transition: 0.3s;
 }
 
