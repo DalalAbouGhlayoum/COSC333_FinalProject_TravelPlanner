@@ -9,7 +9,7 @@ document.querySelector(".destination-container")
 function filterDestinations() {
     const searchWord = searchInput.value.trim().toLowerCase();
     let found = 0;
-    destinationCards.forEach(function(card) {
+    destinationCards.forEach(function (card) {
         const country = card.querySelector("h3").textContent.toLowerCase();
         const description = card.querySelector("p").textContent.toLowerCase();
         if (country.includes(searchWord) || description.includes(searchWord)) {
@@ -27,14 +27,14 @@ function filterDestinations() {
     }
 }
 
-searchButton.addEventListener("click", function() {
+searchButton.addEventListener("click", function () {
     filterDestinations();
     document.getElementById("destinations").scrollIntoView({
         behavior: "smooth"
     });
 });
 
-searchInput.addEventListener("keydown", function(event) {
+searchInput.addEventListener("keydown", function (event) {
 
     if (event.key === "Enter") {
         filterDestinations();
@@ -46,59 +46,56 @@ searchInput.addEventListener("keydown", function(event) {
 });
 
 
-const destinationBudgets = [
-    "low",
-    "low",
-    "medium",
-    "medium",
-    "high",
-    "high"
-];
+const budgetInput = document.getElementById("budgetAmount");
+const budgetResults = document.getElementById("budgetResults");
 
-document.getElementById("budgetBtn").addEventListener("click", function() {
-    const selectedBudget = document.querySelector(
-        'input[name="budget"]:checked'
-    );
+document.getElementById("budgetBtn").addEventListener("click", function () {
 
-    if (!selectedBudget) {
-        alert("Please select your travel budget first!");
+    const amount = Number(budgetInput.value.trim());
+
+    if (
+        budgetInput.value.trim() === "" ||
+        !Number.isFinite(amount) ||
+        amount <= 0
+    ) {
+        budgetResults.innerHTML =
+            '<p class="budget-error">Please enter a valid budget greater than 0.</p>';
+
+        budgetInput.focus();
         return;
     }
-    const budget = selectedBudget.value;
-    const searchWord = searchInput.value.trim().toLowerCase();
-    let found = 0;
 
-    destinationCards.forEach(function(card, index) {
-        const country = card.querySelector("h3").textContent.toLowerCase();
-        const description = card.querySelector("p").textContent.toLowerCase();
-        const matchesBudget = destinationBudgets[index] === budget;
-        const matchesSearch =
-            country.includes(searchWord) ||
-            description.includes(searchWord);
-        if (matchesBudget && matchesSearch) {
-            card.style.display = "";
-            found++;
-        } else {
-            card.style.display = "none";
-        }
+    budgetResults.innerHTML = `
+        <a href="budget-results.html?category=below&budget=${amount}"
+           class="budget-category below">
+            <h3>Below Your Budget</h3>
+            <p>Under $${amount.toLocaleString("en-US")}</p>
+        </a>
+
+        <a href="budget-results.html?category=within&budget=${amount}"
+           class="budget-category within">
+            <h3>Within Your Budget</h3>
+            <p>Around $${amount.toLocaleString("en-US")}</p>
+        </a>
+
+        <a href="budget-results.html?category=above&budget=${amount}"
+           class="budget-category above">
+            <h3>Above Your Budget</h3>
+            <p>Over $${amount.toLocaleString("en-US")}</p>
+        </a>
+    `;
+
+    budgetResults.scrollIntoView({
+        behavior: "smooth",
+        block: "nearest"
     });
-
-    if (found === 0) {
-        destinationMessage.textContent = "No destinations match your selected budget.";
-    } else {
-        destinationMessage.textContent = found + " destination(s) match your budget.";
-    }
-
-    document.getElementById("destinations").scrollIntoView({
-        behavior: "smooth"
-    });
-
 });
 
+
 const styleCards = document.querySelectorAll(".style-card");
-styleCards.forEach(function(card) {
-    card.addEventListener("click", function() {
-        styleCards.forEach(function(item) {
+styleCards.forEach(function (card) {
+    card.addEventListener("click", function () {
+        styleCards.forEach(function (item) {
             item.classList.remove("selected-style");
         });
         card.classList.add("selected-style");
@@ -111,7 +108,7 @@ const reviewForm = document.getElementById("reviewForm");
 const reviewContainer = document.querySelector(".review-container");
 const reviewMessage = document.getElementById("reviewMessage");
 
-reviewForm.addEventListener("submit", function(event) {
+reviewForm.addEventListener("submit", function (event) {
     event.preventDefault();
     const name = document.getElementById("reviewName").value.trim();
     const review = document.getElementById("reviewText").value.trim();
@@ -149,8 +146,8 @@ const animatedElements = document.querySelectorAll(
 );
 
 if ("IntersectionObserver" in window) {
-    const observer = new IntersectionObserver(function(entries) {
-        entries.forEach(function(entry) {
+    const observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
             if (entry.isIntersecting) {
                 entry.target.classList.add("visible");
                 observer.unobserve(entry.target);
@@ -160,7 +157,7 @@ if ("IntersectionObserver" in window) {
         threshold: 0.15
     });
 
-    animatedElements.forEach(function(element) {
+    animatedElements.forEach(function (element) {
         element.classList.add("reveal");
         observer.observe(element);
     });

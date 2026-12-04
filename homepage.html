@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="homepagestyle.css">
-    <script src="homepage.js" defer></script>
+    <script src="homepagescript.js" defer></script>
 </head>
 
 <body>
@@ -52,25 +52,17 @@
 
                     <div class="input-wrapper">
                         <span>$</span>
-                        <input type="number" id="budgetAmount" placeholder="Enter your budget" min="0">
-                    </div>
-                </div>
-
-                <div id="budgetResult" class="budget-result">
-                    <span class="result-icon">✦</span>
-                    <div>
-                        <strong>Your Budget Category</strong>
-                        <p>Your category will appear here.</p>
+                        <input type="number" id="budgetAmount" placeholder="Enter your budget" min="1" step="1">
                     </div>
                 </div>
 
                 <button type="button" class="budget-btn" id="budgetBtn">
                     Find My Destination →
                 </button>
+                <div id="budgetResults" class="budget-results"></div>
 
             </div>
         </div>
-      
     </section>
     <section id="destinations" class="destinations">
         <h2>Popular Destinations</h2>
@@ -99,20 +91,22 @@
             <div class="destination-card">
                 <img src="images/Tokyo4.avif" alt="">
                 <h3>Japan</h3>
-                <p>	Where ancient traditions meet futuristic city life.</p>
+                <p> Where ancient traditions meet futuristic city life.</p>
                 <a href="">Explore More</a>
             </div>
 
             <div class="destination-card">
                 <img src="images/Malysia.jpg" alt="">
                 <h3>Malysia</h3>
-                <p>Discover a tropical paradise with crystal-clear waters, white sandy beaches, and stunning island views.</p>
+                <p>Discover a tropical paradise with crystal-clear waters, white sandy beaches, and stunning island
+                    views.</p>
                 <a href="">Explore More</a>
             </div>
             <div class="destination-card">
                 <img src="images/GreatWallOfChina.jpg" alt="">
                 <h3>China</h3>
-                <p>Discover ancient wonders, breathtaking landscapes, and a rich culture filled with unforgettable experiences.</p>
+                <p>Discover ancient wonders, breathtaking landscapes, and a rich culture filled with unforgettable
+                    experiences.</p>
                 <a href="">Explore More</a>
             </div>
         </div>
@@ -330,13 +324,13 @@
 
             <div class="footer-links">
                 <h3>Support</h3>
-                <a href="#">Contact Us</a> //we can do a section or div for phone nbs and email
+                <a href="#">Contact Us</a>
                 <a href="#">FAQ</a> // also here we can do a page for FAQ
             </div>
 
             <div class="footer-links">
                 <h3>Legal</h3>
-                <a href="#">Privacy Policy</a> // hon we can do a separate page for rules and terms and policies
+                <a href="#">Privacy Policy</a>
                 <a href="#">Terms & Conditions</a>
             </div>
         </div>
