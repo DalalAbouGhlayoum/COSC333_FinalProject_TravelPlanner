@@ -1007,3 +1007,55 @@ footer {
         flex-basis: 100%;
     }
 }
+
+.logo-image {
+    width: 150px;
+    height: auto;
+    display: block;
+}
+
+
+.destination-card,
+.food-card,
+.guide-card {
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+
+.hero-btn,
+.closing-btn {
+    border-radius: 30px;
+    transition: 0.3s ease;
+}
+
+.hero-btn:hover,
+.closing-btn:hover {
+    transform: translateY(-4px);
+}
+
+
+footer {
+    background: rgba(10, 45, 62, 0.88);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    color: white;
+}
+
+.footer-links h3 {
+    color: var(--sand);
+}
+
+.footer-links a {
+    color: var(--soft-light);
+}
+
+.footer-links a:hover {
+    color: white;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--turquoise);
+    outline-offset: 3px;
+}
