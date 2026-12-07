@@ -162,7 +162,7 @@ nav a:hover {
     display: inline-block;
     background: rgba(18, 59, 80, 0.88);
     color: white;
-    border: 1px solid rgba(255, 255, 255, 0.3);
+    background: var(--deep-blue);
     padding: 14px 28px;
     border-radius: 30px;
     font-size: 18px;
@@ -211,6 +211,9 @@ nav a:hover {
 
 .search-bar button {
     border-radius: 30px;
+    border: none;
+    outline: none;
+    box-shadow: none;
 }
 
 .destinations {
