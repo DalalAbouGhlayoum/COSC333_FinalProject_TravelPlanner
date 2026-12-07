@@ -148,7 +148,7 @@ header nav ul li a:hover {
             rgba(35, 22, 19, .68),
             rgba(35, 22, 19, .25) 55%,
             rgba(35, 22, 19, .02)),
-        url("https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=2200&q=90") center 48% / cover;
+        url("images/maybeitalyhero.jpg") center 48% / cover;
 
     color: #fff8f0;
 }
