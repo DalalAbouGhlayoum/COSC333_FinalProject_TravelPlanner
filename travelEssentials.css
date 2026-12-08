@@ -1,0 +1,152 @@
+:root{
+    --font:rgb(44, 99, 150);
+}
+
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+img{
+    width: 150px;
+}
+
+header{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+nav{
+    display: flex;
+    gap: 20px;
+    position: absolute;
+    right: 28%;
+}
+
+nav a{
+    text-decoration: none;
+    color: rgb(16, 57, 128);
+}
+
+.hero{
+    display: flex;
+    background-image:url(images/airplaneImage.png);
+    background-size:100% 100% ;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 400px;
+    align-items: center;
+}
+
+.hero-content{
+   display: flex;
+   flex-direction: column;
+   align-items: flex-start; /* in default its stretch and i want the width of span to be controlled */
+   gap: 10px;
+   margin-left: 50px; 
+}
+
+.hero-content span{
+    font-size: 12px;
+    color: white;
+    background-color:var(--font);
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+
+#cardsContainer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.card {
+    flex: 0 0 45%;  /* doesnt let it grow or shrink and just take 45% of the container's width  */
+    align-self: flex-start;
+    box-shadow:0 4px 12px rgb(102, 100, 100);
+    border-radius: 20px;
+}
+
+.card-pic img {
+    width: 100px;        /* width and height are the frame */
+    height: 80px;
+    object-fit: cover;   /* enlarges or shrinks the pic not stretch until it fills the area. it cuts the extras  */
+    border-radius: 8px;
+}
+
+.card-top {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+
+.checklist-items {
+    display: flex;
+    flex-direction: column;
+    padding: 15px 20px;
+    border-radius: 10px;
+}
+
+.card-details{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.card button {
+    margin-left: auto;  /* moves the button to the right */
+    border: none;
+    font-size: 20px;
+}
+
+.checklist-items[hidden]{
+    display: none;
+}
+
+.checklist-items{
+    display: flex;
+    flex-direction: column;
+}
+
+.progress{
+    color: var(--font);
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+#customItems{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 150px;
+}
+
+#customContainer button{
+    background-color:rgb(44, 99, 150) ;
+    padding: 8px 16px;
+    border-radius: 20px;
+    color: white;
+    margin-top: 10px;
+}
+
+#customItems input{
+    border-radius: 20px;
+    margin-top: 10px;
+    height: 30px;
+}
+
+#customContainer{
+    background-color: rgb(167, 200, 250);
+    padding: 30px 60px;
+    border-radius: 20px;
+    box-shadow:0 4px 12px rgb(102, 100, 100);
+    
+}
