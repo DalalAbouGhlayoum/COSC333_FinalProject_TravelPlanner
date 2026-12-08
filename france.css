@@ -1,12 +1,18 @@
 :root {
-    --burgundy: #6D263D;
-    --rose: #B76E79;
-    --blush: #E8CFCB;
-    --ivory: #F8F1E9;
-    --gold: #C5A46D;
-    --dark: #34252B;
-    --muted: #796B6B;
+    --burgundy: #123B50;
+    --rose: #287C85;
+    --blush: #DCE5E6;
+    --ivory: #F7F4EC;
+    --gold: #E8C99B;
+    --dark: #263238;
+    --muted: #53666D;
     --white: #FFFFFF;
+
+    --deep-blue: #123B50;
+    --ocean-teal: #287C85;
+    --sand: #E8C99B;
+    --cream: #F7F4EC;
+    --soft-light: #DCE5E6;
 }
 
 * {
@@ -50,7 +56,7 @@ a {
 }
 
 h2 {
-    font-family: Georgia, serif;
+    font-family: 'Segoe UI', sans-serif;
     font-weight: 400;
     font-size: clamp(32px, 4vw, 49px);
     line-height: 1.2;
@@ -68,49 +74,64 @@ h2 {
 }
 
 header {
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-    min-height: 80px;
-    padding: 12px 5%;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 25px;
-    background: rgba(248, 241, 233, 0.96);
-    border-bottom: 1px solid rgba(109, 38, 61, 0.12);
-    backdrop-filter: blur(12px);
+    padding: 18px 7%;
+    background: white;
+    border-bottom: 1px solid var(--glass-border);
+    box-shadow: 0 4px 20px rgba(0, 30, 50, 0.12);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
 }
 
-.header-logo {
-    width: 155px;
-    height: auto;
+.logo a {
+    font-size: 27px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: var(--deep-blue);
 }
 
-header nav ul {
+nav ul {
     display: flex;
-    align-items: center;
-    gap: 22px;
     list-style: none;
-    flex-wrap: wrap;
+    gap: 25px;
 }
 
-header nav a {
-    font-size: 13px;
-    color: var(--dark);
+nav a {
+    display: inline-block;
+    padding: 5px 0;
+    border-bottom: 2px solid transparent;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--deep-blue);
     transition: 0.3s;
 }
 
-header nav a:hover {
-    color: var(--rose);
+nav a:hover {
+    color: var(--ocean-teal);
 }
 
 .account a {
-    background: var(--burgundy);
-    color: var(--white);
-    padding: 10px 23px;
-    border-radius: 30px;
-    font-size: 13px;
+    background: rgba(18, 59, 80, 0.9);
+    color: white;
+    padding: 11px 23px;
+    border-radius: 25px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.account a:hover {
+    background: var(--ocean-teal);
+    transform: translateY(-3px);
+}
+
+.logo img {
+    width: 210px;
+    height: auto;
+    display: block;
+    object-fit: contain;
 }
 
 .hero {
@@ -128,9 +149,9 @@ header nav a:hover {
     position: absolute;
     inset: 0;
     background: linear-gradient(90deg,
-            rgba(45, 18, 31, 0.82),
-            rgba(45, 18, 31, 0.35),
-            rgba(45, 18, 31, 0.08));
+            rgba(18, 59, 80, 0.88),
+            rgba(18, 59, 80, 0.45),
+            rgba(18, 59, 80, 0.08));
 }
 
 .hero-content {
@@ -147,7 +168,7 @@ header nav a:hover {
 }
 
 .hero h1 {
-    font-family: Georgia, serif;
+    font-family: 'Segoe UI', sans-serif;
     font-size: clamp(65px, 9vw, 115px);
     font-weight: 400;
     line-height: 1;
@@ -229,7 +250,7 @@ header nav a:hover {
 .intro-signature {
     margin-top: 35px;
     color: var(--rose);
-    font-family: Georgia, serif;
+    font-family: 'Segoe UI', sans-serif;
     font-style: italic;
     font-size: 22px;
 }
@@ -259,7 +280,7 @@ header nav a:hover {
 }
 
 .fact h3 {
-    font-family: Georgia, serif;
+    font-family: 'Segoe UI', sans-serif;
     font-size: 22px;
     font-weight: 400;
     margin: 8px 0;
@@ -271,7 +292,7 @@ header nav a:hover {
 }
 
 .destinations {
-    background: #F1E5DF;
+    background: #DCE5E6;
 }
 
 .destination-grid {
@@ -305,7 +326,7 @@ header nav a:hover {
     position: absolute;
     inset: 0;
     background: linear-gradient(transparent 20%,
-            rgba(35, 15, 25, 0.85));
+            rgba(18, 59, 80, 0.85));
 }
 
 .destination-info {
@@ -323,7 +344,7 @@ header nav a:hover {
 }
 
 .destination-info h3 {
-    font-family: Georgia, serif;
+    font-family: 'Segoe UI', sans-serif;
     font-size: 35px;
     font-weight: 400;
     margin: 8px 0;
@@ -346,7 +367,7 @@ header nav a:hover {
     margin-bottom: 45px;
 }
 
-.attraction-heading > p {
+.attraction-heading>p {
     max-width: 500px;
     color: var(--muted);
     margin: 0;
@@ -386,7 +407,7 @@ header nav a:hover {
 }
 
 .attraction-caption h3 {
-    font-family: Georgia, serif;
+    font-family: 'Segoe UI', sans-serif;
     font-size: 35px;
     font-weight: 400;
 }
@@ -416,7 +437,7 @@ header nav a:hover {
 }
 
 .small-attraction h3 {
-    font-family: Georgia, serif;
+    font-family: 'Segoe UI', sans-serif;
     font-weight: 400;
     font-size: 21px;
     color: var(--burgundy);
@@ -467,7 +488,7 @@ header nav a:hover {
 }
 
 .food-card h3 {
-    font-family: Georgia, serif;
+    font-family: 'Segoe UI', sans-serif;
     font-size: 22px;
     font-weight: 400;
     color: var(--burgundy);
@@ -533,7 +554,7 @@ header nav a:hover {
 }
 
 .experience-card h3 {
-    font-family: Georgia, serif;
+    font-family: 'Segoe UI', sans-serif;
     font-weight: 400;
     font-size: 24px;
     color: var(--burgundy);
@@ -546,7 +567,7 @@ header nav a:hover {
 }
 
 .transport {
-    background: #EBDAD5;
+    background: #F7F4EC;
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 75px;
@@ -569,7 +590,7 @@ header nav a:hover {
 }
 
 .transport-option h3 {
-    font-family: Georgia, serif;
+    font-family: 'Segoe UI', sans-serif;
     font-weight: 400;
     color: var(--burgundy);
     font-size: 20px;
@@ -632,7 +653,7 @@ header nav a:hover {
 }
 
 .season-card h3 {
-    font-family: Georgia, serif;
+    font-family: 'Segoe UI', sans-serif;
     font-size: 22px;
     font-weight: 400;
     color: var(--burgundy);
@@ -681,7 +702,7 @@ header nav a:hover {
 
 .info-item h3 {
     color: var(--rose);
-    font-family: Georgia, serif;
+    font-family: 'Segoe UI', sans-serif;
     font-size: 20px;
     font-weight: 400;
 }
@@ -723,7 +744,7 @@ header nav a:hover {
 }
 
 .phrase h3 {
-    font-family: Georgia, serif;
+    font-family: 'Segoe UI', sans-serif;
     color: var(--burgundy);
     font-size: 21px;
     font-weight: 400;
@@ -777,7 +798,7 @@ header nav a:hover {
 }
 
 .budget-card h3 {
-    font-family: Georgia, serif;
+    font-family: 'Segoe UI', sans-serif;
     font-size: 35px;
     font-weight: 400;
     color: var(--burgundy);
@@ -809,7 +830,7 @@ header nav a:hover {
     text-align: center;
     color: white;
     background:
-        linear-gradient(rgba(66, 25, 42, 0.82), rgba(66, 25, 42, 0.82)),
+        linear-gradient(rgba(18, 59, 80, 0.88), rgba(18, 59, 80, 0.88)),
         url('https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=1800&q=85') center / cover;
 }
 
@@ -843,27 +864,17 @@ header nav a:hover {
 }
 
 footer {
-    background: #9f6781;
-    color: var(--blush);
-    padding: 65px 9% 20px;
+    background: rgba(10, 45, 62, 0.95);
+    color: white;
+    padding: 45px 8% 20px;
 }
 
 .footer-content {
     display: grid;
-    grid-template-columns: 1.5fr 1fr 1fr 1fr;
-    gap: 40px;
-    padding-bottom: 45px;
-}
-
-.footer-brand img {
-    width: 170px;
-    margin-bottom: 15px;
-}
-
-.footer-brand p {
-    max-width: 250px;
-    font-size: 16px;
-    color: #D7C3C3;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 35px;
+    max-width: 1200px;
+    margin: auto;
 }
 
 .footer-links {
@@ -873,29 +884,29 @@ footer {
 }
 
 .footer-links h3 {
-    color: var(--gold);
-    font-family: Georgia, serif;
-    font-weight: 400;
-    font-size: 21px;
+    color: var(--sand);
     margin-bottom: 8px;
+    font-size: 17px;
 }
 
 .footer-links a {
-    color: #D7C3C3;
-    font-size: 19px;
+    color: #DCE5E6;
+    text-decoration: none;
+    font-size: 14px;
     transition: 0.3s;
 }
 
 .footer-links a:hover {
-    color: white;
+    color: var(--sand);
+    padding-left: 5px;
 }
 
-.footer-bottom {
-    border-top: 1px solid rgba(255, 255, 255, 0.2);
-    margin-top: 45px;
-    padding-top: 20px;
+.copyright {
     text-align: center;
-    color: var(--soft-light);
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    margin-top: 35px;
+    padding-top: 18px;
+    color: #DCE5E6;
     font-size: 13px;
 }
 

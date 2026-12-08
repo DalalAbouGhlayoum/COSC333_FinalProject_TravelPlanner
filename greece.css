@@ -38,6 +38,7 @@ html {
 }
 
 body {
+    font-family: 'Segoe UI', sans-serif;
     min-height: 100vh;
     background: var(--warm-white);
     color: var(--dark);
@@ -166,7 +167,7 @@ nav a:hover {
 }
 
 .hero-content h1 {
-    font-size: clamp(90px, 15vw, 190px);
+    font-size: 125px;
     line-height: 0.95;
     font-weight: 900;
     letter-spacing: 5px;
@@ -364,6 +365,7 @@ nav a:hover {
     line-height: 1.8;
     margin: 0;
 }
+
 .destination-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -444,7 +446,7 @@ nav a:hover {
 }
 
 .destination-info a {
-    font-size: 16px ;
+    font-size: 16px;
     letter-spacing: 2px;
     font-weight: 800;
     border-bottom: 1px solid var(--sun-yellow);
@@ -782,7 +784,6 @@ nav a:hover {
     object-fit: contain;
 }
 
-
 footer {
     background: rgba(10, 45, 62, 0.95);
     color: white;
@@ -1004,14 +1005,12 @@ footer {
     display: block;
 }
 
-
 .destination-card,
 .food-card,
 .guide-card {
     border-radius: 18px;
     overflow: hidden;
 }
-
 
 .hero-btn,
 .closing-btn {
@@ -1023,7 +1022,6 @@ footer {
 .closing-btn:hover {
     transform: translateY(-4px);
 }
-
 
 footer {
     background: rgba(10, 45, 62, 0.88);

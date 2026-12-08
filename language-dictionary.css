@@ -197,7 +197,7 @@ nav a:hover {
 }
 
 .hero-content h1 {
-    font-family: 'Playfair Display', serif;
+    font-family: 'Segoe UI', sans-serif;
     font-size: clamp(40px, 5vw, 65px);
     line-height: 1.15;
     margin: 22px 0;
@@ -294,7 +294,7 @@ nav a:hover {
 
 .language-intro h2,
 .dictionary-heading h2 {
-    font-family: 'Playfair Display', serif;
+    font-family: 'Segoe UI', sans-serif;
     color: var(--deep-blue);
     font-size: 38px;
     margin: 14px 0;
@@ -587,7 +587,7 @@ nav a:hover {
 }
 
 .language-bottom h2 {
-    font-family: 'Playfair Display', serif;
+    font-family: 'Segoe UI', sans-serif;
     font-size: 34px;
     margin: 15px 0;
     color: var(--sand);
