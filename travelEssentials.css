@@ -23,16 +23,15 @@ img{
 header{
     display: flex;
     flex-wrap: wrap;
-    justify-content: space-between;
+    justify-content: space-around;
     align-items: center;
     padding: 15px;
+    
 }
 
 
 .logo img {
     width: 210px;
-    height: auto;
-    margin-left: 90px;
 }
 
 nav{
@@ -40,8 +39,7 @@ nav{
     flex-wrap: wrap;
     align-items: center;
     gap: 25px;
-    position: absolute;
-    right: 18%;
+    margin-right: 170px;
 }
 
 h1,h3{
@@ -97,14 +95,13 @@ nav a:hover {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    align-items: center;
+    align-items: stretch;
     gap: 25px;
     margin-top: 20px;
     margin-bottom: 20px;
 }
 .card {
     flex: 0 0 45%;  /* doesnt let it grow or shrink and just take 45% of the container's width  */
-    align-self: flex-start;
     box-shadow:0 4px 12px rgb(102, 100, 100);
     border-radius: 20px;
 }
@@ -226,10 +223,9 @@ footer {
 }
 
 .footer-content {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    display: flex;
+    justify-content: space-around;
     gap: 35px;
-    max-width: 1200px;
     margin: auto;
 }
 
@@ -267,7 +263,7 @@ footer {
     font-size: 13px;
 }
 
-@media (max-width: 1000px) {
+@media (max-width: 1246px) {
     header {
         flex-direction: column;
         justify-content: center;
@@ -280,14 +276,24 @@ footer {
         margin-left: 0;       
     }
 
-    nav {
-        position: static;    
+    nav {   
         justify-content: center;
-        gap: 10px 18px;       /* row gap, column gap */
+        gap: 10px 18px; 
+        margin: 0px;      /* row gap, column gap */
     }
 
     nav a {
         font-size: 15px;
     }
+
+    .card{
+        flex-grow: 1; 
+    }
 }
 
+@media (max-width:700px)
+{
+    #cardsContainer{
+        flex-direction: column;
+    }
+}
