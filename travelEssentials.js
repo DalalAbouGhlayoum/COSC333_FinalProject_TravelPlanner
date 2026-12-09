@@ -1,3 +1,9 @@
+// essentials: array of original cards.
+//customChecklist: array of user-created cards.
+// extraItems: array of user-created items.
+//savedItems: object used to store states of the checkboxes
+
+
 const essentials = [
     {
         title: "Travel Documents",
@@ -109,23 +115,23 @@ cardsContainer.addEventListener("click", event => {
         const cardId = card.dataset.cardId;
 
         // Remove card from customChecklists
-        customChecklists = customChecklists.filter(item => item.id !== cardId);
+        customChecklists = customChecklists.filter(card => card.id !== cardId); // creates new array that keeps the cards that we want and removes the card we wna delete in local storage
 
         // Get all custom items belonging to this card
-        const deletedItems = extraItems.filter(item => item.cardId === cardId);
+        const deletedItems = extraItems.filter(item => item.cardId === cardId); // we get all items of the card we wanna remove in a new array
 
         // Delete their saved checkbox states
-        deletedItems.forEach(item => {
+        deletedItems.forEach(item => { // we loop through every item and delete its states in savedItems
             delete savedItems[item.key];
         });
 
         // Remove the items from extraItems
-        extraItems = extraItems.filter(item => item.cardId !== cardId);
+        extraItems = extraItems.filter(item => item.cardId !== cardId); // creates an array that keeps the items that arent assigned to card we wanna delete
 
         // Save updated data
         saveCustomData();
 
-        localStorage.setItem("travelCheckList", JSON.stringify(savedItems));
+        localStorage.setItem("travelCheckList", JSON.stringify(savedItems)); // we did changes so we set again
 
         // Remove card from HTML
         card.remove();
@@ -137,48 +143,24 @@ cardsContainer.addEventListener("click", event => {
     // DELETE CUSTOM ITEM
     if (event.target.classList.contains("delete-item-btn")) {
 
-    const key = event.target.dataset.key;
-    const card = event.target.closest(".card");
+        const key = event.target.dataset.key;
+        const card = event.target.closest(".card");
 
-    extraItems = extraItems.filter(item => item.key !== key);
+        extraItems = extraItems.filter(item => item.key !== key); // Creates an array that includes only items of different key
 
-    delete savedItems[key];
+        delete savedItems[key]; // delete the checkbox state
 
-    saveCustomData();
+        saveCustomData(); //save again
 
-    localStorage.setItem("travelCheckList", JSON.stringify(savedItems));
+        localStorage.setItem("travelCheckList", JSON.stringify(savedItems)); // made some changes so we save
 
-    event.target.parentElement.remove();
+        event.target.parentElement.remove(); // delete the whole div of the extra item
 
-    updateProgress(card);
-}
+        updateProgress(card);
+    }
 });
 
 const cards = document.querySelectorAll(".card")
-cards.forEach(card => {
-    const checkboxes = card.querySelectorAll(".checkbox")
-    const progress = card.querySelector(".progress")
-
-    checkboxes.forEach(checkbox => {
-
-        const key = checkbox.dataset.key;
-        checkbox.checked = savedItems[key] || false;  // true||false=true [APPLYING] 
-
-        checkbox.addEventListener("change", () => {
-
-            savedItems[key] = checkbox.checked
-
-            localStorage.setItem("travelCheckList", JSON.stringify(savedItems));
-            const completed = card.querySelectorAll(".checkbox:checked").length; //:checked filters only the checked ones.  [COUNTING]
-            progress.textContent = `Completed ${completed}/${checkboxes.length}`; // also its inside loop to change if user did changes
-
-        })
-    })
-    const completed = card.querySelectorAll(".checkbox:checked").length; //outside loop so its loaded whenever i open the website
-    progress.textContent = `Completed ${completed}/${checkboxes.length}`;
-})
-
-
 let addBtn = document.getElementById("addBtn");
 let createBtn = document.getElementById("createBtn");
 let customTitle = document.getElementById("customTitle");
@@ -231,8 +213,6 @@ function updateDropdown() {
     });
 
 }
-
-
 
 
 function renderCustomCard(cardData) {
@@ -368,9 +348,20 @@ extraItems.forEach(item => {
 
 updateDropdown();
 
+function restoreCheckboxes() {// here checkbox changes are handled
+    cards.forEach(card => {
+        const checkboxes = card.querySelectorAll(".checkbox")
 
-// here checkbox changes are handled
-cardsContainer.addEventListener("change", event => { //whatever changes happen in cardsContainer it listens
+        checkboxes.forEach(checkbox => {
+
+            const key = checkbox.dataset.key;
+            checkbox.checked = savedItems[key] || false;  // true||false=true [APPLYING]  LOADS IT 
+        })
+        updateProgress(card)
+    })
+}
+
+cardsContainer.addEventListener("change", event => { // event is an object that has an info about what happened
 
     if (event.target.classList.contains("checkbox")) {  //event.target is element that triggered the event and we check if it has class checkbox
 
@@ -385,5 +376,9 @@ cardsContainer.addEventListener("change", event => { //whatever changes happen i
         // closest goes to the element checkbox and then goes up searching upward through its parent elements with class .card
         // so we update the card. We can use selectorquery instead which searches for the element in a downward manner
     }
-
 });
+
+restoreCheckboxes();
+
+
+
