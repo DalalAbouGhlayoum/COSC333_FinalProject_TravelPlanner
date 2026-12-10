@@ -170,61 +170,61 @@ const travelGuides = [
     {
         id: "booking",
         title: "Booking Your Trip",
-        image: "images/bookingTrip.jpg",
+        image: "images/BookingPic.png",
         description: "Learn how to find flights and choose the right accommodation."
     },
     {
         id: "airport",
         title: "Airport Guide",
-        image: "images/airportGuide.jpg",
+        image: "images/AirportGuide.png",
         description: "Understand check-in, security, boarding, and baggage claim."
     },
     {
         id: "transportation",
         title: "Transportation Abroad",
-        image: "images/transportation.jpg",
+        image: "images/TransportAbroad.png",
         description: "Explore trains, buses, taxis, and rental cars."
     },
     {
         id: "accommodation",
         title: "Accommodation Guide",
-        image: "images/accommodation.jpg",
+        image: "images/Accomdation.jpg",
         description: "Find the right place to stay during your trip."
     },
     {
         id: "budget",
         title: "Budget Management",
-        image: "images/budget.jpg",
+        image: "images/BudgetManagement.png",
         description: "Manage your travel expenses and avoid overspending."
     },
     {
         id: "travel-safety",
         title: "Travel Safety",
-        image: "images/safety.jpg",
+        image: "images/TravelSafety.png",
         description: "Learn how to protect yourself and your belongings."
     },
     {
         id: "cultural-etiquette",
         title: "Cultural Etiquette",
-        image: "images/culture.jpg",
+        image: "images/Cultural.png",
         description: "Discover local customs and traditions."
     },
     {
         id: "solo",
         title: "Solo Travel Guide",
-        image: "images/soloTravel.jpg",
+        image: "images/SoloTravel.png",
         description: "Get tips for planning and enjoying solo trips."
     },
     {
         id: "first-time",
         title: "First-Time Traveler Guide",
-        image: "images/firstTime.jpg",
+        image: "images/FirstTime.png",
         description: "Everything beginners should know before traveling."
     },
     {
         id: "sustainable",
         title: "Sustainable Travel",
-        image: "images/sustainable.jpg",
+        image: "images/SustainableTravel.png",
         description: "Discover ways to travel responsibly."
     }
 ];
@@ -235,7 +235,7 @@ travelGuides.forEach(guide=>{
 
     guideContainer.innerHTML+=`
     <article class="guide-card">
-                <img src="${guide.image}" alt="">
+                <img src="${guide.image}" alt="Guide Image refering to the Title">
                 <h3>${guide.title}</h3>
                 <p>${guide.description}</p>
                 <a href="travelGuide.html" onclick="openGuide('${guide.id}')">Read More</a>
