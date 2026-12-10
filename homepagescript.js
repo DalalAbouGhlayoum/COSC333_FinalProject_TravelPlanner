@@ -163,3 +163,127 @@ if ("IntersectionObserver" in window) {
     });
 
 }
+
+//Travel Guide
+
+const travelGuides = [
+    {
+        id: "booking",
+        title: "Booking Your Trip",
+        image: "images/bookingTrip.jpg",
+        description: "Learn how to find flights and choose the right accommodation."
+    },
+    {
+        id: "airport",
+        title: "Airport Guide",
+        image: "images/airportGuide.jpg",
+        description: "Understand check-in, security, boarding, and baggage claim."
+    },
+    {
+        id: "transportation",
+        title: "Transportation Abroad",
+        image: "images/transportation.jpg",
+        description: "Explore trains, buses, taxis, and rental cars."
+    },
+    {
+        id: "accommodation",
+        title: "Accommodation Guide",
+        image: "images/accommodation.jpg",
+        description: "Find the right place to stay during your trip."
+    },
+    {
+        id: "budget",
+        title: "Budget Management",
+        image: "images/budget.jpg",
+        description: "Manage your travel expenses and avoid overspending."
+    },
+    {
+        id: "travel-safety",
+        title: "Travel Safety",
+        image: "images/safety.jpg",
+        description: "Learn how to protect yourself and your belongings."
+    },
+    {
+        id: "cultural-etiquette",
+        title: "Cultural Etiquette",
+        image: "images/culture.jpg",
+        description: "Discover local customs and traditions."
+    },
+    {
+        id: "solo",
+        title: "Solo Travel Guide",
+        image: "images/soloTravel.jpg",
+        description: "Get tips for planning and enjoying solo trips."
+    },
+    {
+        id: "first-time",
+        title: "First-Time Traveler Guide",
+        image: "images/firstTime.jpg",
+        description: "Everything beginners should know before traveling."
+    },
+    {
+        id: "sustainable",
+        title: "Sustainable Travel",
+        image: "images/sustainable.jpg",
+        description: "Discover ways to travel responsibly."
+    }
+];
+
+const guideContainer=document.getElementById("guide-container")
+
+travelGuides.forEach(guide=>{
+
+    guideContainer.innerHTML+=`
+    <article class="guide-card">
+                <img src="${guide.image}" alt="">
+                <h3>${guide.title}</h3>
+                <p>${guide.description}</p>
+                <a href="travelGuide.html" onclick="openGuide('${guide.id}')">Read More</a>
+            </article>
+    `
+})
+
+function openGuide(guideId)
+{
+    localStorage.setItem("selectedGuide",guideId)
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+//Travel Guide
