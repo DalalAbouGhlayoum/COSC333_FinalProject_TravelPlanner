@@ -993,6 +993,7 @@ footer {
 #more-experiences {
     align-items: center;
     margin-top: 20px;
+    /* added by jad */
 }
 
 @media (max-width: 720px) {

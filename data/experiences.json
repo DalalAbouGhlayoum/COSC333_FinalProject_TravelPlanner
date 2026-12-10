@@ -1,0 +1,581 @@
+[
+  {
+    "id": 1,
+    "slug": "cappadocia-hot-air-balloon",
+    "title": "Sunrise Hot Air Balloon over Cappadocia",
+    "shortDescription": "Drift above fairy chimneys at dawn, followed by cave-town exploration and Anatolian cuisine.",
+    "destination": "Göreme, Turkey",
+    "category": "Adventure",
+    "featured": true,
+    "image": "images/cappadocia.webp",
+    "schedule": [
+      {
+        "time": "04:30 AM",
+        "activity": "Wake Up & Hotel Pickup",
+        "details": "Dress in warm layers; a shuttle picks you up from your cave hotel in Göreme."
+      },
+      {
+        "time": "05:15 AM",
+        "activity": "Light Pre-Flight Snacks",
+        "details": "Enjoy Turkish tea, coffee, and fresh simit at the launch site while watching the balloons inflate."
+      },
+      {
+        "time": "05:45 AM",
+        "activity": "Sunrise Hot Air Balloon Flight",
+        "details": "Lift off at sunrise for a 60-minute flight drifting above Love Valley and the fairy chimneys."
+      },
+      {
+        "time": "07:00 AM",
+        "activity": "Post-Flight Toast & Certificate",
+        "details": "Land in the valley for a traditional sparkling toast and flight certificate with the crew."
+      },
+      {
+        "time": "08:30 AM",
+        "activity": "Traditional Turkish Breakfast",
+        "details": "Head to Seten Anatolian Cuisine for menemen, local cheeses, honey, olives, and fresh bread."
+      },
+      {
+        "time": "11:00 AM",
+        "activity": "Göreme Open-Air Museum",
+        "details": "Explore rock-cut churches and historic frescoes around the museum complex."
+      },
+      {
+        "time": "01:30 PM",
+        "activity": "Pottery Kebab Lunch",
+        "details": "Stop at Dibek Restaurant for Testi Kebabı slow-cooked inside a sealed clay pot."
+      },
+      {
+        "time": "03:30 PM",
+        "activity": "Avanos Pottery Workshop",
+        "details": "Visit a riverside studio in Avanos to try shaping red clay on a pottery wheel."
+      },
+      {
+        "time": "06:00 PM",
+        "activity": "Sunset at Red Valley",
+        "details": "Walk to the panoramic viewpoint overlooking Rose and Red Valleys as the cliffs glow at sunset."
+      },
+      {
+        "time": "08:00 PM",
+        "activity": "Candlelit Cave Dinner",
+        "details": "Wind down at Topdeck Cave Restaurant with mezes and local dishes before heading back to rest."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "tokyo-tsukiji-sushi-masterclass",
+    "title": "Tsukiji Market & Sushi Masterclass in Tokyo",
+    "shortDescription": "Hunt for fresh seafood at dawn and learn knife skills from a master sushi chef.",
+    "destination": "Tokyo, Japan",
+    "category": "Food & Wine",
+    "featured": true,
+    "image": "images/tsukiji.jpg",
+    "schedule": [
+      {
+        "time": "06:30 AM",
+        "activity": "Wake Up & Morning Coffee",
+        "details": "Start your morning in Ginza and head toward the Tsukiji area."
+      },
+      {
+        "time": "07:30 AM",
+        "activity": "Tsukiji Outer Market Bites",
+        "details": "Sample tamagoyaki (sweet rolled omelet), fresh seafood skewers, and green tea."
+      },
+      {
+        "time": "10:00 AM",
+        "activity": "Sushi Masterclass",
+        "details": "Join a hands-on nigiri and maki workshop practicing rice seasoning, slicing, and rolling."
+      },
+      {
+        "time": "01:00 PM",
+        "activity": "Sushi Tasting Lunch",
+        "details": "Enjoy the sushi you prepared alongside miso soup."
+      },
+      {
+        "time": "03:00 PM",
+        "activity": "Hamarikyu Gardens & Matcha",
+        "details": "Walk through the landscaped gardens and pause at the teahouse for matcha."
+      },
+      {
+        "time": "06:00 PM",
+        "activity": "Shibuya Evening Walk",
+        "details": "Head across town to see Shibuya Crossing and explore surrounding streets."
+      },
+      {
+        "time": "08:30 PM",
+        "activity": "Yakitori Dinner",
+        "details": "Wrap up the day with grilled skewers and casual dinner spots in Omoide Yokocho."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "amalfi-coast-boat-day",
+    "title": "Private Boat & Cliff Jumping in the Amalfi Coast",
+    "shortDescription": "Cruise past Positano, swim in hidden sea grottos, and dine by the water.",
+    "destination": "Amalfi Coast, Italy",
+    "category": "Adventure",
+    "featured": true,
+    "image": "images/amalfi.jpg",
+    "schedule": [
+      {
+        "time": "07:30 AM",
+        "activity": "Wake Up by the Coast",
+        "details": "Get ready for a sunny day on the water with swimwear, sunscreen, and a hat."
+      },
+      {
+        "time": "08:30 AM",
+        "activity": "Espresso & Pastry Breakfast",
+        "details": "Grab an espresso and a sfogliatella or cornetto before heading to the marina."
+      },
+      {
+        "time": "10:00 AM",
+        "activity": "Coastal Boat Cruise & Swim Stops",
+        "details": "Board a boat along the coast, swim in clear coves, and take scenic photos of the cliffs."
+      },
+      {
+        "time": "01:30 PM",
+        "activity": "Harbor Pasta & Seafood Lunch",
+        "details": "Dock for a seaside lunch featuring fresh pasta, local seafood, and lemon desserts."
+      },
+      {
+        "time": "03:30 PM",
+        "activity": "Positano Stroll",
+        "details": "Wander Positano's stepped lanes, artisan shops, and waterfront views."
+      },
+      {
+        "time": "06:30 PM",
+        "activity": "Sunset Aperitivo",
+        "details": "Relax with a sunset drink overlooking the Tyrrhenian Sea."
+      },
+      {
+        "time": "08:30 PM",
+        "activity": "Coastal Dinner",
+        "details": "Enjoy a relaxed evening meal before heading back to your accommodation."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "slug": "kyoto-temples-bamboo-tea-ceremony",
+    "title": "Ancient Kyoto: Temples, Bamboo & Tea Ceremony",
+    "shortDescription": "Walk the quiet Arashiyama forest at sunrise and experience an authentic matcha ritual.",
+    "destination": "Kyoto, Japan",
+    "category": "Culture",
+    "featured": true,
+    "image": "images/kyoto.jpg",
+    "schedule": [
+      {
+        "time": "06:00 AM",
+        "activity": "Early Wake Up",
+        "details": "Head out early to enjoy quieter paths and soft morning light."
+      },
+      {
+        "time": "07:00 AM",
+        "activity": "Arashiyama Bamboo Grove",
+        "details": "Walk beneath the tall bamboo stalks and explore the nearby riverside paths."
+      },
+      {
+        "time": "08:30 AM",
+        "activity": "Morning Breakfast",
+        "details": "Have a calm breakfast featuring tofu dishes, rice, and warm tea near Tenryu-ji."
+      },
+      {
+        "time": "10:30 AM",
+        "activity": "Traditional Tea Ceremony",
+        "details": "Experience a guided tea ceremony and learn about Japanese hospitality and whisked matcha."
+      },
+      {
+        "time": "01:00 PM",
+        "activity": "Nishiki Market Lunch",
+        "details": "Browse Nishiki Market and grab noodles, katsu, or local street snacks for lunch."
+      },
+      {
+        "time": "03:30 PM",
+        "activity": "Fushimi Inari Shrine Walk",
+        "details": "Walk through the rows of torii gates along the wooded hillside trail."
+      },
+      {
+        "time": "07:30 PM",
+        "activity": "Evening Dinner in Pontocho",
+        "details": "Enjoy a quiet dinner along Pontocho Alley before winding down for the night."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "slug": "costa-rica-rainforest-hot-springs",
+    "title": "Costa Rican Rainforest Canopy & Hot Springs",
+    "shortDescription": "Zipline through cloud forests, spot sloths, and soak in volcanic thermal pools at night.",
+    "destination": "La Fortuna, Costa Rica",
+    "category": "Nature",
+    "featured": true,
+    "image": "images/costarica.jpg",
+    "schedule": [
+      {
+        "time": "06:30 AM",
+        "activity": "Wake Up to Rainforest Sounds",
+        "details": "Start your morning in La Fortuna with views toward the Arenal area."
+      },
+      {
+        "time": "07:30 AM",
+        "activity": "Gallo Pinto & Fruit Breakfast",
+        "details": "Fuel up with gallo pinto (rice and beans), plantains, eggs, fresh tropical fruit, and coffee."
+      },
+      {
+        "time": "09:30 AM",
+        "activity": "Hanging Bridges & Canopy Zipline",
+        "details": "Cross rainforest suspension bridges, spot wildlife, and ride zipline cables through the canopy."
+      },
+      {
+        "time": "01:00 PM",
+        "activity": "Traditional Casado Lunch",
+        "details": "Eat a hearty casado plate with rice, beans, salad, plantains, and grilled protein or veggies."
+      },
+      {
+        "time": "03:00 PM",
+        "activity": "La Fortuna Waterfall Visit",
+        "details": "Hike down to the waterfall and take a refreshing swim in the cool pool below."
+      },
+      {
+        "time": "06:00 PM",
+        "activity": "Volcanic Hot Springs Soak",
+        "details": "Unwind in warm natural thermal pools surrounded by lush greenery."
+      },
+      {
+        "time": "08:30 PM",
+        "activity": "Dinner & Rest",
+        "details": "Have dinner nearby and rest up after an active day."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "slug": "marrakech-medina-desert-stargazing",
+    "title": "Marrakech Medina, Souks & Desert Stargazing",
+    "shortDescription": "Navigate vibrant spice markets by day and ride camels to a Berber camp by sunset.",
+    "destination": "Marrakech, Morocco",
+    "category": "Nature",
+    "featured": true,
+    "image": "images/marrakech.webp",
+    "schedule": [
+      {
+        "time": "08:00 AM",
+        "activity": "Wake Up in a Riad",
+        "details": "Start slow inside a traditional courtyard riad in Marrakech."
+      },
+      {
+        "time": "09:00 AM",
+        "activity": "Moroccan Courtyard Breakfast",
+        "details": "Enjoy mint tea, msemen flatbread, fresh orange juice, honey, and jam."
+      },
+      {
+        "time": "10:30 AM",
+        "activity": "Medina Souks & Historic Sites",
+        "details": "Explore the bustling souks, spices, lanterns, and historic architecture in the medina."
+      },
+      {
+        "time": "01:30 PM",
+        "activity": "Rooftop Tagine Lunch",
+        "details": "Have a tagine lunch with couscous and salads on a shaded rooftop terrace."
+      },
+      {
+        "time": "04:00 PM",
+        "activity": "Transfer Toward the Desert",
+        "details": "Head out of the city toward the desert landscape for late-afternoon activities."
+      },
+      {
+        "time": "05:30 PM",
+        "activity": "Sunset Camel Trek",
+        "details": "Ride camels across the desert terrain as the sun sets over the horizon."
+      },
+      {
+        "time": "08:00 PM",
+        "activity": "Campfire Dinner & Stargazing",
+        "details": "Share a traditional dinner, listen to music, and look up at the night sky away from city lights."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "slug": "lapland-glass-igloo-husky-safari",
+    "title": "Northern Lights Glass Igloo & Husky Safari",
+    "shortDescription": "Mush your own sled team through snowy pine forests and watch the Aurora Borealis from bed.",
+    "destination": "Rovaniemi, Finland",
+    "category": "Adventure",
+    "featured": false,
+    "image": "images/lapland.jpg",
+    "schedule": [
+      {
+        "time": "08:00 AM",
+        "activity": "Wake Up in a Glass Igloo",
+        "details": "Look out over snowy pine trees from your heated glass dome."
+      },
+      {
+        "time": "09:00 AM",
+        "activity": "Arctic Lodge Breakfast",
+        "details": "Warm up with bread, smoked fish, berry preserves, porridge, and hot drinks."
+      },
+      {
+        "time": "10:30 AM",
+        "activity": "Husky Sled Safari",
+        "details": "Get a safety briefing, meet the husky team, and mush along snowy forest trails."
+      },
+      {
+        "time": "01:00 PM",
+        "activity": "Campfire Lunch",
+        "details": "Warm up by a fire with a hot meal and warm berry juice."
+      },
+      {
+        "time": "03:00 PM",
+        "activity": "Sauna & Winter Relaxation",
+        "details": "Relax in a traditional sauna and take a quiet break indoors."
+      },
+      {
+        "time": "06:30 PM",
+        "activity": "Northern Dinner",
+        "details": "Enjoy a hearty warm dinner in town or at the resort."
+      },
+      {
+        "time": "09:30 PM",
+        "activity": "Aurora Borealis Watch",
+        "details": "Keep an eye on the clear night sky for chances to spot the Northern Lights."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "slug": "tuscan-vineyard-bike-pasta-making",
+    "title": "Tuscan Vineyard Bike Tour & Pasta Making",
+    "shortDescription": "Pedal through rolling Chianti hills, taste local wines, and roll fresh pasta from scratch.",
+    "destination": "Chianti, Italy",
+    "category": "Food & Wine",
+    "featured": false,
+    "image": "images/tuscany.jpg",
+    "schedule": [
+      {
+        "time": "07:30 AM",
+        "activity": "Morning Wake Up",
+        "details": "Pack light day essentials and wear comfortable shoes for cycling and walking."
+      },
+      {
+        "time": "08:30 AM",
+        "activity": "Coffee & Pastry Breakfast",
+        "details": "Start the morning with cappuccino and a fresh pastry at a local cafe."
+      },
+      {
+        "time": "09:30 AM",
+        "activity": "Ride into the Chianti Hills",
+        "details": "Head out into the countryside and get set up on a bike for a scenic route."
+      },
+      {
+        "time": "10:30 AM",
+        "activity": "Vineyard Visit & Pasta Workshop",
+        "details": "Tour a vineyard estate and learn how to shape fresh pasta dough and classic sauces."
+      },
+      {
+        "time": "01:30 PM",
+        "activity": "Countryside Lunch",
+        "details": "Sit down to enjoy the pasta you made along with local produce and regional tastings."
+      },
+      {
+        "time": "04:30 PM",
+        "activity": "Hillside Village Walk",
+        "details": "Stroll through a nearby Tuscan village and browse local craft and food shops."
+      },
+      {
+        "time": "08:00 PM",
+        "activity": "Evening Gelato & Stroll",
+        "details": "Grab gelato and take an easy evening walk before heading back."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "slug": "machu-picchu-sunrise-experience",
+    "title": "Inca Trail Express & Machu Picchu Sunrise",
+    "shortDescription": "Hike ancient stone paths and watch morning light spread across the mountain citadel.",
+    "destination": "Cusco / Aguas Calientes, Peru",
+    "category": "Culture",
+    "featured": false,
+    "image": "images/machupicchu.jpg",
+    "schedule": [
+      {
+        "time": "04:30 AM",
+        "activity": "Early Wake Up & Warm Tea",
+        "details": "Get ready early in Aguas Calientes and have a warm herbal tea before heading out."
+      },
+      {
+        "time": "05:30 AM",
+        "activity": "Mountain Shuttle Up",
+        "details": "Take the early bus winding up the mountain road toward the entrance."
+      },
+      {
+        "time": "06:30 AM",
+        "activity": "Machu Picchu Morning Tour",
+        "details": "Enter the citadel in the morning light and explore the terraces, plazas, and stone structures."
+      },
+      {
+        "time": "11:30 AM",
+        "activity": "Scenic Trail Walk",
+        "details": "Take an additional permitted trail or viewpoint path inside the site."
+      },
+      {
+        "time": "01:30 PM",
+        "activity": "Lunch in Aguas Calientes",
+        "details": "Head back down to town for a relaxed lunch."
+      },
+      {
+        "time": "04:00 PM",
+        "activity": "Scenic Train Ride",
+        "details": "Board the train through the valley for the return journey."
+      },
+      {
+        "time": "08:00 PM",
+        "activity": "Evening Dinner & Rest",
+        "details": "Have dinner and get plenty of rest after an early start."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "slug": "bioluminescent-bay-night-kayak",
+    "title": "Bioluminescent Bay Night Kayak",
+    "shortDescription": "Paddle through glowing waters after a sunny beach day and coastal lunch.",
+    "destination": "Vieques, Puerto Rico",
+    "category": "Nature",
+    "featured": false,
+    "image": "images/kayak.jpg",
+    "schedule": [
+      {
+        "time": "08:00 AM",
+        "activity": "Slow Coastal Wake Up",
+        "details": "Enjoy a relaxed morning near the coast."
+      },
+      {
+        "time": "09:00 AM",
+        "activity": "Island Breakfast",
+        "details": "Have breakfast with fresh fruit, sweet bread, eggs, and local coffee."
+      },
+      {
+        "time": "11:00 AM",
+        "activity": "Beach & Swimming Time",
+        "details": "Spend the late morning swimming and relaxing on the beach."
+      },
+      {
+        "time": "01:30 PM",
+        "activity": "Beachside Lunch",
+        "details": "Grab lunch near the water with local specialties and cold drinks."
+      },
+      {
+        "time": "04:00 PM",
+        "activity": "Afternoon Rest",
+        "details": "Take a break from the sun, shower, and get ready for the evening excursion."
+      },
+      {
+        "time": "07:30 PM",
+        "activity": "Bioluminescent Bay Kayak Tour",
+        "details": "Paddle out after dark on a guided kayak tour to see the glowing water light up with movement."
+      },
+      {
+        "time": "09:30 PM",
+        "activity": "Late Snack & Night Air",
+        "details": "Grab a light bite and wind down under the night sky."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "slug": "new-orleans-jazz-creole-crawl",
+    "title": "Jazz Clubs & Creole Food Crawl",
+    "shortDescription": "Taste classic local dishes by day, then hop between live music spots after dark.",
+    "destination": "New Orleans, USA",
+    "category": "Nightlife",
+    "featured": false,
+    "image": "images/jazz.jpg",
+    "schedule": [
+      {
+        "time": "08:30 AM",
+        "activity": "Morning Wake Up",
+        "details": "Start your day in the historic city center."
+      },
+      {
+        "time": "09:30 AM",
+        "activity": "Beignets & Coffee",
+        "details": "Enjoy warm powdered-sugar beignets and coffee to kick off the morning."
+      },
+      {
+        "time": "11:30 AM",
+        "activity": "Historic Neighborhood Walk",
+        "details": "Walk through tree-lined streets and historic architecture."
+      },
+      {
+        "time": "01:30 PM",
+        "activity": "Local Lunch",
+        "details": "Try a classic po'boy, gumbo, or red beans and rice for lunch."
+      },
+      {
+        "time": "04:00 PM",
+        "activity": "Square & Local Shops",
+        "details": "Explore public squares, local art, and neighborhood shops."
+      },
+      {
+        "time": "07:00 PM",
+        "activity": "Creole Dinner",
+        "details": "Sit down for a full evening meal of regional favorites."
+      },
+      {
+        "time": "09:30 PM",
+        "activity": "Live Jazz & Music Night",
+        "details": "Head out for live jazz, brass, and local music performances into the night."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "slug": "byblos-ruins-sunset-boat-ride",
+    "title": "Byblos Phoenician Ruins & Sunset Boat Ride",
+    "shortDescription": "Explore ancient coastal ruins and old souks, then cruise along the shore at sunset.",
+    "destination": "Byblos, Lebanon",
+    "category": "Culture",
+    "featured": false,
+    "image": "images/byblos.jpg",
+    "schedule": [
+      {
+        "time": "08:00 AM",
+        "activity": "Wake Up by the Mediterranean",
+        "details": "Start your morning in Byblos (Jbeil) with fresh sea air."
+      },
+      {
+        "time": "09:00 AM",
+        "activity": "Traditional Lebanese Breakfast",
+        "details": "Enjoy manakish, labneh, olives, fresh vegetables, mint, and tea or coffee."
+      },
+      {
+        "time": "10:30 AM",
+        "activity": "Archaeological Site & Castle",
+        "details": "Walk through the ancient ruins, castle, and coastal history overlooking the water."
+      },
+      {
+        "time": "01:00 PM",
+        "activity": "Old Souk Walk",
+        "details": "Stroll through the stone alleys of the old souk and visit local shops."
+      },
+      {
+        "time": "02:00 PM",
+        "activity": "Harbor Seafood & Meze Lunch",
+        "details": "Have a long lunch by the old harbor with meze, grilled fish, and salads."
+      },
+      {
+        "time": "05:00 PM",
+        "activity": "Sunset Boat Ride",
+        "details": "Head out on a boat along the coast as the sun goes down over the Mediterranean."
+      },
+      {
+        "time": "08:00 PM",
+        "activity": "Evening Drinks & Hangout",
+        "details": "Wind down around the old town or harbor in the evening."
+      }
+    ]
+  }
+]

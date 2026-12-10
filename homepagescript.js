@@ -248,3 +248,53 @@ function openGuide(guideId)
     localStorage.setItem("selectedGuide",guideId)
 }
 //Travel Guide
+
+//Featured Experiences created by Jad
+let featuredContainer = document.getElementById("featuredExperiences")
+let allExperiences = []
+
+async function loadFeaturedExperiences(){
+    if (!featuredContainer) return;
+
+    try{
+        let response = await fetch("data/experiences.json")
+
+        if(!response.ok){
+            throw new Error("HTTP Error: " + response.status)
+        }
+
+        let data = await response.json();
+        let featuredData = data.filter((exp)=> exp.featured).slice(0,6);
+
+        if(featuredData.length === 0){
+            featuredContainer.innerHTML = "<p>No featured experiences available.</p>"
+            return;
+        }
+
+        featuredContainer.innerHTML = "";
+        featuredData.forEach((exp)=>{
+            featuredContainer.appendChild(createFeaturedCard(exp));
+        })
+    }
+    catch (error) {
+    console.error(error);
+    showStatus("Could not load featured experiences. " + error.message, "danger");
+  }
+}
+
+function createFeaturedCard(exp) {
+  let card = document.createElement("a");
+  card.className = "experience-card";
+  card.href = `experience-detail.html?id=${exp.id}`;
+
+  card.innerHTML = `
+    <img src="${exp.image}" alt="${exp.title}">
+    <h3>${exp.title}</h3>
+    <p>${exp.shortDescription}</p>
+  `;
+
+  return card;
+}
+
+loadFeaturedExperiences();
+// Featured Experiences
