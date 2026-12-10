@@ -2,18 +2,22 @@ let searchInput = document.getElementById("experienceSearch")
 let searchBtn = document.getElementById("searchBtn")
 let cardContainer = document.querySelector(".experience-container");
 let noResults = document.createElement("p");
+let searched = "searchedexperience";
 let allExperiences = [];
 
 function filterExperiences() {
-  let searched = searchInput.value.trim().toLowerCase();
+  let theSearch = searchInput.value
+  let cleanedSearch = searchInput.value.trim().toLowerCase();
   let experienceCards = cardContainer.querySelectorAll(".experience-card");
   let results = 0;
+
+  localStorage.setItem(searched, theSearch);
 
   experienceCards.forEach((card) => {
     let title = card.querySelector("h3").textContent.toLowerCase();
     let description = card.querySelector("p").textContent.toLowerCase();
 
-    if (title.includes(searched) || description.includes(searched)) {
+    if (title.includes(cleanedSearch) || description.includes(cleanedSearch)) {
       card.style.display = "";
       results++;
     } else {
@@ -51,6 +55,8 @@ async function loadExperiences(){
         allExperiences.forEach((exp)=>{
             cardContainer.appendChild(createCard(exp));
         })
+
+        filterExperiences();
     }
     catch (error) {
     console.error(error);
@@ -61,7 +67,7 @@ async function loadExperiences(){
 function createCard(exp) {
   let card = document.createElement("a");
   card.className = "experience-card";
-  card.href = `experience-detail.html?id=${exp.id}`;
+  card.href = `experienceDetails.html?id=${exp.id}`;
 
   card.innerHTML = `
     <img src="${exp.image}" alt="${exp.title}">
@@ -79,5 +85,11 @@ searchInput.addEventListener("keydown", (event)=>{
         filterExperiences();
     }
 })
+
+let savedSearch = localStorage.getItem(searched);
+if(savedSearch !== null){
+  searchInput.value = savedSearch
+}
+
 
 loadExperiences();
