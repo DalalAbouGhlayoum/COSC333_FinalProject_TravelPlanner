@@ -990,6 +990,11 @@ footer {
     text-shadow: none;
 }
 
+#more-experiences {
+    align-items: center;
+    margin-top: 20px;
+}
+
 @media (max-width: 720px) {
     .budget-results {
         grid-template-columns: 1fr;
