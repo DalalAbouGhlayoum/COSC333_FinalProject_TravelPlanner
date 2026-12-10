@@ -391,15 +391,19 @@ nav a:hover {
     background: transparent;
 }
 
-.guide-container {
+#guide-container {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
     gap: 25px;
 }
 
-.guide-container h2 {
+#guide-container h2 {
     width: 100%;
+}
+
+.guide-card p{
+    margin-left:15px ;
 }
 
 .guide-card {
