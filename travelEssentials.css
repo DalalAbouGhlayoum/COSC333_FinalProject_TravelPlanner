@@ -1,6 +1,5 @@
 :root{
     --font:rgb(44, 99, 150);
-<<<<<<< Updated upstream
      --deep-blue: #123B50;
     --ocean-teal: #287C85;
     --sand: #E8C99B;
@@ -8,8 +7,6 @@
     --charcoal: #263238;
     --muted-text: #53666D;
     --soft-light: #DCE5E6;
-=======
->>>>>>> Stashed changes
 }
 
 
@@ -19,7 +16,6 @@
     padding: 0;
 }
 
-<<<<<<< Updated upstream
 h1,h3{
    font-family:'Segoe UI',sans-serif;   
 }
@@ -27,28 +23,6 @@ h1,h3{
 p,span{
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     font-weight: 600;
-=======
-img{
-    width: 150px;
-}
-
-header{
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    align-items: center;
-}
-nav{
-    display: flex;
-    gap: 20px;
-    position: absolute;
-    right: 28%;
-}
-
-nav a{
-    text-decoration: none;
-    color: rgb(16, 57, 128);
->>>>>>> Stashed changes
 }
 
 .hero{
@@ -57,11 +31,7 @@ nav a{
     background-size:100% 100% ;
     background-repeat: no-repeat;
     background-position: center;
-<<<<<<< Updated upstream
     height: 450px;
-=======
-    height: 400px;
->>>>>>> Stashed changes
     align-items: center;
 }
 
@@ -85,21 +55,13 @@ nav a{
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-<<<<<<< Updated upstream
     align-items: stretch;
-=======
-    align-items: center;
->>>>>>> Stashed changes
     gap: 25px;
     margin-top: 20px;
     margin-bottom: 20px;
 }
 .card {
     flex: 0 0 45%;  /* doesnt let it grow or shrink and just take 45% of the container's width  */
-<<<<<<< Updated upstream
-=======
-    align-self: flex-start;
->>>>>>> Stashed changes
     box-shadow:0 4px 12px rgb(102, 100, 100);
     border-radius: 20px;
 }
@@ -132,15 +94,6 @@ nav a{
     justify-content: center;
 }
 
-<<<<<<< Updated upstream
-=======
-.card button {
-    margin-left: auto;  /* moves the button to the right */
-    border: none;
-    font-size: 20px;
-}
-
->>>>>>> Stashed changes
 .checklist-items[hidden]{
     display: none;
 }
@@ -156,7 +109,6 @@ nav a{
     font-weight: bold;
 }
 
-<<<<<<< Updated upstream
 .card button {
     margin-left: auto;  /* moves the button to the right */
     border: none;
@@ -168,8 +120,6 @@ select{
   border-radius: 10px;
 }
 
-=======
->>>>>>> Stashed changes
 #customItems{
     display: flex;
     justify-content: center;
@@ -186,27 +136,18 @@ select{
 }
 
 #customItems input{
-<<<<<<< Updated upstream
     border-radius: 10px;
-=======
-    border-radius: 20px;
->>>>>>> Stashed changes
     margin-top: 10px;
     height: 30px;
 }
 
 #customContainer{
-<<<<<<< Updated upstream
     margin-top: 70px;
     background-color: rgb(197, 218, 249);
-=======
-    background-color: rgb(167, 200, 250);
->>>>>>> Stashed changes
     padding: 30px 60px;
     border-radius: 20px;
     box-shadow:0 4px 12px rgb(102, 100, 100);
     
-<<<<<<< Updated upstream
 }
 
 .delete-card-btn,
@@ -294,6 +235,3 @@ footer {
         flex-direction: column;
     }
 }
-=======
-}
->>>>>>> Stashed changes
