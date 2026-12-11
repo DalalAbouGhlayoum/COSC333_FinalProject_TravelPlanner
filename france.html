@@ -4,27 +4,35 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Discover France | TripFolioGo</title>
+    <meta name="description"
+        content="Discover France with TripFolioGo. Explore destinations, attractions, French cuisine, weather and travel tips.">
+    <title> France | TripFolioGo</title>
     <link rel="stylesheet" href="france.css">
+    <script src="france.js" defer></script>
+
 </head>
 
 <body>
 
     <header>
         <div class="logo">
-            <a href="homepage.html"><img src="images\TripFolioGo Travel Logo (1).png" alt="TripFolioGo Logo"></a>
+            <a href="homepage.html">
+                <img src="images/TripFolioGo Travel Logo (1).png" alt="TripFolioGo Logo">
+            </a>
         </div>
+
         <nav>
             <ul>
                 <li><a href="homepage.html">Home</a></li>
                 <li><a href="#destinations">Explore Destinations</a></li>
                 <li><a href="#experiences">Experiences</a></li>
-                <li><a href="#guides">Travel Guides</a></li>
+                <li><a href="#weather">Weather Guide</a></li>
                 <li><a href="language-dictionary.html">Language Dictionaries</a></li>
                 <li><a href="#about">About Us</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
+
         <div class="account">
             <a href="login.html">Login</a>
         </div>
@@ -363,6 +371,108 @@
         </div>
     </section>
 
+    <section class="interactive-weather section-padding" id="weather">
+
+        <div class="section-heading">
+            <p class="section-label">YOUR WEATHER GUIDE</p>
+            <h2>Find your perfect French weather.</h2>
+            <p>
+                Choose a destination and travel month to discover
+                the typical weather conditions during your visit.
+            </p>
+        </div>
+
+        <div class="weather-card">
+
+            <div class="weather-top">
+                <div>
+                    <p class="section-label">EXPLORE THE FORECAST</p>
+                    <h3>Where are you heading?</h3>
+                </div>
+
+                <select id="weatherCity">
+                    <option value="paris">Paris</option>
+                    <option value="nice">Nice</option>
+                    <option value="lyon">Lyon</option>
+                    <option value="marseille">Marseille</option>
+                    <option value="bordeaux">Bordeaux</option>
+                    <option value="chamonix">Chamonix</option>
+                </select>
+            </div>
+
+            <div class="month-selector">
+                <button class="month-btn active" data-month="0">Jan</button>
+                <button class="month-btn" data-month="1">Feb</button>
+                <button class="month-btn" data-month="2">Mar</button>
+                <button class="month-btn" data-month="3">Apr</button>
+                <button class="month-btn" data-month="4">May</button>
+                <button class="month-btn" data-month="5">Jun</button>
+                <button class="month-btn" data-month="6">Jul</button>
+                <button class="month-btn" data-month="7">Aug</button>
+                <button class="month-btn" data-month="8">Sep</button>
+                <button class="month-btn" data-month="9">Oct</button>
+                <button class="month-btn" data-month="10">Nov</button>
+                <button class="month-btn" data-month="11">Dec</button>
+            </div>
+
+            <div class="weather-display">
+
+                <div class="weather-main">
+                    <div>
+                        <p id="weatherCityName">Paris, France</p>
+                        <h2 id="weatherTemperature">--°C</h2>
+                        <p id="weatherDescription">Loading weather...</p>
+                    </div>
+
+                    <div class="weather-icon" id="weatherIcon">🌤️</div>
+                </div>
+
+                <div class="weather-details">
+
+                    <div class="weather-detail">
+                        <span>FEELS LIKE</span>
+                        <h3 id="feelsLike">--°C</h3>
+                    </div>
+
+                    <div class="weather-detail">
+                        <span>RAINFALL</span>
+                        <h3 id="rainfall">-- mm</h3>
+                    </div>
+
+                    <div class="weather-detail">
+                        <span>WIND SPEED</span>
+                        <h3 id="windSpeed">-- km/h</h3>
+                    </div>
+
+                    <div class="weather-detail">
+                        <span>UV INDEX</span>
+                        <h3 id="uvIndex">--</h3>
+                    </div>
+
+                </div>
+
+                <div class="weather-tip">
+                    <span>✦ TRAVEL TIP</span>
+                    <p id="weatherTip">
+                        Checking the weather for your destination...
+                    </p>
+                </div>
+
+            </div>
+
+            <p class="weather-status" id="weatherStatus" aria-live="polite">
+                Loading weather information...
+            </p>
+
+            <p class="weather-disclaimer">
+                *Weather values are historical monthly averages based on 2021–2025 data.
+                Actual conditions may vary.
+            </p>
+
+        </div>
+
+    </section>
+
     <section class="weather section-padding">
         <div class="weather-title">
             <p class="section-label">WHEN TO VISIT</p>
@@ -401,6 +511,7 @@
             </article>
 
         </div>
+
         <p class="weather-note">
             *Temperatures are approximate and vary by region and altitude.
         </p>
