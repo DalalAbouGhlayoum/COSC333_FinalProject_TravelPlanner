@@ -6,14 +6,15 @@
     --charcoal: #263238;
     --muted-text: #53666D;
     --soft-light: #DCE5E6;
+
     --glass: rgba(255,255,255,.65);
     --glass-border: rgba(255,255,255,.75);
     --glass-shadow: 0 8px 30px rgba(0,35,55,.15);
 
-    --turkey-ink: #173B43;
-    --turkey-clay: #B85D3E;
-    --turkey-gold: #C99A52;
-    --turkey-paper: #FBF8F1;
+    --turkey-ink: #123B50;
+    --turkey-clay: #287C85;
+    --turkey-gold: #E8C99B;
+    --turkey-paper: #F7F4EC;
 }
 
 * {
@@ -25,12 +26,13 @@
 }
 
 html {
-    scroll-padding-top: 100px;
+    min-height: 100%;
+    scroll-behavior: smooth;
 }
 
 body {
     min-height: 100vh;
-    background: var(--turkey-paper);
+    background: var(--cream);
     color: var(--charcoal);
     line-height: 1.6;
 }
@@ -40,65 +42,80 @@ a {
     color: inherit;
 }
 
-img {
-    max-width: 100%;
-    display: block;
-}
-
-main {
-    overflow: hidden;
-}
-
 section {
-    padding: 90px 8%;
+    padding: 80px 8%;
+    background: transparent;
 }
-
 h2 {
-    color: var(--turkey-ink);
     font-size: 42px;
-    line-height: 1.2;
-    letter-spacing: -1px;
     text-align: center;
     margin-bottom: 15px;
+    color: var(--deep-blue);
+    text-shadow: none;
+}
+
+section > p {
+    text-align: center;
+    color: var(--muted-text);
+    margin-bottom: 35px;
+    font-size: 19px;
+    text-shadow: none;
 }
 
 .section-heading {
+    width: 100%;
     max-width: 780px;
     margin: 0 auto 45px;
     text-align: center;
 }
 
-.section-heading > p:last-child {
-    color: var(--muted-text);
-    font-size: 17px;
-    margin-top: 12px;
-}
-
-.eyebrow {
-    color: var(--turkey-clay);
+.section-heading .eyebrow {
+    display: block;
+    color: var(--ocean-teal);
     font-size: 12px;
-    font-weight: 750;
+    font-weight: 800;
     letter-spacing: 3px;
-    margin-bottom: 13px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
 }
 
-/* =========================================
-   ORIGINAL TRIPFOLIOGO HEADER
-   ========================================= */
+.section-heading h2 {
+    color: var(--deep-blue);
+    font-size: clamp(32px, 4vw, 46px);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -1px;
+    margin-bottom: 18px;
+    text-align: center;
+}
+
+.section-heading h2::after {
+    content: "";
+    display: block;
+    width: 55px;
+    height: 3px;
+    margin: 20px auto 0;
+    background: var(--sand);
+    border-radius: 5px;
+}
+
+.section-heading > p:last-child {
+    max-width: 620px;
+    margin: 0 auto;
+    color: var(--muted-text);
+    font-size: 16px;
+    line-height: 1.8;
+    text-align: center;
+}
 
 header {
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 18px 7%;
-
-    background: rgba(255, 255, 255, 0.62);
-    backdrop-filter: blur(15px);
-    -webkit-backdrop-filter: blur(15px);
-
+    background: white;
     border-bottom: 1px solid var(--glass-border);
     box-shadow: 0 4px 20px rgba(0, 30, 50, 0.12);
-
     position: sticky;
     top: 0;
     z-index: 1000;
@@ -111,6 +128,13 @@ header {
     color: var(--deep-blue);
 }
 
+.logo img {
+    width: 210px;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
 nav ul {
     display: flex;
     list-style: none;
@@ -118,23 +142,28 @@ nav ul {
 }
 
 nav a {
-    font-size: 14px;
+    display: inline-block;
+    padding: 5px 0;
+    border-bottom: 2px solid transparent;
+    font-size: 16px;
     font-weight: 600;
     color: var(--deep-blue);
-    transition: 0.3s;
+    transition: .3s ease;
 }
 
-nav a:hover {
+nav a:hover,
+nav a.active {
     color: var(--ocean-teal);
 }
 
 .account a {
+    display: inline-block;
     background: rgba(18, 59, 80, 0.9);
     color: white;
     padding: 11px 23px;
     border-radius: 25px;
     font-size: 14px;
-    transition: 0.3s;
+    transition: .3s;
 }
 
 .account a:hover {
@@ -142,20 +171,23 @@ nav a:hover {
     transform: translateY(-3px);
 }
 
-.logo img {
-    width: 150px;
-    height: auto;
-    display: block;
-    object-fit: contain;
+.btn {
+    display: inline-block;
+    padding: 14px 29px;
+    border: none;
+    border-radius: 25px;
+    background: var(--deep-blue);
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .3s;
 }
 
-.header-logo {
-    width: 150px;
+.btn:hover {
+    background: var(--ocean-teal);
+    transform: translateY(-3px);
 }
-
-/* =========================================
-   HERO
-   ========================================= */
 
 .hero {
     min-height: 690px;
@@ -184,8 +216,12 @@ nav a:hover {
 }
 
 .hero .eyebrow {
-    color: #F0C98E;
+    display: inline-block;
+    color: var(--sand);
+    font-size: 12px;
+    font-weight: 800;
     letter-spacing: 4px;
+    margin-bottom: 20px;
 }
 
 .hero h1 {
@@ -205,30 +241,8 @@ nav a:hover {
     margin-bottom: 32px;
 }
 
-.btn {
-    display: inline-block;
-    padding: 14px 28px;
-    border: none;
-    border-radius: 3px;
-    background: var(--turkey-clay);
-    color: white;
-    font-size: 15px;
-    font-weight: 700;
-    cursor: pointer;
-    transition: .3s;
-}
-
-.btn:hover {
-    background: var(--deep-blue);
-    transform: translateY(-3px);
-}
-
-/* =========================================
-   EDITORIAL INTRODUCTION
-   ========================================= */
-
 .turkey-editorial-intro {
-    background: var(--turkey-paper);
+    background: var(--cream);
     display: grid;
     grid-template-columns: 1fr 1fr;
     align-items: center;
@@ -241,16 +255,24 @@ nav a:hover {
     max-width: 590px;
 }
 
+.editorial-copy > .eyebrow {
+    color: var(--ocean-teal);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 17px;
+}
+
 .editorial-copy h2 {
     text-align: left;
     font-size: clamp(36px, 4.5vw, 58px);
-    color: var(--turkey-ink);
+    color: var(--deep-blue);
     line-height: 1.12;
     margin-bottom: 22px;
 }
 
 .editorial-copy h2 em {
-    color: var(--turkey-clay);
+    color: var(--ocean-teal);
     font-style: italic;
     font-weight: 500;
 }
@@ -265,10 +287,16 @@ nav a:hover {
 .text-link {
     display: inline-block;
     margin-top: 10px;
-    color: var(--turkey-clay);
+    color: var(--ocean-teal);
     font-weight: 750;
-    border-bottom: 1px solid var(--turkey-clay);
+    border-bottom: 1px solid var(--ocean-teal);
     padding-bottom: 6px;
+    transition: .3s;
+}
+
+.text-link:hover {
+    color: var(--deep-blue);
+    border-color: var(--deep-blue);
 }
 
 .text-link span {
@@ -283,6 +311,7 @@ nav a:hover {
     width: 100%;
     height: 430px;
     object-fit: cover;
+    border-radius: 5px;
 }
 
 .image-note {
@@ -319,7 +348,7 @@ nav a:hover {
 }
 
 .turkey-fact-strip strong {
-    color: var(--turkey-clay);
+    color: var(--ocean-teal);
     font-family: Georgia, serif;
     font-size: 34px;
 }
@@ -331,41 +360,26 @@ nav a:hover {
     letter-spacing: 1px;
 }
 
-/* =========================================
-   REGIONAL JOURNEYS
-   ========================================= */
-
 .regional-journeys {
-    background: #EDE7DA;
+    background: var(--soft-light);
     padding-top: 95px;
     padding-bottom: 105px;
 }
 
-.regional-heading {
-    max-width: 720px;
-    margin: 0 auto 45px;
-    text-align: center;
-}
-
-.regional-heading h2 {
-    font-size: clamp(34px, 4vw, 50px);
-    margin-bottom: 13px;
-}
-
-.regional-heading > p:last-child {
-    color: var(--muted-text);
-    font-size: 17px;
+.regional-journeys .section-heading {
+    max-width: 750px;
+    margin-bottom: 45px;
 }
 
 .regional-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 18px;
+    gap: 20px;
 }
 
 .regional-card {
     min-height: 330px;
-    padding: 25px 28px;
+    padding: 27px 30px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -375,6 +389,12 @@ nav a:hover {
     background-size: cover;
     background-position: center;
     isolation: isolate;
+    border-radius: 5px;
+    transition: transform .3s;
+}
+
+.regional-card:hover {
+    transform: translateY(-5px);
 }
 
 .regional-card::before {
@@ -382,12 +402,20 @@ nav a:hover {
     position: absolute;
     inset: 0;
     z-index: -1;
-    background: linear-gradient(180deg, rgba(9,30,37,.08), rgba(9,30,37,.82));
+    background: linear-gradient(
+        180deg,
+        rgba(9,30,37,.08),
+        rgba(9,30,37,.85)
+    );
     transition: .35s;
 }
 
 .regional-card:hover::before {
-    background: linear-gradient(180deg, rgba(9,30,37,.02), rgba(9,30,37,.95));
+    background: linear-gradient(
+        180deg,
+        rgba(9,30,37,.05),
+        rgba(9,30,37,.95)
+    );
 }
 
 .regional-istanbul {
@@ -410,7 +438,7 @@ nav a:hover {
     font-size: 11px;
     font-weight: 800;
     letter-spacing: 2px;
-    color: #F4D5A5;
+    color: var(--sand);
 }
 
 .regional-card h3 {
@@ -426,51 +454,58 @@ nav a:hover {
     font-size: 15px;
 }
 
-/* =========================================
-   DESTINATIONS
-   ========================================= */
-
 .destinations {
-    background: var(--turkey-paper);
+    background: var(--cream);
+}
+
+.destinations .section-heading {
+    max-width: 750px;
+    margin-bottom: 45px;
 }
 
 .destination-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 23px;
+    gap: 25px;
 }
 
 .destination-card {
     overflow: hidden;
     background: white;
-    box-shadow: 0 12px 35px rgba(34,45,42,.08);
+    border-radius: 7px;
+    box-shadow: 0 8px 25px rgba(18,59,80,.09);
     transition: transform .3s, box-shadow .3s;
 }
 
 .destination-card:hover {
     transform: translateY(-7px);
-    box-shadow: 0 18px 40px rgba(34,45,42,.14);
+    box-shadow: 0 18px 40px rgba(18,59,80,.16);
 }
 
 .destination-card img {
     width: 100%;
     height: 230px;
     object-fit: cover;
+    transition: transform .5s;
+}
+
+.destination-card:hover img {
+    transform: scale(1.04);
 }
 
 .card-content {
-    padding: 22px;
+    padding: 23px;
 }
 
 .card-number {
-    color: var(--turkey-clay);
+    color: var(--ocean-teal);
     font-size: 11px;
     font-weight: 800;
     letter-spacing: 2px;
 }
 
 .card-content h3 {
-    color: var(--turkey-ink);
+    color: var(--deep-blue);
     font-family: Georgia, serif;
     font-size: 25px;
     margin: 5px 0 8px;
@@ -485,7 +520,7 @@ nav a:hover {
 .card-content a {
     display: inline-block;
     margin-top: 14px;
-    color: var(--turkey-clay);
+    color: var(--ocean-teal);
     font-size: 14px;
     font-weight: 750;
     transition: .3s;
@@ -496,12 +531,13 @@ nav a:hover {
     color: var(--deep-blue);
 }
 
-/* =========================================
-   HISTORICAL PLACES
-   ========================================= */
-
 .attractions {
-    background: #F1EBDD;
+    background: #EAF0EF;
+}
+
+.attractions .section-heading {
+    max-width: 750px;
+    margin-bottom: 45px;
 }
 
 .attraction-layout {
@@ -516,6 +552,7 @@ nav a:hover {
     height: 100%;
     min-height: 490px;
     object-fit: cover;
+    border-radius: 5px;
 }
 
 .attraction-list {
@@ -528,19 +565,19 @@ nav a:hover {
     align-items: flex-start;
     gap: 18px;
     padding: 17px 0;
-    border-bottom: 1px solid #D7CCBA;
+    border-bottom: 1px solid rgba(18,59,80,.15);
 }
 
 .attraction-list article > span {
     flex: 0 0 43px;
-    color: var(--turkey-clay);
+    color: var(--ocean-teal);
     font-family: Georgia, serif;
     font-size: 25px;
     font-weight: 700;
 }
 
 .attraction-list h3 {
-    color: var(--turkey-ink);
+    color: var(--deep-blue);
     font-size: 18px;
     margin-bottom: 5px;
 }
@@ -550,24 +587,24 @@ nav a:hover {
     font-size: 14px;
 }
 
-/* =========================================
-   TURKISH FOOD
-   ========================================= */
-
 .food-section {
-    background: var(--turkey-ink);
+    background: var(--deep-blue);
 }
 
-.food-section .eyebrow {
-    color: #E9BD7D;
+.food-section .section-heading .eyebrow {
+    color: var(--sand);
 }
 
 .food-section .section-heading h2 {
     color: white;
 }
 
+.food-section .section-heading h2::after {
+    background: var(--sand);
+}
+
 .food-section .section-heading > p:last-child {
-    color: rgba(255,255,255,.75);
+    color: rgba(255,255,255,.8);
 }
 
 .food-grid {
@@ -580,6 +617,7 @@ nav a:hover {
     overflow: hidden;
     background: rgba(255,255,255,.08);
     border: 1px solid rgba(255,255,255,.12);
+    border-radius: 5px;
     transition: .3s;
 }
 
@@ -595,11 +633,11 @@ nav a:hover {
 }
 
 .food-card > div {
-    padding: 18px;
+    padding: 19px;
 }
 
 .food-card h3 {
-    color: #F0C98E;
+    color: var(--sand);
     font-family: Georgia, serif;
     font-size: 23px;
     margin-bottom: 8px;
@@ -610,12 +648,13 @@ nav a:hover {
     font-size: 14px;
 }
 
-/* =========================================
-   CULTURE
-   ========================================= */
-
 .culture-section {
-    background: var(--turkey-paper);
+    background: var(--cream);
+}
+
+.culture-section .section-heading {
+    max-width: 750px;
+    margin-bottom: 45px;
 }
 
 .culture-grid {
@@ -637,7 +676,7 @@ nav a:hover {
 }
 
 .culture-card:hover {
-    background: #F0EADF;
+    background: #EAF0EF;
 }
 
 .culture-card span {
@@ -647,7 +686,7 @@ nav a:hover {
 }
 
 .culture-card h3 {
-    color: var(--turkey-ink);
+    color: var(--deep-blue);
     font-family: Georgia, serif;
     font-size: 20px;
     margin-bottom: 9px;
@@ -658,12 +697,13 @@ nav a:hover {
     font-size: 14px;
 }
 
-/* =========================================
-   WEATHER
-   ========================================= */
-
 .weather-section {
-    background: #E8E3D8;
+    background: var(--soft-light);
+}
+
+.weather-section .section-heading {
+    max-width: 750px;
+    margin-bottom: 45px;
 }
 
 .weather-panel {
@@ -673,15 +713,16 @@ nav a:hover {
     grid-template-columns: .9fr 1.4fr;
     gap: 28px;
     padding: 30px;
-    background: rgba(255,255,255,.88);
-    border: 1px solid var(--glass-border);
+    background: rgba(255,255,255,.92);
+    border: 1px solid rgba(18,59,80,.12);
+    border-radius: 10px;
     box-shadow: 0 18px 45px rgba(22,50,54,.1);
 }
 
 .weather-controls label,
 .month-label {
     display: block;
-    color: var(--turkey-ink);
+    color: var(--deep-blue);
     font-weight: 700;
     margin-bottom: 10px;
 }
@@ -691,6 +732,7 @@ nav a:hover {
     padding: 13px 15px;
     margin-bottom: 25px;
     border: 1px solid rgba(18,59,80,.25);
+    border-radius: 5px;
     background: white;
     color: var(--deep-blue);
     font-size: 16px;
@@ -710,6 +752,7 @@ nav a:hover {
 .month-btn {
     padding: 10px 7px;
     border: 1px solid rgba(18,59,80,.2);
+    border-radius: 5px;
     background: var(--cream);
     color: var(--deep-blue);
     font-size: 14px;
@@ -720,15 +763,16 @@ nav a:hover {
 
 .month-btn:hover,
 .month-btn.active {
-    background: var(--turkey-ink);
-    border-color: var(--turkey-ink);
+    background: var(--ocean-teal);
+    border-color: var(--ocean-teal);
     color: white;
 }
 
 .weather-display {
     min-width: 0;
     padding: 25px;
-    background: var(--turkey-ink);
+    background: var(--deep-blue);
+    border-radius: 7px;
     color: white;
 }
 
@@ -747,7 +791,7 @@ nav a:hover {
 }
 
 .weather-month {
-    color: #DCE5E6;
+    color: var(--soft-light);
     font-size: 13px;
 }
 
@@ -764,7 +808,7 @@ nav a:hover {
 }
 
 .weather-description {
-    color: #DCE5E6;
+    color: var(--soft-light);
     text-align: right;
     font-size: 14px;
 }
@@ -780,11 +824,12 @@ nav a:hover {
     padding: 12px 8px;
     text-align: center;
     background: rgba(255,255,255,.1);
+    border-radius: 5px;
 }
 
 .weather-detail span {
     display: block;
-    color: #DCE5E6;
+    color: var(--soft-light);
     font-size: 12px;
     margin-bottom: 5px;
 }
@@ -797,10 +842,11 @@ nav a:hover {
 .weather-tip-box {
     padding: 17px;
     background: rgba(255,255,255,.1);
+    border-radius: 5px;
 }
 
 .weather-tip-box h3 {
-    color: #F0C98E;
+    color: var(--sand);
     font-size: 17px;
     margin-bottom: 5px;
 }
@@ -812,7 +858,7 @@ nav a:hover {
 
 .weather-status {
     margin-top: 13px;
-    color: #DCE5E6;
+    color: var(--soft-light);
     font-size: 12px;
 }
 
@@ -828,30 +874,33 @@ nav a:hover {
     text-align: center;
 }
 
-/* =========================================
-   TRAVEL TIPS
-   ========================================= */
-
 .travel-tips {
-    background: var(--turkey-paper);
+    background: var(--cream);
+}
+
+.travel-tips .section-heading {
+    max-width: 750px;
+    margin: 0 auto 45px;
 }
 
 .tips-grid {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 16px;
+    gap: 17px;
 }
 
 .tip-card {
     padding: 28px 20px;
     text-align: center;
-    background: #F0EADF;
-    border-top: 3px solid var(--turkey-clay);
+    background: #EAF0EF;
+    border-top: 3px solid var(--ocean-teal);
+    border-radius: 5px;
     transition: .3s;
 }
 
 .tip-card:hover {
     transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(18,59,80,.1);
 }
 
 .tip-card span {
@@ -861,7 +910,7 @@ nav a:hover {
 }
 
 .tip-card h3 {
-    color: var(--turkey-ink);
+    color: var(--deep-blue);
     font-size: 18px;
     margin-bottom: 8px;
 }
@@ -870,10 +919,6 @@ nav a:hover {
     color: var(--muted-text);
     font-size: 14px;
 }
-
-/* =========================================
-   BEST TIME TO VISIT
-   ========================================= */
 
 .best-time-section {
     background:
@@ -890,7 +935,11 @@ nav a:hover {
 }
 
 .best-time-content .eyebrow {
-    color: #F0C98E;
+    color: var(--sand);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
 }
 
 .best-time-content h2 {
@@ -906,99 +955,73 @@ nav a:hover {
     margin: 0 auto 28px;
 }
 
-/* =========================================
-   ORIGINAL TRIPFOLIOGO FOOTER
-   ========================================= */
+.best-time-content .btn {
+    background: var(--ocean-teal);
+}
+
+.best-time-content .btn:hover {
+    background: white;
+    color: var(--deep-blue);
+}
 
 footer {
-    background: rgba(10, 45, 62, 0.88);
-    backdrop-filter: blur(15px);
-    -webkit-backdrop-filter: blur(15px);
-
+    background: rgba(10, 45, 62, 0.95);
     color: white;
-    padding: 60px 8% 20px;
-
-    border-top: 1px solid rgba(255, 255, 255, 0.25);
+    padding: 45px 8% 20px;
 }
 
 .footer-content {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
     gap: 35px;
-}
-
-.footer-about {
-    flex: 1 1 200px;
-}
-
-.footer-about h2 {
-    color: white;
-    text-align: left;
-    letter-spacing: 3px;
-    margin-bottom: 12px;
-    text-shadow: none;
-}
-
-.footer-about p {
-    color: var(--soft-light);
-    font-size: 16px;
-    font-style: italic;
-}
-
-.footer-logo {
-    width: 270px;
-    height: auto;
-    display: block;
-    margin-bottom: 15px;
-    object-fit: contain;
+    max-width: 1200px;
+    margin: auto;
 }
 
 .footer-links {
-    flex: 1 1 130px;
     display: flex;
     flex-direction: column;
     gap: 12px;
 }
 
 .footer-links h3 {
-    margin-bottom: 8px;
     color: var(--sand);
+    margin-bottom: 8px;
     font-size: 17px;
 }
 
 .footer-links a {
-    color: var(--soft-light);
-    font-size: 19px;
+    color: #DCE5E6;
+    text-decoration: none;
+    font-size: 14px;
     transition: 0.3s;
 }
 
 .footer-links a:hover {
-    color: white;
+    color: var(--sand);
     padding-left: 5px;
 }
 
 .copyright {
-    border-top: 1px solid rgba(255, 255, 255, 0.2);
-    margin-top: 45px;
-    padding-top: 20px;
     text-align: center;
-    color: var(--soft-light);
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    margin-top: 35px;
+    padding-top: 18px;
+    color: #DCE5E6;
     font-size: 13px;
 }
 
-/* =========================================
-   RESPONSIVE DESIGN
-   ========================================= */
+@media (max-width: 1100px) {
 
-@media (max-width: 1000px) {
     header {
         flex-wrap: wrap;
-        gap: 20px;
+        justify-content: center;
+        gap: 18px 25px;
     }
 
     nav ul {
         flex-wrap: wrap;
+        justify-content: center;
         gap: 15px;
     }
 
@@ -1021,6 +1044,7 @@ footer {
 }
 
 @media (max-width: 900px) {
+
     .turkey-editorial-intro {
         grid-template-columns: 1fr;
     }
@@ -1044,6 +1068,7 @@ footer {
 }
 
 @media (max-width: 720px) {
+
     header {
         flex-direction: column;
         text-align: center;
@@ -1059,12 +1084,30 @@ footer {
         font-size: 13px;
     }
 
-    .logo img {
+    .logo img,
+    .header-logo {
         width: 150px;
     }
 
     section {
         padding: 60px 5%;
+    }
+
+    .section-heading {
+        margin-bottom: 32px;
+    }
+
+    .section-heading h2 {
+        font-size: 32px;
+    }
+
+    .section-heading > p:last-child {
+        font-size: 15px;
+    }
+
+    .section-heading .eyebrow {
+        font-size: 10px;
+        letter-spacing: 2px;
     }
 
     h2 {
@@ -1093,10 +1136,6 @@ footer {
         min-height: 280px;
     }
 
-    .intro-editorial {
-        grid-template-columns: 1fr;
-    }
-
     .turkey-fact-strip {
         grid-template-columns: 1fr;
         gap: 12px;
@@ -1113,6 +1152,10 @@ footer {
     .culture-grid,
     .tips-grid {
         grid-template-columns: 1fr;
+    }
+
+    .destination-card img {
+        height: 240px;
     }
 
     .culture-card {
@@ -1160,6 +1203,7 @@ footer {
 }
 
 @media (max-width: 420px) {
+
     .hero h1 {
         font-size: 38px;
     }
@@ -1174,5 +1218,101 @@ footer {
 
     .footer-logo {
         max-width: 100%;
+    }
+
+    .weather-detail strong {
+        font-size: 14px;
+    }
+}
+
+
+header {
+    padding: 16px 7%;
+    gap: 20px;
+}
+
+.logo img,
+.header-logo {
+    width: 190px;
+    height: auto;
+}
+
+nav ul {
+    gap: 20px;
+}
+
+nav a {
+    font-size: 14px;
+}
+
+footer {
+    padding: 45px 8% 20px;
+}
+
+.footer-content {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-links {
+    gap: 12px;
+}
+
+.footer-links h3 {
+    font-size: 17px;
+}
+
+.footer-links a {
+    font-size: 14px;
+}
+
+@media (max-width: 900px) {
+    header {
+        padding: 14px 5%;
+        gap: 14px;
+    }
+
+    .logo img,
+    .header-logo {
+        width: 165px;
+    }
+
+    nav ul {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .footer-content {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 24px;
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 12px 5%;
+    }
+
+    .logo img,
+    .header-logo {
+        width: 145px;
+    }
+
+    nav ul {
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 22px;
     }
 }
