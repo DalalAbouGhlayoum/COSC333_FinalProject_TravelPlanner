@@ -4,15 +4,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Discover Greece | TripFolioGo</title>
+    <meta name="description"
+        content="Discover Greece with TripFolioGo. Explore destinations, Greek culture, food, experiences and travel information.">
+    <title> Greece | TripFolioGo</title>
     <link rel="stylesheet" href="greece.css">
+    <script src="greece.js" defer></script>
+
 </head>
 
 <body>
+
     <header>
         <div class="logo">
-            <a href="homepage.html"><img src="images\TripFolioGo Travel Logo (1).png" alt="TripFolioGo Logo"
-                    class="header-logo"></a>
+            <a href="homepage.html"><img src="images\TripFolioGo Travel Logo (1).png" alt="TripFolioGo Logo"></a>
         </div>
         <nav>
             <ul>
@@ -21,7 +25,7 @@
                 <li><a href="#experiences">Experiences</a></li>
                 <li><a href="#guides">Travel Guides</a></li>
                 <li><a href="language-dictionary.html">Language Dictionaries</a></li>
-                <li><a href="about.html">About Us</a></li>
+                <li><a href="#about">About Us</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
@@ -123,7 +127,6 @@
             </p>
         </div>
 
-
         <div class="destination-grid">
 
             <article class="destination-card santorini">
@@ -140,10 +143,9 @@
                 </div>
             </article>
 
-
             <article class="destination-card mykonos">
                 <img src="https://images.unsplash.com/photo-1603565816030-6b389eeb23cb?auto=format&fit=crop&w=1000&q=85"
-                    alt="Greek island scenery">
+                    alt="Mykonos Greece">
 
                 <div class="destination-number">02</div>
 
@@ -155,10 +157,9 @@
                 </div>
             </article>
 
-
             <article class="destination-card athens">
                 <img src="https://images.unsplash.com/photo-1603565816030-6b389eeb23cb?auto=format&fit=crop&w=1000&q=85"
-                    alt="Greek architecture">
+                    alt="Athens Greece">
 
                 <div class="destination-number">03</div>
 
@@ -170,10 +171,9 @@
                 </div>
             </article>
 
-
             <article class="destination-card crete">
                 <img src="https://images.unsplash.com/photo-1504512485720-7d83a16ee930?auto=format&fit=crop&w=1000&q=85"
-                    alt="Mediterranean beach">
+                    alt="Crete Mediterranean beach">
 
                 <div class="destination-number">04</div>
 
@@ -205,7 +205,6 @@
             </p>
         </div>
 
-
         <div class="experience-list">
 
             <article class="experience-item">
@@ -226,7 +225,6 @@
                 </div>
             </article>
 
-
             <article class="experience-item reverse">
                 <div class="experience-number">02</div>
 
@@ -245,7 +243,6 @@
                 </div>
             </article>
 
-
             <article class="experience-item">
                 <div class="experience-number">03</div>
 
@@ -263,7 +260,6 @@
                     </p>
                 </div>
             </article>
-
 
             <article class="experience-item reverse">
                 <div class="experience-number">04</div>
@@ -332,7 +328,7 @@
 
             <div class="food-card">
                 <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=800&q=85"
-                    alt="Greek dessert">
+                    alt="Baklava dessert">
                 <div>
                     <span>SWEET MOMENTS</span>
                     <h3>Baklava</h3>
@@ -412,10 +408,110 @@
 
     </section>
 
+    <section class="weather-section" id="weather">
+
+        <div class="weather-heading">
+            <span class="section-tag">06 / GREECE THROUGH THE SEASONS</span>
+            <h2>Find Your Perfect <span>Greek Season.</span></h2>
+            <p>
+                From sunny island days to refreshing winter escapes,
+                discover what the weather has in store for your Greek adventure.
+            </p>
+        </div>
+
+        <div class="weather-card">
+
+            <div class="weather-controls">
+
+                <label for="weatherCity">CHOOSE YOUR DESTINATION</label>
+
+                <select id="weatherCity">
+                    <option value="athens">Athens</option>
+                    <option value="santorini">Santorini</option>
+                    <option value="mykonos">Mykonos</option>
+                    <option value="crete">Crete (Heraklion)</option>
+                    <option value="thessaloniki">Thessaloniki</option>
+                </select>
+
+                <h3>Choose a Month</h3>
+                <p>Select a month to explore Greece's seasonal climate.</p>
+
+                <div class="month-selector">
+                    <button class="month-btn" data-month="0">Jan</button>
+                    <button class="month-btn" data-month="1">Feb</button>
+                    <button class="month-btn" data-month="2">Mar</button>
+                    <button class="month-btn" data-month="3">Apr</button>
+                    <button class="month-btn" data-month="4">May</button>
+                    <button class="month-btn" data-month="5">Jun</button>
+                    <button class="month-btn" data-month="6">Jul</button>
+                    <button class="month-btn" data-month="7">Aug</button>
+                    <button class="month-btn" data-month="8">Sep</button>
+                    <button class="month-btn" data-month="9">Oct</button>
+                    <button class="month-btn" data-month="10">Nov</button>
+                    <button class="month-btn" data-month="11">Dec</button>
+                </div>
+
+            </div>
+
+            <div class="weather-display">
+
+                <div class="weather-top">
+                    <div>
+                        <span class="weather-label">GREECE WEATHER</span>
+                        <h3 id="weatherCityName">Athens, Greece</h3>
+                        <p id="weatherMonth">Loading...</p>
+                    </div>
+
+                    <div class="weather-icon" id="weatherIcon">⏳</div>
+                </div>
+
+                <div class="weather-main">
+                    <h2 id="weatherTemperature">--°C</h2>
+                    <p id="weatherDescription">Loading weather...</p>
+                </div>
+
+                <div class="weather-details">
+
+                    <div class="weather-detail">
+                        <span>FEELS LIKE</span>
+                        <h3 id="feelsLike">--°C</h3>
+                    </div>
+
+                    <div class="weather-detail">
+                        <span>RAINFALL</span>
+                        <h3 id="rainfall">-- mm</h3>
+                    </div>
+
+                    <div class="weather-detail">
+                        <span>WIND SPEED</span>
+                        <h3 id="windSpeed">-- km/h</h3>
+                    </div>
+
+                    <div class="weather-detail">
+                        <span>UV INDEX</span>
+                        <h3 id="uvIndex">--</h3>
+                    </div>
+
+                </div>
+
+                <div class="weather-tip">
+                    <span>✦ YOUR TRAVEL TIP</span>
+                    <p id="weatherTip">
+                        Discover the best way to enjoy Greece in every season.
+                    </p>
+                </div>
+
+                <p class="weather-status" id="weatherStatus">
+                    Weather information will appear here.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
 
     <section class="closing">
-
-        <div class="closing-image"></div>
 
         <div class="closing-content">
             <span>ΚΑΛΟ ΤΑΞΙΔΙ</span>
