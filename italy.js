@@ -1,3 +1,4 @@
+
 const weatherData = {
     Rome: {
         winter: { temp: 10, rain: 75, wind: 13 },
@@ -72,7 +73,7 @@ const monthTemperatureAdjustments = {
     December: -3
 };
 
-const weatherCity = document.getElementById("weatherCity");
+const weatherCity = document.getElementById("citySelect");
 const monthButtons = document.querySelectorAll(".month-btn");
 
 const weatherIcon = document.getElementById("weatherIcon");
@@ -91,12 +92,9 @@ let selectedMonth = "January";
 function updateWeather() {
     const city = weatherCity.value;
     const season = monthSeasons[selectedMonth];
-
     const weather = weatherData[city][season];
 
-    const temperature =
-        weather.temp + monthTemperatureAdjustments[selectedMonth];
-
+    const temperature = weather.temp + monthTemperatureAdjustments[selectedMonth];
     const feelsTemperature = temperature - 1;
 
     let description;
@@ -149,7 +147,6 @@ function updateWeather() {
     rainfall.textContent = `${weather.rain} mm`;
     windSpeed.textContent = `${weather.wind} km/h`;
     uvIndex.textContent = uv;
-
     weatherTip.textContent = tip;
 }
 
@@ -160,7 +157,6 @@ monthButtons.forEach(button => {
         monthButtons.forEach(btn => btn.classList.remove("active"));
 
         this.classList.add("active");
-
         selectedMonth = this.dataset.month;
 
         updateWeather();
@@ -177,7 +173,6 @@ const calculateButton = document.getElementById("calculate");
 const budgetResult = document.getElementById("budget-result");
 
 calculateButton.addEventListener("click", function () {
-
     const days = Number(daysInput.value);
     const people = Number(peopleInput.value);
     const dailyBudget = Number(dailyInput.value);
@@ -195,7 +190,6 @@ calculateButton.addEventListener("click", function () {
     ) {
         budgetResult.textContent =
             "Please enter valid positive numbers in all fields.";
-
         return;
     }
 
