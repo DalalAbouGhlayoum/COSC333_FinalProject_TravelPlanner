@@ -285,7 +285,7 @@ async function loadFeaturedExperiences(){
 function createFeaturedCard(exp) {
   let card = document.createElement("a");
   card.className = "experience-card";
-  card.href = `experience-detail.html?id=${exp.id}`;
+  card.href = `experienceDetails.html?id=${exp.id}`;
 
   card.innerHTML = `
     <img src="${exp.image}" alt="${exp.title}">
