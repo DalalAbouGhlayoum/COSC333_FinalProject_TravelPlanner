@@ -1,0 +1,1233 @@
+:root {
+    --deep-blue: #123B50;
+    --ocean-teal: #287C85;
+    --sand: #E8C99B;
+    --cream: #F7F4EC;
+    --charcoal: #263238;
+    --muted-text: #53666D;
+    --soft-light: #DCE5E6;
+    --glass: rgba(255, 255, 255, 0.65);
+    --glass-border: rgba(255, 255, 255, 0.75);
+    --shadow: 0 8px 30px rgba(0, 35, 55, 0.12);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    min-height: 100vh;
+    background: var(--cream);
+    color: var(--charcoal);
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    padding: 14px 6%;
+    background: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border-bottom: 1px solid var(--glass-border);
+    box-shadow: 0 4px 20px rgba(0, 30, 50, 0.08);
+}
+
+.logo img {
+    width: 190px;
+    height: auto;
+    object-fit: contain;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 22px;
+}
+
+nav a {
+    display: inline-block;
+    padding: 7px 0;
+    border-bottom: 2px solid transparent;
+    color: var(--deep-blue);
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+nav a:hover,
+nav a:focus-visible {
+    color: var(--ocean-teal);
+    border-bottom-color: var(--ocean-teal);
+}
+
+.account a {
+    display: inline-block;
+    padding: 10px 23px;
+    border-radius: 25px;
+    background: var(--deep-blue);
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.account a:hover {
+    background: var(--ocean-teal);
+    transform: translateY(-2px);
+}
+
+.hero {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: 650px;
+    padding: 90px 10%;
+    color: white;
+    background: url("https://s7g10.scene7.com/is/image/barcelo/que-hacer-en-las-maldivas-playa-maldivas") center 55% / cover no-repeat;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(5, 35, 49, 0.78), rgba(5, 35, 49, 0.28), rgba(5, 35, 49, 0.08));
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 720px;
+}
+
+.hero-label {
+    color: var(--sand);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 5px;
+}
+
+.hero h1 {
+    margin: 20px 0;
+    font-size: clamp(42px, 6vw, 76px);
+    line-height: 1.12;
+    font-weight: 700;
+}
+
+.hero-content p {
+    max-width: 570px;
+    margin-bottom: 32px;
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 17px;
+}
+
+.primary-btn {
+    display: inline-block;
+    padding: 14px 32px;
+    border-radius: 30px;
+    background: var(--sand);
+    color: var(--deep-blue);
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.primary-btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+.hero-bottom {
+    position: absolute;
+    z-index: 2;
+    right: 10%;
+    bottom: 28px;
+    left: 10%;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    color: white;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.section-padding {
+    padding: 90px 8%;
+}
+
+.section-tag {
+    color: var(--ocean-teal);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.section-heading {
+    max-width: 750px;
+    margin: 0 auto 50px;
+    text-align: center;
+}
+
+.section-heading h2,
+.intro-content h2,
+.culture-content h2 {
+    margin: 14px 0;
+    color: var(--deep-blue);
+    font-size: clamp(29px, 4vw, 43px);
+    line-height: 1.2;
+}
+
+.section-heading p {
+    color: var(--muted-text);
+    font-size: 15px;
+}
+
+.intro-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+    background: white;
+}
+
+.intro-image {
+    position: relative;
+}
+
+.intro-image img {
+    height: 480px;
+    border-radius: 5px 100px 5px 5px;
+    box-shadow: var(--shadow);
+}
+
+.image-caption {
+    position: absolute;
+    right: 18px;
+    bottom: 18px;
+    padding: 9px 16px;
+    border-radius: 4px;
+    background: rgba(18, 59, 80, 0.85);
+    color: white;
+    font-size: 12px;
+}
+
+.intro-content > p {
+    margin: 17px 0;
+    color: var(--muted-text);
+    font-size: 15px;
+}
+
+.text-link {
+    display: inline-block;
+    margin-top: 15px;
+    color: var(--ocean-teal);
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.text-link:hover {
+    color: var(--deep-blue);
+    transform: translateX(4px);
+}
+
+.text-link span {
+    margin-left: 5px;
+}
+
+.quick-info {
+    background: var(--deep-blue);
+}
+
+.quick-info .section-heading h2 {
+    color: white;
+}
+
+.quick-info .section-heading p {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.quick-info .section-tag {
+    color: var(--sand);
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.info-card {
+    padding: 28px 22px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 5px;
+    background: rgba(255, 255, 255, 0.08);
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.info-card:hover {
+    background: rgba(255, 255, 255, 0.14);
+    transform: translateY(-5px);
+}
+
+.info-icon {
+    font-size: 30px;
+}
+
+.info-card h3 {
+    margin: 10px 0 5px;
+    color: var(--sand);
+    font-size: 18px;
+}
+
+.info-card p {
+    color: rgba(255, 255, 255, 0.82);
+    font-size: 13px;
+}
+
+.atolls-section {
+    background: var(--cream);
+}
+
+.atoll-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.image-card {
+    overflow: hidden;
+    border-radius: 5px;
+    background: white;
+    box-shadow: var(--shadow);
+    transition: 0.35s ease;
+}
+
+.image-card:hover {
+    transform: translateY(-7px);
+}
+
+.image-card img {
+    height: 240px;
+    transition: 0.5s ease;
+}
+
+.image-card:hover img {
+    transform: scale(1.06);
+}
+
+.image-card-content {
+    position: relative;
+    padding: 25px 21px;
+}
+
+.card-number {
+    color: var(--ocean-teal);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.image-card-content h3 {
+    margin: 9px 0;
+    color: var(--deep-blue);
+    font-size: 20px;
+}
+
+.image-card-content p {
+    color: var(--muted-text);
+    font-size: 13px;
+}
+
+.experiences-section {
+    background: white;
+}
+
+.experience-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.experience-card {
+    position: relative;
+    height: 410px;
+    overflow: hidden;
+    border-radius: 5px;
+    background: var(--deep-blue);
+}
+
+.experience-card::after {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent 20%, rgba(5, 30, 45, 0.9));
+    content: "";
+}
+
+.experience-card img {
+    height: 100%;
+    transition: 0.5s ease;
+}
+
+.experience-card:hover img {
+    transform: scale(1.08);
+}
+
+.experience-content {
+    position: absolute;
+    z-index: 2;
+    right: 20px;
+    bottom: 24px;
+    left: 20px;
+    color: white;
+}
+
+.experience-content span {
+    color: var(--sand);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.experience-content h3 {
+    margin: 7px 0;
+    font-size: 22px;
+}
+
+.experience-content p {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 13px;
+}
+
+.places-section {
+    background: #E8F0EF;
+}
+
+.places-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: 300px;
+    gap: 22px;
+}
+
+.place-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 5px;
+    background: var(--deep-blue);
+}
+
+.place-large {
+    grid-row: span 2;
+}
+
+.place-card img {
+    height: 100%;
+    transition: 0.5s ease;
+}
+
+.place-card:hover img {
+    transform: scale(1.06);
+}
+
+.place-card::after {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent 20%, rgba(5, 30, 45, 0.88));
+    content: "";
+}
+
+.place-overlay {
+    position: absolute;
+    z-index: 2;
+    right: 25px;
+    bottom: 25px;
+    left: 25px;
+    color: white;
+}
+
+.place-overlay span {
+    color: var(--sand);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.place-overlay h3 {
+    margin: 5px 0;
+    font-size: 25px;
+}
+
+.place-overlay p {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 13px;
+}
+
+.food-section {
+    background: var(--cream);
+}
+
+.food-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.food-card {
+    overflow: hidden;
+    border-radius: 5px;
+    background: white;
+    box-shadow: var(--shadow);
+    transition: 0.3s ease;
+}
+
+.food-card:hover {
+    transform: translateY(-7px);
+}
+
+.food-card img {
+    height: 260px;
+}
+
+.food-content {
+    padding: 25px;
+}
+
+.food-content h3 {
+    margin-bottom: 10px;
+    color: var(--deep-blue);
+    font-size: 21px;
+}
+
+.food-content p {
+    color: var(--muted-text);
+    font-size: 13px;
+}
+
+.stay-section {
+    background: white;
+}
+
+.stay-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.stay-card {
+    position: relative;
+    height: 420px;
+    overflow: hidden;
+    border-radius: 5px;
+    background: var(--deep-blue);
+    box-shadow: var(--shadow);
+}
+
+.stay-card::after {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent 25%, rgba(5, 30, 45, 0.9));
+    content: "";
+}
+
+.stay-card img {
+    height: 100%;
+    transition: 0.5s ease;
+}
+
+.stay-card:hover img {
+    transform: scale(1.07);
+}
+
+.stay-content {
+    position: absolute;
+    z-index: 2;
+    right: 23px;
+    bottom: 25px;
+    left: 23px;
+    color: white;
+}
+
+.stay-content h3 {
+    margin-bottom: 8px;
+    font-size: 23px;
+}
+
+.stay-content p {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 13px;
+}
+
+.weather-section {
+    position: relative;
+    overflow: hidden;
+    background: var(--deep-blue);
+    color: white;
+}
+
+.weather-background {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(rgba(18, 59, 80, 0.9), rgba(18, 59, 80, 0.96)), url("https://mir-s3-cdn-cf.behance.net/project_modules/max_3840/ff8dea179829629.65007ddf96d30.jpg") center / cover no-repeat;
+}
+
+.weather-container {
+    position: relative;
+    z-index: 1;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.weather-heading {
+    max-width: 750px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.weather-heading .section-tag {
+    color: var(--sand);
+}
+
+.weather-heading h2 {
+    margin: 14px 0;
+    color: white;
+    font-size: clamp(30px, 4vw, 43px);
+}
+
+.weather-heading p {
+    color: rgba(255, 255, 255, 0.82);
+    font-size: 15px;
+}
+
+.weather-dashboard {
+    padding: 35px;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.97);
+    box-shadow: var(--shadow);
+    color: var(--charcoal);
+}
+
+.weather-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid var(--soft-light);
+}
+
+.weather-small-label {
+    color: var(--ocean-teal);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.weather-top h3 {
+    margin-top: 5px;
+    color: var(--deep-blue);
+    font-size: 22px;
+}
+
+.weather-top select {
+    min-width: 180px;
+    padding: 12px 15px;
+    border: 1px solid var(--soft-light);
+    border-radius: 5px;
+    outline: none;
+    background: white;
+    color: var(--deep-blue);
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.weather-top select:focus {
+    border-color: var(--ocean-teal);
+}
+
+.weather-main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 30px;
+    padding: 30px 0;
+}
+
+.weather-current {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.weather-icon {
+    font-size: 65px;
+}
+
+.weather-current h2 {
+    color: var(--deep-blue);
+    font-size: 55px;
+    line-height: 1.1;
+}
+
+.weather-current p {
+    margin-top: 5px;
+    color: var(--ocean-teal);
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.weather-current span {
+    color: var(--muted-text);
+    font-size: 12px;
+}
+
+.weather-details {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.weather-detail {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 18px 10px;
+    border-radius: 5px;
+    background: #E8F0EF;
+    text-align: center;
+}
+
+.detail-icon {
+    font-size: 23px;
+}
+
+.weather-detail div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.weather-detail div span {
+    color: var(--muted-text);
+    font-size: 11px;
+}
+
+.weather-detail strong {
+    color: var(--deep-blue);
+    font-size: 15px;
+}
+
+.weather-status {
+    padding: 12px 15px;
+    border-left: 4px solid var(--ocean-teal);
+    background: #E8F0EF;
+    color: var(--muted-text);
+    font-size: 12px;
+}
+
+.seasonal-guide {
+    margin-top: 35px;
+    padding-top: 30px;
+    border-top: 1px solid var(--soft-light);
+}
+
+.seasonal-heading h3 {
+    margin: 7px 0;
+    color: var(--deep-blue);
+    font-size: 24px;
+}
+
+.seasonal-heading p {
+    color: var(--muted-text);
+    font-size: 13px;
+}
+
+.month-buttons {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 10px;
+    margin-top: 22px;
+}
+
+.month-buttons button {
+    padding: 11px 8px;
+    border: 1px solid #D6E1E0;
+    border-radius: 4px;
+    background: white;
+    color: var(--deep-blue);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.month-buttons button:hover,
+.month-buttons button.active {
+    border-color: var(--ocean-teal);
+    background: var(--ocean-teal);
+    color: white;
+}
+
+.month-information {
+    margin-top: 22px;
+    padding: 22px;
+    border-left: 4px solid var(--ocean-teal);
+    border-radius: 4px;
+    background: #E8F0EF;
+}
+
+.month-information h4 {
+    margin-bottom: 7px;
+    color: var(--deep-blue);
+    font-size: 18px;
+}
+
+.month-information p {
+    color: var(--muted-text);
+    font-size: 13px;
+}
+
+.culture-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+    background: white;
+}
+
+.culture-image img {
+    height: 480px;
+    border-radius: 5px 5px 100px 5px;
+    box-shadow: var(--shadow);
+}
+
+.culture-content > p {
+    margin: 16px 0;
+    color: var(--muted-text);
+    font-size: 14px;
+}
+
+.transport-section {
+    background: var(--cream);
+}
+
+.transport-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.transport-card {
+    padding: 35px 25px;
+    border-radius: 5px;
+    background: white;
+    box-shadow: var(--shadow);
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.transport-card:hover {
+    transform: translateY(-6px);
+}
+
+.transport-icon {
+    font-size: 40px;
+}
+
+.transport-card h3 {
+    margin: 13px 0 8px;
+    color: var(--deep-blue);
+    font-size: 20px;
+}
+
+.transport-card p {
+    color: var(--muted-text);
+    font-size: 13px;
+}
+
+.transport-image {
+    max-width: 900px;
+    margin: 45px auto 0;
+    text-align: center;
+}
+
+.transport-image img {
+    height: 350px;
+    border-radius: 5px;
+    box-shadow: var(--shadow);
+}
+
+.transport-image p {
+    margin-top: 12px;
+    color: var(--muted-text);
+    font-size: 13px;
+}
+
+.tips-section {
+    background: white;
+}
+
+.tips-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0 45px;
+}
+
+.tip-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 22px 0;
+    border-bottom: 1px solid var(--soft-light);
+}
+
+.tip-item > span {
+    flex-shrink: 0;
+    color: var(--ocean-teal);
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.tip-item h3 {
+    margin-bottom: 5px;
+    color: var(--deep-blue);
+    font-size: 16px;
+}
+
+.tip-item p {
+    color: var(--muted-text);
+    font-size: 13px;
+}
+
+.final-cta {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 430px;
+    padding: 75px 8%;
+    overflow: hidden;
+    background: url("https://wanderon-images.gumlet.io/blogs/new/2024/04/how-glowing-beaches-of-vaadhoo-island-in-maldives-created.png") center / cover no-repeat;
+    color: white;
+    text-align: center;
+}
+
+.cta-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(8, 43, 59, 0.76);
+}
+
+.cta-content {
+    position: relative;
+    z-index: 1;
+    max-width: 750px;
+}
+
+.cta-content > span {
+    color: var(--sand);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.cta-content h2 {
+    margin: 18px 0;
+    color: white;
+    font-size: clamp(30px, 4vw, 46px);
+    line-height: 1.25;
+}
+
+.cta-content p {
+    margin-bottom: 28px;
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 14px;
+}
+
+footer {
+    padding: 45px 8% 20px;
+    background: rgba(10, 45, 62, 0.95);
+    color: white;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 35px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer-about img {
+    width: 220px;
+    margin-bottom: 15px;
+}
+
+.footer-about p {
+    max-width: 260px;
+    color: #DCE5E6;
+    font-size: 13px;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-links h3 {
+    margin-bottom: 8px;
+    color: var(--sand);
+    font-size: 17px;
+}
+
+.footer-links a {
+    color: #DCE5E6;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+.footer-links a:hover {
+    padding-left: 5px;
+    color: var(--sand);
+}
+
+.copyright {
+    max-width: 1200px;
+    margin: 35px auto 0;
+    padding-top: 18px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    color: #DCE5E6;
+    font-size: 13px;
+    text-align: center;
+}
+
+@media (max-width: 1100px) {
+    header {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav {
+        order: 3;
+        width: 100%;
+    }
+
+    nav ul {
+        gap: 12px 20px;
+    }
+
+    .atoll-grid,
+    .experience-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .info-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .section-padding {
+        padding: 70px 6%;
+    }
+
+    header {
+        padding: 14px 5%;
+    }
+
+    .logo img {
+        width: 160px;
+    }
+
+    nav ul {
+        gap: 8px 15px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 560px;
+        padding: 65px 7%;
+        background-position: center;
+    }
+
+    .hero-bottom {
+        right: 7%;
+        left: 7%;
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .intro-section,
+    .culture-section {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .intro-image img,
+    .culture-image img {
+        height: 350px;
+    }
+
+    .places-grid {
+        grid-auto-rows: 250px;
+    }
+
+    .food-grid,
+    .stay-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .weather-main {
+        grid-template-columns: 1fr;
+    }
+
+    .weather-details {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .transport-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+    }
+
+    .hero-bottom {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .info-grid,
+    .atoll-grid,
+    .experience-grid,
+    .food-grid,
+    .stay-grid,
+    .tips-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .image-card img {
+        height: 230px;
+    }
+
+    .experience-card,
+    .stay-card {
+        height: 350px;
+    }
+
+    .places-grid {
+        grid-template-columns: 1fr;
+        grid-auto-rows: 270px;
+    }
+
+    .place-large {
+        grid-row: auto;
+    }
+
+    .weather-dashboard {
+        padding: 22px 17px;
+    }
+
+    .weather-top {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .weather-top select {
+        width: 100%;
+    }
+
+    .weather-current {
+        gap: 12px;
+    }
+
+    .weather-current h2 {
+        font-size: 43px;
+    }
+
+    .weather-icon {
+        font-size: 48px;
+    }
+
+    .weather-details {
+        gap: 7px;
+    }
+
+    .weather-detail {
+        padding: 13px 5px;
+    }
+
+    .weather-detail div span {
+        font-size: 10px;
+    }
+
+    .weather-detail strong {
+        font-size: 12px;
+    }
+
+    .month-buttons {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .transport-image img {
+        height: 250px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .footer-about img {
+        width: 190px;
+    }
+
+    .final-cta {
+        min-height: 370px;
+    }
+}
