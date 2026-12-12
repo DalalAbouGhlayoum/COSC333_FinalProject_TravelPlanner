@@ -296,74 +296,17 @@ if ("IntersectionObserver" in window) {
 
 //Travel Guide
 
-const travelGuides = [
-    {
-        id: "booking",
-        title: "Booking Your Trip",
-        image: "images/BookingPic.png",
-        description: "Learn how to find flights and choose the right accommodation."
-    },
-    {
-        id: "airport",
-        title: "Airport Guide",
-        image: "images/AirportGuide.png",
-        description: "Understand check-in, security, boarding, and baggage claim."
-    },
-    {
-        id: "transportation",
-        title: "Transportation Abroad",
-        image: "images/TransportAbroad.png",
-        description: "Explore trains, buses, taxis, and rental cars."
-    },
-    {
-        id: "accommodation",
-        title: "Accommodation Guide",
-        image: "images/Accomdation.jpg",
-        description: "Find the right place to stay during your trip."
-    },
-    {
-        id: "budget",
-        title: "Budget Management",
-        image: "images/BudgetManagement.png",
-        description: "Manage your travel expenses and avoid overspending."
-    },
-    {
-        id: "travel-safety",
-        title: "Travel Safety",
-        image: "images/TravelSafety.png",
-        description: "Learn how to protect yourself and your belongings."
-    },
-    {
-        id: "cultural-etiquette",
-        title: "Cultural Etiquette",
-        image: "images/Cultural.png",
-        description: "Discover local customs and traditions."
-    },
-    {
-        id: "solo",
-        title: "Solo Travel Guide",
-        image: "images/SoloTravel.png",
-        description: "Get tips for planning and enjoying solo trips."
-    },
-    {
-        id: "first-time",
-        title: "First-Time Traveler Guide",
-        image: "images/FirstTime.png",
-        description: "Everything beginners should know before traveling."
-    },
-    {
-        id: "sustainable",
-        title: "Sustainable Travel",
-        image: "images/SustainableTravel.png",
-        description: "Discover ways to travel responsibly."
-    }
-];
+async function loadTravelGuideCards() {  //async allows us to await since json file takes time to load so we wait before we use its data
+    try {
+        let response = await fetch("TravelGuideCards.json");  //fetch sends a retrieve request for json file
+        if (!response.ok) { //retrieval unsuccessful then,
+            throw new Error("HTTP Error: " + response.status);
+        }
+        let cards = await response.json(); //reads body of response and parses json text into js
+        const guideContainer = document.getElementById("guide-container")
 
-const guideContainer=document.getElementById("guide-container")
-
-travelGuides.forEach(guide=>{
-
-    guideContainer.innerHTML+=`
+        cards.forEach(guide => {
+            guideContainer.innerHTML += `
     <article class="guide-card">
                 <img src="${guide.image}" alt="">
                 <h3>${guide.title}</h3>
@@ -371,11 +314,69 @@ travelGuides.forEach(guide=>{
                 <a href="travelGuide.html" onclick="openGuide('${guide.id}')">Read More</a>
             </article>
     `
-})
+        })
 
-function openGuide(guideId)
-{
-    localStorage.setItem("selectedGuide",guideId)
+
+    } catch (error) {
+        console.error(error);
+    }
 }
 
+function openGuide(guideId) {
+    localStorage.setItem("selectedGuide", guideId)
+}
+
+loadTravelGuideCards()
+
 //Travel Guide
+//Travel Guide
+
+//Featured Experiences created by Jad
+let featuredContainer = document.getElementById("featuredExperiences")
+let allExperiences = []
+
+async function loadFeaturedExperiences(){
+    if (!featuredContainer) return;
+
+    try{
+        let response = await fetch("data/experiences.json")
+
+        if(!response.ok){
+            throw new Error("HTTP Error: " + response.status)
+        }
+
+        let data = await response.json();
+        let featuredData = data.filter((exp)=> exp.featured).slice(0,6);
+
+        if(featuredData.length === 0){
+            featuredContainer.innerHTML = "<p>No featured experiences available.</p>"
+            return;
+        }
+
+        featuredContainer.innerHTML = "";
+        featuredData.forEach((exp)=>{
+            featuredContainer.appendChild(createFeaturedCard(exp));
+        })
+    }
+    catch (error) {
+    console.error(error);
+    showStatus("Could not load featured experiences. " + error.message, "danger");
+  }
+}
+
+function createFeaturedCard(exp) {
+  let card = document.createElement("a");
+  card.className = "experience-card";
+  card.href = `experienceDetails.html?id=${exp.id}`;
+
+  card.innerHTML = `
+    <img src="${exp.image}" alt="${exp.title}">
+    <h3>${exp.title}</h3>
+    <p>${exp.shortDescription}</p>
+  `;
+
+  return card;
+}
+
+loadFeaturedExperiences();
+// Featured Experiences
