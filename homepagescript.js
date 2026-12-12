@@ -298,7 +298,7 @@ if ("IntersectionObserver" in window) {
 
 async function loadTravelGuideCards() {  //async allows us to await since json file takes time to load so we wait before we use its data
     try {
-        let response = await fetch("TravelGuideCards.json");  //fetch sends a retrieve request for json file
+        let response = await fetch("data/TravelGuideCards.json");  //fetch sends a retrieve request for json file
         if (!response.ok) { //retrieval unsuccessful then,
             throw new Error("HTTP Error: " + response.status);
         }
@@ -328,7 +328,6 @@ function openGuide(guideId) {
 
 loadTravelGuideCards()
 
-//Travel Guide
 //Travel Guide
 
 //Featured Experiences created by Jad
