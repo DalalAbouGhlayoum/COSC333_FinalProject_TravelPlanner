@@ -295,9 +295,14 @@ if ("IntersectionObserver" in window) {
 
 async function loadTravelGuideCards() {
     try {
+<<<<<<< HEAD
         const response = await fetch("TravelGuideCards.json");
 
         if (!response.ok) {
+=======
+        let response = await fetch("data/TravelGuideCards.json");  //fetch sends a retrieve request for json file
+        if (!response.ok) { //retrieval unsuccessful then,
+>>>>>>> 07aa2dfa6a28bf9a80aae95ec8d29f01feae6dd5
             throw new Error("HTTP Error: " + response.status);
         }
 
@@ -347,10 +352,14 @@ loadTravelGuideCards();
 
 const featuredContainer = document.getElementById("featuredExperiences");
 
+<<<<<<< HEAD
 async function loadFeaturedExperiences() {
     if (!featuredContainer) {
         return;
     }
+=======
+//Travel Guide
+>>>>>>> 07aa2dfa6a28bf9a80aae95ec8d29f01feae6dd5
 
     try {
         const response = await fetch("data/experiences.json");
