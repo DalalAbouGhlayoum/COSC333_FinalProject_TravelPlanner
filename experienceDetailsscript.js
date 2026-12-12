@@ -47,10 +47,15 @@ async function loadExperienceDetails() {
 
     document.title = `${exp.title} | TripFolioGo`;
 
+    let weatherText = exp.weather || "Weather info unavailable";
+
     detailContainer.innerHTML = `
       <img src="${exp.image}" alt="${exp.title}" class="detail-image">
       <h1 class="detail-title">${exp.title}</h1>
-      <p class="detail-meta">${exp.destination} • ${exp.category}</p>
+      <div class="detail-badges">
+        <p class="detail-meta">${exp.destination} • ${exp.category}</p>
+        <span class="detail-weather">${weatherText}</span>
+      </div>
       <p class="detail-description">${exp.shortDescription}</p>
 
       <h2 class="schedule-heading">Plan for the Day</h2>
