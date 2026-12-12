@@ -1497,3 +1497,42 @@ footer {
     max-width: 100%;
     text-align: center;
 }
+
+
+dialog {
+    width:50%;
+    margin: auto;
+    padding: 30px;
+    border: none;
+    border-radius: 15px;
+    background-color: var(--cream);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+dialog::backdrop {
+    background-color: rgba(0,0,0,0.6);
+}
+
+dialog h2 {
+    color: var(--deep-blue);
+    margin-bottom: 20px;
+}
+
+dialog h3 {
+    color: var(--ocean-teal);
+    margin-top: 15px;
+}
+
+dialog p {
+    color: var(--charcoal);
+    font-weight: normal;
+    margin-top: 8px;
+}
+
+.close-btn {
+    float: right;
+    border: none;
+    background: none;
+    font-size: 28px;
+    cursor: pointer;
+}
