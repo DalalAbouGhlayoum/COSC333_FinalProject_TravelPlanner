@@ -1,0 +1,51 @@
+
+[
+    {
+        "title": "Travel Documents",
+        "description": "Keep all your important travel documents ready before departure.",
+        "image": "images/passportImage.jpg",
+        "items": ["Passport", "Visa", "Flight Tickets", "Hotel Reservations", "Travel Insurance"]
+    },
+    {
+        "title": "Packing Checklist",
+        "description": "Pack your clothing and everything you'll need during your trip.",
+        "image": "images/packingList.png",
+        "items": ["Clothes", "Shoes", "Underwear", "Socks", "Jacket", "Sleepwear"]
+    },
+    {
+        "title": "Carry-on Essentials",
+        "description": "Keep your most important belongings within easy reach during your flight.",
+        "image": "images/carryOnPic.png",
+        "items": ["Phone", "Wallet", "Headphones", "Power Bank", "Book", "Snacks"]
+    },
+    {
+        "title": "Travel Gadgets",
+        "description": "Bring the technology and accessories that make traveling easier.",
+        "image": "images/TravelGadgets.png",
+        "items": ["Phone Charger", "Universal Adapter", "Camera", "Laptop", "USB Cable"]
+    },
+    {
+        "title": "Health & Personal Care",
+        "description": "Don't forget your personal hygiene and health essentials.",
+        "image": "images/selfcarepic.png",
+        "items": ["Toothbrush", "Toothpaste", "Shampoo", "Medications", "Sunscreen", "Hand Sanitizer"]
+    },
+    {
+        "title": "Money Essentials",
+        "description": "Make sure you have access to your money while traveling.",
+        "image": "images/Money.png",
+        "items": ["Cash", "Credit/Debit Cards", "Emergency Money"]
+    },
+    {
+        "title": "Travel Apps",
+        "description": "Prepare useful apps to help you navigate and organize your trip.",
+        "image": "images/TravelApps.png",
+        "items": ["Google Maps", "Translation App", "Airline App", "Booking App"]
+    },
+    {
+        "title": "Last-Minute Checks",
+        "description": "Complete these final checks before leaving your home.",
+        "image": "images/last-minChecks.png",
+        "items": ["Check Weather", "Charge Devices", "Lock Doors", "Check Flight Status"]
+    }
+]
