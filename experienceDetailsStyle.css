@@ -17,9 +17,28 @@
   margin-bottom: 0.4rem;
 }
 
+.detail-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 1rem;
+}
+
 .detail-meta {
   opacity: 0.75;
-  margin-bottom: 1rem;
+  margin-bottom: 0;
+}
+
+.detail-weather {
+  display: inline-block;
+  background-color: #fff8e7;
+  color: #5c4300;
+  border: 1px solid #eed9a4;
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 0.3rem 0.85rem;
+  border-radius: 999px;
 }
 
 .schedule-heading {
