@@ -8,7 +8,7 @@
     <link rel="stylesheet" href="homepagestyle.css">
     <script src="travelGuide.js" defer></script>
     <script src="homepagescript.js" defer></script>
-    
+
 </head>
 
 <body>
@@ -23,6 +23,7 @@
                 <li><a href="#destinations">Explore Destinations</a></li>
                 <li><a href="#experiences">Experiences</a></li>
                 <li><a href="#guides">Travel Guides</a></li>
+                <li><a href="travelEssentials.html">Travel Essentials</a></li>
                 <li><a href="language-dictionary.html">Language Dictionaries</a></li>
                 <li><a href="about.html">About Us</a></li>
                 <li><a href="#contact">Contact</a></li>
@@ -198,9 +199,9 @@
     </section>
 
     <section id="guides" class="guides">
-         <div id="guide-container">
+        <div id="guide-container">
             <h2>Travel Guides & Tips</h2>
-              </div>
+        </div>
     </section>
 
     <section id="about" class="chooseUs">
@@ -285,7 +286,7 @@
             </div>
         </div>
     </section>
-    
+
     <footer>
         <div class="footer-content">
 
@@ -312,8 +313,8 @@
 
             <div class="footer-links">
                 <h3>Legal</h3>
-                <a href="#">Privacy Policy</a>
-                <a href="#">Terms & Conditions</a>
+                <a href="#" onclick="document.getElementById('privacy').showModal(); return false;">Privacy Policy</a>
+                <a href="#" onclick="document.getElementById('terms').showModal(); return false;">Terms & Conditions</a>
             </div>
 
         </div>
@@ -322,6 +323,72 @@
             <p>© 2026 All Rights Reserved.</p>
         </div>
     </footer>
+
+
+    <dialog id="privacy">
+        <form method="dialog">
+            <button class="close-btn">×</button>
+        </form>
+        <h2>Privacy Policy</h2>
+        <h3>1. Purpose of the Website</h3>
+        <p>
+            TripFolioGo provides travel-planning information and tools, including
+            destination suggestions, travel guides, travel essentials checklists,
+            and language dictionaries to help users prepare for their trips.
+        </p>
+
+        <h3>2. Use of Website Content</h3>
+        <p>
+            All content, images, and designs on TripFolioGo are intended for
+            personal and informational use. Users may not copy, redistribute,
+            or use website content for commercial purposes without permission.
+        </p>
+
+    
+        <h3>3. Personal Checklists and Saved Information</h3>
+        <p>
+            TripFolioGo allows users to create, customize, and manage personal
+            travel checklists. Checklist items and preferences may be saved in
+            the user's browser using localStorage. Clearing browser data may
+            result in the loss of saved checklist information.
+        </p>
+    </dialog>
+
+
+
+    <dialog id="terms">
+        <form method="dialog">
+            <button class="close-btn">×</button>
+        </form>
+
+        <h2>Terms & Conditions</h2>
+
+        <h3>1. Purpose of the Website</h3>
+        <p>
+            TripFolioGo is a travel-planning website designed to help users organize their trips and discover useful travel information. 
+            Our features include destination exploration, travel guides, travel essentials checklists, language dictionaries, and travel recommendations.
+        </p>
+
+        <h3>2. User Responsibilities</h3>
+        <p>
+            Users agree to use TripFolioGo responsibly and for lawful purposes.
+            They are responsible for checking their travel documents, visa requirements,
+            and entry regulations before traveling. Users should also verify prices and,
+            availability directly with service providers.
+        </p>
+
+
+        <h3>3. Limitation of Responsibility</h3>
+        <p>
+            TripFolioGo provides travel information and planning tools for general
+            guidance. We are not responsible for travel disruptions, booking issues,
+            changes in travel regulations, or losses resulting from reliance on
+            information provided on the website or services offered by third parties.
+        </p>
+
+
+    </dialog>
+
 </body>
 
 </html>
