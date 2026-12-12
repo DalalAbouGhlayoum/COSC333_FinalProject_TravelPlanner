@@ -1,0 +1,176 @@
+.getInTouch, .helpCenter {
+    text-align: center;
+    color: var(--ocean-teal);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.faqSection {
+    max-width: 880px;
+    margin: 0 auto;
+    padding-bottom: 35px;
+}
+
+.faqList {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.faqItem {
+    background: var(--glass);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--glass-border);
+    border-radius: 18px;
+    box-shadow: var(--glass-shadow);
+    overflow: hidden;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.faqItem:hover {
+    transform: translateY(-2px);
+    background: rgba(255, 255, 255, 0.85);
+}
+
+.faqQuestion {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 20px 24px;
+    background: transparent;
+    border: none;
+    text-align: left;
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--deep-blue);
+    cursor: pointer;
+}
+
+.faqQuestion:hover {
+    color: var(--ocean-teal);
+}
+
+.faqIcon {
+    font-size: 24px;
+    font-weight: 500;
+    color: var(--ocean-teal);
+    line-height: 1;
+    transition: transform 0.25s ease;
+    flex-shrink: 0;
+}
+
+.faqItem.open .faqIcon {
+    transform: rotate(45deg);
+}
+
+.faqAnswer {
+    display: none;
+    padding: 0 24px 20px;
+    border-top: 1px solid rgba(18, 59, 80, 0.1);
+}
+
+.faqItem.open .faqAnswer {
+    display: block;
+    padding-top: 14px;
+}
+
+.faqAnswer p {
+    margin: 0;
+    color: var(--muted-text);
+    font-size: 15px;
+    text-align: left;
+}
+
+.contactSection {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding-top: 40px;
+    padding-bottom: 80px;
+    scroll-margin-top: 85px;
+}
+
+.contactGrid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 28px;
+    align-items: stretch;
+}
+
+.contactCard {
+    flex: 1 1 360px;
+    min-width: 0;
+    background: var(--glass);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--glass-border);
+    border-radius: 18px;
+    padding: 28px;
+    box-shadow: var(--glass-shadow);
+}
+
+.contactCard h3 {
+    color: var(--deep-blue);
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.contactCard > p {
+    color: var(--muted-text);
+    font-size: 15px;
+    margin-bottom: 18px;
+    text-align: left;
+}
+
+.contactList {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.contactList li {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    padding-top: 14px;
+    border-top: 1px solid rgba(18, 59, 80, 0.1);
+}
+
+.contactList strong {
+    color: var(--deep-blue);
+    font-size: 14px;
+}
+
+.contactList span,
+.contactList a {
+    color: var(--muted-text);
+    font-size: 15px;
+}
+
+.contactList a {
+    color: var(--ocean-teal);
+    font-weight: 600;
+}
+
+.contactList a:hover {
+    color: var(--deep-blue);
+}
+
+@media (max-width: 1246px) {
+    .faqList,
+    .contactList {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 700px) {
+    .faqList,
+    .contactList {
+        flex-direction: column;
+    }
+}
