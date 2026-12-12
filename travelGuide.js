@@ -1,6 +1,6 @@
 async function loadGuides() {  //async allows us to await since json file takes time to load so we wait before we use its data
     try {
-        let response = await fetch("data/guides.json");  //fetch sends a retrieve request for json file
+        let response = await fetch("guides.json");  //fetch sends a retrieve request for json file
         //await pauses the function execution until the request finished
         //respone stores the server's response which stores the json but not converted into js
         if (!response.ok) { //retrieval unsuccessful then,

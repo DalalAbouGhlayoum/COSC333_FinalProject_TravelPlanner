@@ -1,9 +1,7 @@
 .detail-page {
-  display: flex;
-  flex-direction: column;
   max-width: 850px;
-  margin: 32px auto;
-  padding: 0 20px;
+  margin: 2rem auto;
+  padding: 0 1.25rem;
 }
 
 .detail-image {
@@ -12,46 +10,27 @@
   object-fit: cover;
   border-radius: 12px;
   display: block;
-  margin-bottom: 24px;
+  margin-bottom: 1.5rem;
 }
 
 .detail-title {
-  margin-bottom: 6px;
-}
-
-.detail-badges {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 10px;
-  margin-bottom: 16px;
+  margin-bottom: 0.4rem;
 }
 
 .detail-meta {
   opacity: 0.75;
-  margin-bottom: 0;
-}
-
-.detail-weather {
-  display: inline-block;
-  background-color: #fff8e7;
-  color: #5c4300;
-  border: 1px solid #eed9a4;
-  font-weight: 600;
-  font-size: 14px;
-  padding: 5px 14px;
-  border-radius: 999px;
+  margin-bottom: 1rem;
 }
 
 .schedule-heading {
-  margin-top: 32px;
-  margin-bottom: 16px;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
 }
 
 .schedule-item {
   display: flex;
-  gap: 20px;
-  padding: 16px 0;
+  gap: 1.25rem;
+  padding: 1rem 0;
   border-bottom: 1px solid rgba(0, 0, 0, 0.12);
 }
 
@@ -60,28 +39,7 @@
   font-weight: 700;
 }
 
-#experienceDetail {
-  display: flex;
-  flex-direction: row;
-}
-
 #backBtn {
-  margin: 20px;
-  margin-top: 10px;
-}
-
-@media (max-width: 1246px) {
-  #experienceDetail {
-    flex-direction: column;
-  }
-}
-
-@media (max-width: 700px) {
-  #experienceDetail {
-    flex-direction: column;
-  }
-
-  #experienceDetail .schedule-item {
-    flex-direction: column;
-  }
+    margin: 20px;
+    margin-top: 10px;
 }

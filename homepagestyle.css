@@ -58,7 +58,8 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 18px 7%;
+    padding: 16px 7%;
+    gap: 20px;
     background: white;
     border-bottom: 1px solid var(--glass-border);
     box-shadow: 0 4px 20px rgba(0, 30, 50, 0.12);
@@ -67,15 +68,9 @@ header {
     z-index: 1000;
 }
 
-.logo a {
-    font-size: 27px;
-    font-weight: bold;
-    letter-spacing: 3px;
-    color: var(--deep-blue);
-}
-
-.logo img {
-    width: 210px;
+.logo img,
+.header-logo {
+    width: 190px;
     height: auto;
     display: block;
     object-fit: contain;
@@ -83,18 +78,19 @@ header {
 
 nav ul {
     display: flex;
+    align-items: center;
     list-style: none;
-    gap: 25px;
+    gap: 20px;
 }
 
 nav a {
     display: inline-block;
     padding: 5px 0;
     border-bottom: 2px solid transparent;
-    font-size: 16px;
+    font-size: 14px;
     font-weight: 600;
     color: var(--deep-blue);
-    transition: .3s ease;
+    transition: 0.3s ease;
 }
 
 nav a:hover,
@@ -109,7 +105,7 @@ nav a.active {
     padding: 11px 23px;
     border-radius: 25px;
     font-size: 14px;
-    transition: .3s;
+    transition: 0.3s;
 }
 
 .account a:hover {
@@ -117,24 +113,47 @@ nav a.active {
     transform: translateY(-3px);
 }
 
-.btn {
-    display: inline-block;
-    padding: 14px 29px;
-    border: none;
-    border-radius: 25px;
-    background: var(--deep-blue);
-    color: white;
-    font-size: 15px;
-    font-weight: 700;
-    cursor: pointer;
-    transition: .3s;
+@media (max-width: 900px) {
+    header {
+        padding: 14px 5%;
+        gap: 14px;
+    }
+
+    .logo img,
+    .header-logo {
+        width: 165px;
+    }
+
+    nav ul {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
 }
 
-.btn:hover {
-    background: var(--ocean-teal);
-    transform: translateY(-3px);
-}
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        padding: 12px 5%;
+    }
 
+    .logo img,
+    .header-logo {
+        width: 145px;
+    }
+
+    nav ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+}
 
 .hero {
     min-height: 650px;
