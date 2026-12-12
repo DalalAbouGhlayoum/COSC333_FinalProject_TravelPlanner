@@ -1,31 +1,10 @@
-header{
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-around;
-    align-items: center;
-    padding: 15px;
-    
-}
 
-.logo img {
-    width: 210px;
-}
-
-
-nav{
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 25px;
-    margin-right: 170px;
-}
-
-nav a{
+nav a {
     text-decoration: none;
     font-size: 16px;
     font-weight: 600;
     color: var(--deep-blue);
-    font-family:'Segoe UI',sans-serif;
+    font-family: 'Segoe UI', sans-serif;
     padding: 5px 0;
 }
 
@@ -33,7 +12,7 @@ nav a:hover {
     color: var(--ocean-teal);
 }
 
-img{
+img {
     width: 100px;
 }
 
@@ -42,6 +21,7 @@ footer {
     color: white;
     padding: 45px 8% 20px;
     margin-top: 80px;
+    width: 100%;
 }
 
 .footer-content {
@@ -85,31 +65,65 @@ footer {
     font-size: 13px;
 }
 
+
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    width: 100%;
+    padding: 15px;
+    background-color: white;
+    flex-wrap: wrap;
+}
+
+.logo img {
+    width: 210px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 25px;
+    margin: 0;
+}
+
 nav ul {
     display: flex;
     list-style: none;
     gap: 25px;
     flex-wrap: wrap;
     justify-content: center;
+    margin: 0;
+    padding: 0;
 }
 
 @media (max-width: 1246px) {
+
     header {
         flex-direction: column;
         justify-content: center;
-        gap: 12px;
-        padding: 12px;
+        align-items: center;
+        gap: 5px;
+        padding: 10px;
     }
 
     .logo img {
-        width: 160px;
-        margin-left: 0;       
+        width: 150px;
+        display: block;
+        margin: 0 auto;
     }
 
-    nav {   
+    nav {
         justify-content: center;
-        gap: 10px 18px; 
-        margin: 0px;      /* row gap, column gap */
+        margin: 0;
+        width: 100%;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 10px 18px;
     }
 
     nav a {

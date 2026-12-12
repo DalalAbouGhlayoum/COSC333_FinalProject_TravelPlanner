@@ -27,8 +27,8 @@ p,span{
 
 .hero{
     display: flex;
-    background-image:url(images/airplaneImage.png);
-    background-size:100% 100% ;
+    background-image:url(images/airplaneBackground.jpg);
+    background-size:100% 120% ;
     background-repeat: no-repeat;
     background-position: center;
     height: 450px;

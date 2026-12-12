@@ -1,0 +1,252 @@
+:root {
+    --font: rgb(44, 99, 150);
+    --deep-blue: #123B50;
+    --ocean-teal: #287C85;
+    --sand: #E8C99B;
+    --cream: #F7F4EC;
+    --charcoal: #263238;
+    --muted-text: #53666D;
+    --soft-light: #DCE5E6;
+}
+
+body {
+    background-color: var(--cream);
+}
+
+
+* {
+    box-sizing: border-box;
+    margin: 0px;
+}
+
+
+#guideHeader img {
+    height: 400px;
+    width: 100%;
+}
+
+#guideHeader h1,
+#guideHeader p {
+    margin-left: 20px;
+    margin-top: 15px;
+}
+
+#guideHeader h1 {
+    color: var(--font);
+}
+
+.data h2,
+.quickTips h2 {
+    text-align: center;
+}
+.quickTips h2{
+    color:var(--sand);
+
+}
+
+.data h2{
+    color: var(--font);
+}
+
+
+#relatedGuides {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+#cards {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    
+}
+
+#cards img {
+    height: 250px;
+    width: 350px;
+    border-radius: 10px;
+}
+
+.relatedCard {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    align-items: center;
+}
+
+button{
+    margin-bottom: 10px;
+}
+
+#guideData {
+    display: flex;
+    margin-right: 70px;
+}
+
+#sectionsContainer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 50px;
+    margin-bottom: 15px;
+    margin-left: 20px;
+    margin-top: 50px;
+}
+
+.data,
+.quickTips,.relatedCard {
+    border-radius: 30px;
+    box-shadow: 0 4px 12px rgb(102, 100, 100);
+}
+
+.quickTips {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 520px;
+    width: 400px;
+    color: white;
+    background-color: var(--deep-blue);
+    margin-top: 120px;
+}
+
+.data {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 500px;
+    height: 300px;
+    margin-top: 5px
+}
+
+li {
+    margin-top: 20px;
+    font-weight: 600;
+  margin-right: 6px;
+}
+
+#relatedGuides h2 {
+    text-align: center;
+    margin-top: 20px;
+}
+
+button {
+    color: white;
+    background-color: var(--deep-blue);
+    border-radius: 15px;
+    padding: 5px 10px;
+}
+
+
+@media (max-width: 1300px) {
+
+    #guideData {
+        justify-content: center;
+        flex-wrap: wrap;
+        margin-right: 0;
+        gap: 25px;
+    }
+
+    .data {
+        width: 450px;
+    }
+
+    .quickTips {
+        width: 450px;
+        height: 300px;
+        margin-top: 0px;
+    }
+
+    #sectionsContainer {
+        gap: 25px;
+        margin-left: 0;
+    }
+
+    #cards img {
+        width: 300px;
+        height: 220px;
+    }
+}
+
+
+@media (max-width: 670px) {
+    #guideHeader img {
+        height: 220px;
+        object-fit: cover;
+    }
+
+    #guideHeader h1,
+    #guideHeader p {
+        margin-left: 15px;
+        margin-right: 15px;
+    }
+
+    #guideData {
+        flex-direction: column;
+        align-items: center;
+        margin-right: 0;
+        gap: 20px;
+    }
+
+    #sectionsContainer {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        margin: 25px 10px;
+    }
+
+    .data {
+        width: 500px;
+        height: 300px;
+        padding: 25px 15px;
+    }
+
+    .quickTips {
+        width: 500px;
+        height: 300px;
+        margin-top: 10px;
+        padding: 25px 15px;
+    }
+
+    li {
+        margin-top: 15px;
+        margin-right: 0;
+    }
+
+    #relatedGuides {
+        align-items: center;
+    }
+
+    #cards {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .relatedCard {
+        width: 95%;
+        margin-top: 15px;
+        padding: 15px;
+    }
+
+    #cards img {
+        width: 100%;
+        max-width: 350px;
+        height: 220px;
+        object-fit: cover;
+    }
+
+    #relatedGuides h2 {
+        margin: 20px 10px;
+    }
+
+    button {
+        padding: 8px 15px;
+    }
+}
