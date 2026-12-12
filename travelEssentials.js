@@ -4,7 +4,7 @@
 //savedItems: object used to store states of the checkboxes
 async function loadEssentials() {  //async allows us to await since json file takes time to load so we wait before we use its data
     try {
-        let response = await fetch("datra/travelEssentials.json");  //fetch sends a retrieve request for json file
+        let response = await fetch("data/travelEssentials.json");  //fetch sends a retrieve request for json file
         if (!response.ok) { //retrieval unsuccessful then,
             throw new Error("HTTP Error: " + response.status);
         }
