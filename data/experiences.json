@@ -7,6 +7,7 @@
     "destination": "Göreme, Turkey",
     "category": "Adventure",
     "featured": true,
+    "weather": "12°C • Crisp & Clear Dawn",
     "image": "images/cappadocia.webp",
     "schedule": [
       {
@@ -69,6 +70,7 @@
     "destination": "Tokyo, Japan",
     "category": "Food & Wine",
     "featured": true,
+    "weather": "16°C • Partly Cloudy & Mild",
     "image": "images/tsukiji.jpg",
     "schedule": [
       {
@@ -116,6 +118,7 @@
     "destination": "Amalfi Coast, Italy",
     "category": "Adventure",
     "featured": true,
+    "weather": "22°C • Sunny & Coastal Breeze",
     "image": "images/amalfi.jpg",
     "schedule": [
       {
@@ -163,6 +166,7 @@
     "destination": "Kyoto, Japan",
     "category": "Culture",
     "featured": true,
+    "weather": "15°C • Calm & Clear Morning",
     "image": "images/kyoto.jpg",
     "schedule": [
       {
@@ -210,6 +214,7 @@
     "destination": "La Fortuna, Costa Rica",
     "category": "Nature",
     "featured": true,
+    "weather": "25°C • Warm & Humid Rainforest",
     "image": "images/costarica.jpg",
     "schedule": [
       {
@@ -257,6 +262,7 @@
     "destination": "Marrakech, Morocco",
     "category": "Nature",
     "featured": true,
+    "weather": "24°C • Sunny & Dry Desert Evening",
     "image": "images/marrakech.webp",
     "schedule": [
       {
@@ -304,6 +310,7 @@
     "destination": "Rovaniemi, Finland",
     "category": "Adventure",
     "featured": false,
+    "weather": "-6°C • Snowy & Clear Arctic Night",
     "image": "images/lapland.jpg",
     "schedule": [
       {
@@ -351,6 +358,7 @@
     "destination": "Chianti, Italy",
     "category": "Food & Wine",
     "featured": false,
+    "weather": "19°C • Sunny & Pleasant Hills",
     "image": "images/tuscany.jpg",
     "schedule": [
       {
@@ -398,6 +406,7 @@
     "destination": "Cusco / Aguas Calientes, Peru",
     "category": "Culture",
     "featured": false,
+    "weather": "14°C • Cool Mountain Morning",
     "image": "images/machupicchu.jpg",
     "schedule": [
       {
@@ -445,6 +454,7 @@
     "destination": "Vieques, Puerto Rico",
     "category": "Nature",
     "featured": false,
+    "weather": "27°C • Warm & Calm Night",
     "image": "images/kayak.jpg",
     "schedule": [
       {
@@ -492,6 +502,7 @@
     "destination": "New Orleans, USA",
     "category": "Nightlife",
     "featured": false,
+    "weather": "23°C • Warm & Lively Evening",
     "image": "images/jazz.jpg",
     "schedule": [
       {
@@ -539,6 +550,7 @@
     "destination": "Byblos, Lebanon",
     "category": "Culture",
     "featured": false,
+    "weather": "20°C • Sunny & Sea Breeze",
     "image": "images/byblos.jpg",
     "schedule": [
       {
