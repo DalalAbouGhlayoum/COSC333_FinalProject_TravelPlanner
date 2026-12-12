@@ -7,9 +7,9 @@
     --muted-text: #53666D;
     --soft-light: #DCE5E6;
     --egypt-gold: #C58A35;
-    --glass: rgba(255,255,255,.65);
-    --glass-border: rgba(255,255,255,.75);
-    --glass-shadow: 0 8px 30px rgba(0,35,55,.15);
+    --glass: rgba(255, 255, 255, .65);
+    --glass-border: rgba(255, 255, 255, .75);
+    --glass-shadow: 0 8px 30px rgba(0, 35, 55, .15);
 }
 
 * {
@@ -76,7 +76,7 @@ section {
     border-radius: 5px;
 }
 
-.section-heading > p:last-child {
+.section-heading>p:last-child {
     max-width: 620px;
     margin: auto;
     color: var(--muted-text);
@@ -121,6 +121,13 @@ header {
     color: var(--deep-blue);
 }
 
+.logo img {
+    width: 210px;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
 nav ul {
     display: flex;
     list-style: none;
@@ -134,20 +141,22 @@ nav a {
     font-size: 16px;
     font-weight: 600;
     color: var(--deep-blue);
-    transition: 0.3s;
+    transition: .3s ease;
 }
 
-nav a:hover {
+nav a:hover,
+nav a.active {
     color: var(--ocean-teal);
 }
 
 .account a {
+    display: inline-block;
     background: rgba(18, 59, 80, 0.9);
     color: white;
     padding: 11px 23px;
     border-radius: 25px;
     font-size: 14px;
-    transition: 0.3s;
+    transition: .3s;
 }
 
 .account a:hover {
@@ -155,12 +164,24 @@ nav a:hover {
     transform: translateY(-3px);
 }
 
-.logo img {
-    width: 210px;
-    height: auto;
-    display: block;
-    object-fit: contain;
+.btn {
+    display: inline-block;
+    padding: 14px 29px;
+    border: none;
+    border-radius: 25px;
+    background: var(--deep-blue);
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .3s;
 }
+
+.btn:hover {
+    background: var(--ocean-teal);
+    transform: translateY(-3px);
+}
+
 
 .hero {
     min-height: 690px;
@@ -169,7 +190,7 @@ nav a:hover {
     padding: 90px 10%;
     color: white;
     background:
-        linear-gradient(90deg, rgba(11,35,43,.88), rgba(11,35,43,.25)),
+        linear-gradient(90deg, rgba(11, 35, 43, .88), rgba(11, 35, 43, .25)),
         url("https://commons.wikimedia.org/wiki/Special:FilePath/Giza_pyramid_complex_4fr.jpg?width=1800") center 48% / cover no-repeat;
 }
 
@@ -191,10 +212,10 @@ nav a:hover {
     letter-spacing: -2px;
 }
 
-.hero-content > p:not(.eyebrow) {
+.hero-content>p:not(.eyebrow) {
     max-width: 630px;
     margin-bottom: 32px;
-    color: rgba(255,255,255,.92);
+    color: rgba(255, 255, 255, .92);
     font-size: 19px;
     line-height: 1.8;
 }
@@ -225,7 +246,7 @@ nav a:hover {
     font-weight: 500;
 }
 
-.intro-content > p:not(.eyebrow) {
+.intro-content>p:not(.eyebrow) {
     margin-bottom: 17px;
     color: var(--muted-text);
     font-size: 17px;
@@ -268,7 +289,7 @@ nav a:hover {
     bottom: 18px;
     left: 18px;
     padding: 9px 13px;
-    background: rgba(18,59,80,.9);
+    background: rgba(18, 59, 80, .9);
     color: white;
     font-size: 10px;
     font-weight: 700;
@@ -278,7 +299,7 @@ nav a:hover {
 .fact-strip {
     grid-column: 1 / -1;
     display: grid;
-    grid-template-columns: repeat(3,1fr);
+    grid-template-columns: repeat(3, 1fr);
     padding: 25px 0;
     border-top: 1px solid #D8D0C3;
     border-bottom: 1px solid #D8D0C3;
@@ -298,7 +319,7 @@ nav a:hover {
 
 .fact-strip strong {
     color: var(--ocean-teal);
-    font-family: Georgia,serif;
+    font-family: Georgia, serif;
     font-size: 34px;
 }
 
@@ -315,7 +336,7 @@ nav a:hover {
 
 .regional-grid {
     display: grid;
-    grid-template-columns: repeat(2,minmax(0,1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 20px;
 }
 
@@ -344,7 +365,7 @@ nav a:hover {
     position: absolute;
     inset: 0;
     z-index: -1;
-    background: linear-gradient(180deg,rgba(9,30,37,.08),rgba(9,30,37,.88));
+    background: linear-gradient(180deg, rgba(9, 30, 37, .08), rgba(9, 30, 37, .88));
 }
 
 .nile-card {
@@ -363,7 +384,7 @@ nav a:hover {
     background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Alexandria_Corniche_(cropped).jpeg?width=1100");
 }
 
-.regional-card > span {
+.regional-card>span {
     color: var(--sand);
     font-size: 11px;
     font-weight: 800;
@@ -373,13 +394,13 @@ nav a:hover {
 .regional-card h3 {
     margin-bottom: 7px;
     color: white;
-    font-family: Georgia,serif;
-    font-size: clamp(25px,3vw,37px);
+    font-family: Georgia, serif;
+    font-size: clamp(25px, 3vw, 37px);
 }
 
 .regional-card p {
     max-width: 440px;
-    color: rgba(255,255,255,.9);
+    color: rgba(255, 255, 255, .9);
     font-size: 15px;
 }
 
@@ -389,7 +410,7 @@ nav a:hover {
 
 .destination-grid {
     display: grid;
-    grid-template-columns: repeat(3,minmax(0,1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 25px;
 }
 
@@ -397,13 +418,13 @@ nav a:hover {
     overflow: hidden;
     border-radius: 7px;
     background: white;
-    box-shadow: 0 8px 25px rgba(18,59,80,.09);
-    transition: transform .3s ease,box-shadow .3s ease;
+    box-shadow: 0 8px 25px rgba(18, 59, 80, .09);
+    transition: transform .3s ease, box-shadow .3s ease;
 }
 
 .destination-card:hover {
     transform: translateY(-7px);
-    box-shadow: 0 18px 40px rgba(18,59,80,.16);
+    box-shadow: 0 18px 40px rgba(18, 59, 80, .16);
 }
 
 .destination-card img {
@@ -422,7 +443,7 @@ nav a:hover {
     padding: 23px;
 }
 
-.card-content > span {
+.card-content>span {
     color: var(--ocean-teal);
     font-size: 11px;
     font-weight: 800;
@@ -432,7 +453,7 @@ nav a:hover {
 .card-content h3 {
     margin: 5px 0 8px;
     color: var(--deep-blue);
-    font-family: Georgia,serif;
+    font-family: Georgia, serif;
     font-size: 25px;
 }
 
@@ -486,13 +507,13 @@ nav a:hover {
     align-items: flex-start;
     gap: 18px;
     padding: 17px 0;
-    border-bottom: 1px solid rgba(18,59,80,.15);
+    border-bottom: 1px solid rgba(18, 59, 80, .15);
 }
 
-.attraction-list article > span {
+.attraction-list article>span {
     flex: 0 0 43px;
     color: var(--ocean-teal);
-    font-family: Georgia,serif;
+    font-family: Georgia, serif;
     font-size: 25px;
     font-weight: 700;
 }
@@ -524,27 +545,27 @@ nav a:hover {
     background: var(--sand);
 }
 
-.food-section .section-heading > p:last-child {
-    color: rgba(255,255,255,.8);
+.food-section .section-heading>p:last-child {
+    color: rgba(255, 255, 255, .8);
 }
 
 .food-grid {
     display: grid;
-    grid-template-columns: repeat(4,minmax(0,1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 20px;
 }
 
 .food-card {
     overflow: hidden;
-    border: 1px solid rgba(255,255,255,.12);
+    border: 1px solid rgba(255, 255, 255, .12);
     border-radius: 5px;
-    background: rgba(255,255,255,.08);
+    background: rgba(255, 255, 255, .08);
     transition: .3s;
 }
 
 .food-card:hover {
     transform: translateY(-7px);
-    background: rgba(255,255,255,.13);
+    background: rgba(255, 255, 255, .13);
 }
 
 .food-card img {
@@ -554,19 +575,19 @@ nav a:hover {
     background: var(--soft-light);
 }
 
-.food-card > div {
+.food-card>div {
     padding: 19px;
 }
 
 .food-card h3 {
     margin-bottom: 8px;
     color: var(--sand);
-    font-family: Georgia,serif;
+    font-family: Georgia, serif;
     font-size: 23px;
 }
 
 .food-card p {
-    color: rgba(255,255,255,.85);
+    color: rgba(255, 255, 255, .85);
     font-size: 14px;
 }
 
@@ -576,7 +597,7 @@ nav a:hover {
 
 .culture-grid {
     display: grid;
-    grid-template-columns: repeat(4,minmax(0,1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     border-top: 1px solid #D8D0C3;
     border-bottom: 1px solid #D8D0C3;
 }
@@ -605,7 +626,7 @@ nav a:hover {
 .culture-card h3 {
     margin-bottom: 9px;
     color: var(--deep-blue);
-    font-family: Georgia,serif;
+    font-family: Georgia, serif;
     font-size: 20px;
 }
 
@@ -625,10 +646,10 @@ nav a:hover {
     gap: 28px;
     margin: auto;
     padding: 30px;
-    border: 1px solid rgba(18,59,80,.12);
+    border: 1px solid rgba(18, 59, 80, .12);
     border-radius: 10px;
-    background: rgba(255,255,255,.95);
-    box-shadow: 0 18px 45px rgba(22,50,54,.1);
+    background: rgba(255, 255, 255, .95);
+    box-shadow: 0 18px 45px rgba(22, 50, 54, .1);
 }
 
 .weather-controls label,
@@ -643,7 +664,7 @@ nav a:hover {
     width: 100%;
     margin-bottom: 25px;
     padding: 13px 15px;
-    border: 1px solid rgba(18,59,80,.25);
+    border: 1px solid rgba(18, 59, 80, .25);
     border-radius: 5px;
     outline: none;
     background: white;
@@ -657,13 +678,13 @@ nav a:hover {
 
 .month-grid {
     display: grid;
-    grid-template-columns: repeat(3,minmax(0,1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 9px;
 }
 
 .month-btn {
     padding: 10px 7px;
-    border: 1px solid rgba(18,59,80,.2);
+    border: 1px solid rgba(18, 59, 80, .2);
     border-radius: 5px;
     background: var(--cream);
     color: var(--deep-blue);
@@ -694,7 +715,7 @@ nav a:hover {
     align-items: center;
     gap: 12px;
     padding-bottom: 22px;
-    border-bottom: 1px solid rgba(255,255,255,.2);
+    border-bottom: 1px solid rgba(255, 255, 255, .2);
 }
 
 .weather-location {
@@ -729,7 +750,7 @@ nav a:hover {
 
 .weather-details {
     display: grid;
-    grid-template-columns: repeat(4,minmax(0,1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 10px;
     padding: 22px 0;
 }
@@ -737,7 +758,7 @@ nav a:hover {
 .weather-detail {
     padding: 12px 8px;
     border-radius: 5px;
-    background: rgba(255,255,255,.1);
+    background: rgba(255, 255, 255, .1);
     text-align: center;
 }
 
@@ -756,7 +777,7 @@ nav a:hover {
 .weather-tip-box {
     padding: 17px;
     border-radius: 5px;
-    background: rgba(255,255,255,.1);
+    background: rgba(255, 255, 255, .1);
 }
 
 .weather-tip-box h3 {
@@ -794,7 +815,7 @@ nav a:hover {
 
 .tips-grid {
     display: grid;
-    grid-template-columns: repeat(4,minmax(0,1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 17px;
 }
 
@@ -809,7 +830,7 @@ nav a:hover {
 
 .tip-card:hover {
     transform: translateY(-6px);
-    box-shadow: 0 10px 25px rgba(18,59,80,.1);
+    box-shadow: 0 10px 25px rgba(18, 59, 80, .1);
 }
 
 .tip-card span {
@@ -831,7 +852,7 @@ nav a:hover {
 
 .best-time-section {
     background:
-        linear-gradient(90deg,rgba(14,45,53,.92),rgba(14,45,53,.7)),
+        linear-gradient(90deg, rgba(14, 45, 53, .92), rgba(14, 45, 53, .7)),
         url("https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=1800&q=85") center/cover no-repeat;
     color: white;
     text-align: center;
@@ -849,13 +870,13 @@ nav a:hover {
 .best-time-content h2 {
     margin-bottom: 20px;
     color: white;
-    font-family: Georgia,serif;
-    font-size: clamp(35px,4.5vw,55px);
+    font-family: Georgia, serif;
+    font-size: clamp(35px, 4.5vw, 55px);
 }
 
-.best-time-content > p:not(.eyebrow) {
+.best-time-content>p:not(.eyebrow) {
     margin: 0 auto 28px;
-    color: rgba(255,255,255,.9);
+    color: rgba(255, 255, 255, .9);
     font-size: 17px;
     line-height: 1.9;
 }
@@ -928,13 +949,13 @@ footer {
     }
 
     .destination-grid {
-        grid-template-columns: repeat(2,minmax(0,1fr));
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     .food-grid,
     .culture-grid,
     .tips-grid {
-        grid-template-columns: repeat(2,minmax(0,1fr));
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     .weather-panel {
@@ -942,7 +963,7 @@ footer {
     }
 
     .footer-content {
-        grid-template-columns: repeat(2,minmax(0,1fr));
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
 
@@ -1013,7 +1034,7 @@ footer {
         font-size: 32px;
     }
 
-    .section-heading > p:last-child {
+    .section-heading>p:last-child {
         font-size: 15px;
     }
 
@@ -1027,7 +1048,7 @@ footer {
         font-size: 46px;
     }
 
-    .hero-content > p:not(.eyebrow) {
+    .hero-content>p:not(.eyebrow) {
         font-size: 16px;
     }
 
@@ -1076,7 +1097,7 @@ footer {
     }
 
     .weather-details {
-        grid-template-columns: repeat(2,minmax(0,1fr));
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     .weather-main {
@@ -1088,7 +1109,7 @@ footer {
         grid-row: 1 / span 2;
     }
 
-    .weather-main > div:last-child {
+    .weather-main>div:last-child {
         grid-column: 1 / -1;
     }
 

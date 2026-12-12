@@ -1,3 +1,4 @@
+
 const searchInput = document.getElementById("destinationSearch");
 const searchButton = document.getElementById("searchBtn");
 
@@ -163,19 +164,21 @@ function searchDestinations() {
     });
 }
 
-searchButton.addEventListener("click", searchDestinations);
+if (searchButton && searchInput) {
+    searchButton.addEventListener("click", searchDestinations);
 
-searchInput.addEventListener("keydown", function (event) {
-    if (event.key === "Enter") {
-        searchDestinations();
-    }
-});
+    searchInput.addEventListener("keydown", function (event) {
+        if (event.key === "Enter") {
+            searchDestinations();
+        }
+    });
+}
 
 const budgetInput = document.getElementById("budgetAmount");
 const budgetResults = document.getElementById("budgetResults");
 const budgetButton = document.getElementById("budgetBtn");
 
-if (budgetButton) {
+if (budgetButton && budgetInput && budgetResults) {
     budgetButton.addEventListener("click", function () {
         const amount = Number(budgetInput.value.trim());
 
@@ -214,18 +217,15 @@ if (budgetButton) {
     });
 }
 
-const styleCards = document.querySelectorAll(".style-card");
+const styleCards = document.querySelectorAll(".style-card[data-style]");
 
 styleCards.forEach(function (card) {
     card.addEventListener("click", function () {
-        styleCards.forEach(function (item) {
-            item.classList.remove("selected-style");
-        });
+        const selectedStyle = card.dataset.style;
 
-        card.classList.add("selected-style");
-
-        const selectedStyle = card.querySelector("h3").textContent;
-        alert("Your selected travel style is: " + selectedStyle);
+        if (selectedStyle) {
+            window.location.href = "travel-style.html?style=" + encodeURIComponent(selectedStyle);
+        }
     });
 });
 
@@ -233,13 +233,12 @@ const reviewForm = document.getElementById("reviewForm");
 const reviewContainer = document.querySelector(".review-container");
 const reviewMessage = document.getElementById("reviewMessage");
 
-if (reviewForm) {
+if (reviewForm && reviewContainer && reviewMessage) {
     reviewForm.addEventListener("submit", function (event) {
         event.preventDefault();
 
         const name = document.getElementById("reviewName").value.trim();
         const review = document.getElementById("reviewText").value.trim();
-
         const selectedRating = document.querySelector('input[name="rating"]:checked');
 
         if (!selectedRating) {
@@ -294,89 +293,114 @@ if ("IntersectionObserver" in window) {
     });
 }
 
-//Travel Guide
-
-async function loadTravelGuideCards() {  //async allows us to await since json file takes time to load so we wait before we use its data
+async function loadTravelGuideCards() {
     try {
-        let response = await fetch("TravelGuideCards.json");  //fetch sends a retrieve request for json file
-        if (!response.ok) { //retrieval unsuccessful then,
+        const response = await fetch("TravelGuideCards.json");
+
+        if (!response.ok) {
             throw new Error("HTTP Error: " + response.status);
         }
-        let cards = await response.json(); //reads body of response and parses json text into js
-        const guideContainer = document.getElementById("guide-container")
 
-        cards.forEach(guide => {
-            guideContainer.innerHTML += `
-    <article class="guide-card">
-                <img src="${guide.image}" alt="">
-                <h3>${guide.title}</h3>
-                <p>${guide.description}</p>
-                <a href="travelGuide.html" onclick="openGuide('${guide.id}')">Read More</a>
-            </article>
-    `
-        })
+        const cards = await response.json();
+        const guideContainer = document.getElementById("guide-container");
 
+        if (!guideContainer) {
+            return;
+        }
 
+        cards.forEach(function (guide) {
+            const card = document.createElement("article");
+            card.className = "guide-card";
+
+            const image = document.createElement("img");
+            image.src = guide.image;
+            image.alt = guide.title;
+            image.loading = "lazy";
+
+            const title = document.createElement("h3");
+            title.textContent = guide.title;
+
+            const description = document.createElement("p");
+            description.textContent = guide.description;
+
+            const link = document.createElement("a");
+            link.href = "travelGuide.html";
+            link.textContent = "Read More";
+
+            link.addEventListener("click", function () {
+                localStorage.setItem("selectedGuide", guide.id);
+            });
+
+            card.appendChild(image);
+            card.appendChild(title);
+            card.appendChild(description);
+            card.appendChild(link);
+
+            guideContainer.appendChild(card);
+        });
     } catch (error) {
-        console.error(error);
+        console.error("Could not load travel guides:", error);
     }
 }
 
-function openGuide(guideId) {
-    localStorage.setItem("selectedGuide", guideId)
-}
+loadTravelGuideCards();
 
-loadTravelGuideCards()
+const featuredContainer = document.getElementById("featuredExperiences");
 
-//Travel Guide
-//Travel Guide
+async function loadFeaturedExperiences() {
+    if (!featuredContainer) {
+        return;
+    }
 
-//Featured Experiences created by Jad
-let featuredContainer = document.getElementById("featuredExperiences")
-let allExperiences = []
+    try {
+        const response = await fetch("data/experiences.json");
 
-async function loadFeaturedExperiences(){
-    if (!featuredContainer) return;
-
-    try{
-        let response = await fetch("data/experiences.json")
-
-        if(!response.ok){
-            throw new Error("HTTP Error: " + response.status)
+        if (!response.ok) {
+            throw new Error("HTTP Error: " + response.status);
         }
 
-        let data = await response.json();
-        let featuredData = data.filter((exp)=> exp.featured).slice(0,6);
+        const data = await response.json();
+        const featuredData = data.filter(function (experience) {
+            return experience.featured;
+        }).slice(0, 6);
 
-        if(featuredData.length === 0){
-            featuredContainer.innerHTML = "<p>No featured experiences available.</p>"
+        if (featuredData.length === 0) {
+            featuredContainer.innerHTML = "<p>No featured experiences available.</p>";
             return;
         }
 
         featuredContainer.innerHTML = "";
-        featuredData.forEach((exp)=>{
-            featuredContainer.appendChild(createFeaturedCard(exp));
-        })
+
+        featuredData.forEach(function (experience) {
+            featuredContainer.appendChild(createFeaturedCard(experience));
+        });
+    } catch (error) {
+        console.error("Could not load featured experiences:", error);
+        featuredContainer.innerHTML = "<p>Featured experiences could not be loaded.</p>";
     }
-    catch (error) {
-    console.error(error);
-    showStatus("Could not load featured experiences. " + error.message, "danger");
-  }
 }
 
-function createFeaturedCard(exp) {
-  let card = document.createElement("a");
-  card.className = "experience-card";
-  card.href = `experienceDetails.html?id=${exp.id}`;
+function createFeaturedCard(experience) {
+    const card = document.createElement("a");
+    card.className = "experience-card";
+    card.href = "experienceDetails.html?id=" + encodeURIComponent(experience.id);
 
-  card.innerHTML = `
-    <img src="${exp.image}" alt="${exp.title}">
-    <h3>${exp.title}</h3>
-    <p>${exp.shortDescription}</p>
-  `;
+    const image = document.createElement("img");
+    image.src = experience.image;
+    image.alt = experience.title;
+    image.loading = "lazy";
 
-  return card;
+    const title = document.createElement("h3");
+    title.textContent = experience.title;
+
+    const description = document.createElement("p");
+    description.textContent = experience.shortDescription;
+
+    card.appendChild(image);
+    card.appendChild(title);
+    card.appendChild(description);
+
+    return card;
 }
 
 loadFeaturedExperiences();
-// Featured Experiences

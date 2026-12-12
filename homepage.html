@@ -8,45 +8,48 @@
     <link rel="stylesheet" href="homepagestyle.css">
     <script src="travelGuide.js" defer></script>
     <script src="homepagescript.js" defer></script>
-
 </head>
 
 <body>
-    <header>
+ <header>
         <div class="logo">
-            <a href="homepage.html"><img src="images\TripFolioGo Travel Logo (1).png" alt="TripFolioGo Logo"
-                    class="header-logo"></a>
+            <a href="homepage.html">
+                <img src="images/TripFolioGo Travel Logo (1).png"
+                    alt="TripFolioGo Logo" class="header-logo">
+            </a>
         </div>
+
         <nav>
             <ul>
                 <li><a href="homepage.html">Home</a></li>
                 <li><a href="#destinations">Explore Destinations</a></li>
                 <li><a href="#experiences">Experiences</a></li>
                 <li><a href="#guides">Travel Guides</a></li>
-                <li><a href="travelEssentials.html">Travel Essentials</a></li>
                 <li><a href="language-dictionary.html">Language Dictionaries</a></li>
                 <li><a href="about.html">About Us</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
+
         <div class="account">
             <a href="login.html">Login</a>
         </div>
     </header>
 
+
     <section class="hero">
         <div class="hero-content">
             <h1>Your Adventure Starts Here!</h1>
-            <p> Discover amazing destinations, explore new cultures, and plan your perfect trip </p>
-            <a href="#destinations" class="btn" id="exploreBtn">Explore Destinations </a>
+            <p>Discover amazing destinations, explore new cultures, and plan your perfect trip</p>
+
+            <a href="#destinations" class="btn" id="exploreBtn">Explore Destinations</a>
+
             <div class="search-bar">
                 <input type="text" id="destinationSearch" placeholder="Where is your destination?">
                 <button type="button" class="btn" id="searchBtn">Search</button>
             </div>
 
-
             <div class="budget-filter">
-
                 <div class="budget-heading">
                     <h3>What's Your Travel Budget?</h3>
                     <p>Enter your budget and discover the travel style that suits you.</p>
@@ -64,51 +67,55 @@
                 <button type="button" class="budget-btn" id="budgetBtn">
                     Find My Destination →
                 </button>
-                <div id="budgetResults" class="budget-results"></div>
 
+                <div id="budgetResults" class="budget-results"></div>
             </div>
         </div>
     </section>
+
     <section id="destinations" class="destinations">
         <h2>Popular Destinations</h2>
         <p>Explore some of the world's most beautiful places</p>
+
         <div class="destination-container" id="destinationCarousel">
             <div class="destination-card">
-                <img src="images/LebanonPic.jpg" alt="">
+                <img src="images/LebanonPic.jpg" alt="Lebanon">
                 <h3>Lebanon</h3>
                 <p>Discover coastal beauty, mountain escapes, and vibrant culture.</p>
                 <a href="">Explore More</a>
             </div>
 
             <div class="destination-card">
-                <img src="images/greece-travelguide-santori.webp" alt="">
+                <img src="images/greece-travelguide-santori.webp" alt="Greece">
                 <h3>Greece</h3>
                 <p>Explore sunlit islands, crystal-clear waters, and rich history.</p>
-                <a href="">Explore More</a>
+                <a href="greece.html">Explore More</a>
             </div>
+
             <div class="destination-card">
-                <img src="images/Abercrombie-Kent-Italy-Luxury-Travel-1.jpg" alt="">
+                <img src="images/Abercrombie-Kent-Italy-Luxury-Travel-1.jpg" alt="Italy">
                 <h3>Italy</h3>
                 <p>A timeless escape filled with art, romance, and unforgettable flavors.</p>
-                <a href="">Explore More</a>
+                <a href="italy.html">Explore More</a>
             </div>
 
             <div class="destination-card">
-                <img src="images/Tokyo4.avif" alt="">
+                <img src="images/Tokyo4.avif" alt="Japan">
                 <h3>Japan</h3>
-                <p> Where ancient traditions meet futuristic city life.</p>
+                <p>Where ancient traditions meet futuristic city life.</p>
                 <a href="">Explore More</a>
             </div>
 
             <div class="destination-card">
-                <img src="images/Malysia.jpg" alt="">
-                <h3>Malysia</h3>
+                <img src="images/Malysia.jpg" alt="Malaysia">
+                <h3>Malaysia</h3>
                 <p>Discover a tropical paradise with crystal-clear waters, white sandy beaches, and stunning island
                     views.</p>
                 <a href="">Explore More</a>
             </div>
+
             <div class="destination-card">
-                <img src="images/GreatWallOfChina.jpg" alt="">
+                <img src="images/GreatWallOfChina.jpg" alt="China">
                 <h3>China</h3>
                 <p>Discover ancient wonders, breathtaking landscapes, and a rich culture filled with unforgettable
                     experiences.</p>
@@ -119,124 +126,132 @@
 
     <section id="travel-style" class="travel-style">
         <h2>Explore by Travel Style</h2>
+        <p>Choose the type of trip you love and discover destinations that match your interests.</p>
+
         <div class="style-container">
-            <div class="style-card">
+            <a class="style-card" href="travel-style.html?style=beach" data-style="beach">
                 <span>🏖️</span>
-                <h3>Beach & Relaxation</h3>
-            </div>
+                <h3>Beach &amp; Relaxation</h3>
+                <p>Discover tropical islands and beautiful coastlines.</p>
+            </a>
 
-            <div class="style-card">
+            <a class="style-card" href="travel-style.html?style=adventure" data-style="adventure">
                 <span>🏔️</span>
-                <h3>Adventure & Nature</h3>
-            </div>
+                <h3>Adventure &amp; Nature</h3>
+                <p>Explore mountains, wildlife, and natural wonders.</p>
+            </a>
 
-            <div class="style-card">
+            <a class="style-card" href="travel-style.html?style=history" data-style="history">
                 <span>🏛️</span>
-                <h3>History & Culture</h3>
-            </div>
+                <h3>History &amp; Culture</h3>
+                <p>Visit historical landmarks and discover traditions.</p>
+            </a>
 
-            <div class="style-card">
+            <a class="style-card" href="travel-style.html?style=shopping" data-style="shopping">
                 <span>🛍️</span>
-                <h3>Shopping & City Life</h3>
-            </div>
+                <h3>Shopping &amp; City Life</h3>
+                <p>Experience exciting cities and shopping destinations.</p>
+            </a>
 
-            <div class="style-card">
+            <a class="style-card" href="travel-style.html?style=romantic" data-style="romantic">
                 <span>❤️</span>
                 <h3>Romantic Getaways</h3>
-            </div>
+                <p>Find beautiful destinations for romantic escapes.</p>
+            </a>
 
-            <div class="style-card">
+            <a class="style-card" href="travel-style.html?style=food" data-style="food">
                 <span>🍽️</span>
-                <h3>Food & Gastronomy</h3>
-            </div>
+                <h3>Food &amp; Gastronomy</h3>
+                <p>Taste authentic cuisines and discover local dishes.</p>
+            </a>
 
-            <div class="style-card">
+            <a class="style-card" href="travel-style.html?style=family" data-style="family">
                 <span>👨‍👩‍👧</span>
                 <h3>Family Holidays</h3>
-            </div>
+                <p>Enjoy exciting activities and memorable family trips.</p>
+            </a>
 
-            <div class="style-card">
+            <a class="style-card" href="travel-style.html?style=nightlife" data-style="nightlife">
                 <span>🌙</span>
                 <h3>Nightlife</h3>
-            </div>
-
+                <p>Discover vibrant cities and exciting entertainment.</p>
+            </a>
         </div>
     </section>
-    
+
     <section id="experiences" class="experiences">
         <h2>Featured Experiences</h2>
-        <div class="experience-container" id = "featuredExperiences"> <!-- id added by Jad -->
-            <!-- cards deleted by Jad in order to implement json -->
-        </div>
-        <a href="experiences.html" class = "btn" id = "more-experiences">Explore More →</a> <!--Anchor added by Jad. anchor btn that takes u to all experiences page -->
+        <div class="experience-container" id="featuredExperiences"></div>
+        <a href="experiences.html" class="btn" id="more-experiences">Explore More →</a>
     </section>
 
     <section id="guides" class="guides">
         <div id="guide-container">
-            <h2>Travel Guides & Tips</h2>
+            <h2>Travel Guides &amp; Tips</h2>
         </div>
     </section>
 
     <section id="about" class="chooseUs">
         <h2>Why Choose Us?</h2>
+
         <div class="benefits">
             <div class="benefit">
                 <h3>Easy Trip Planning</h3>
                 <p>Find everything you need in one place</p>
             </div>
+
             <div class="benefit">
                 <h3>Discover New Places</h3>
                 <p>Explore destinations around the world</p>
             </div>
+
             <div class="benefit">
                 <h3>Useful Travel Information</h3>
                 <p>Get helpful information before your journey</p>
             </div>
+
             <div class="benefit">
                 <h3>Travel Your Way</h3>
                 <p>Discover trips based on your interests</p>
             </div>
         </div>
     </section>
+
     <section id="reviews" class="reviews">
         <h2>What Our Visitors Say</h2>
+
         <div class="review-container">
             <div class="review-card">
                 <h3>Sarah M.</h3>
                 <p class="stars">★★★★★</p>
-                <p>
-                    This website made planning my trip
-                    so easy. Highly recommended!
-                </p>
+                <p>This website made planning my trip so easy. Highly recommended!</p>
             </div>
 
             <div class="review-card">
                 <h3>James T.</h3>
                 <p class="stars">★★★★★</p>
-                <p>
-                    Amazing travel guides and beautiful
-                    destination ideas!
-                </p>
+                <p>Amazing travel guides and beautiful destination ideas!</p>
             </div>
 
             <div class="review-card">
                 <h3>Emma L.</h3>
                 <p class="stars">★★★★★</p>
-                <p>
-                    I found the perfect vacation spot.
-                    Thank you!
-                </p>
+                <p>I found the perfect vacation spot. Thank you!</p>
             </div>
         </div>
+
         <div class="footer-links">
             <h3>Feedback</h3>
+
             <div class="add-review">
                 <h2>Share Your Experience</h2>
-                <p>Have you enjoyed exploring Website Name?
-                    We would love to hear your thoughts!</p>
+                <p>Have you enjoyed exploring TripFolioGo? We would love to hear your thoughts!</p>
+
                 <form id="reviewForm">
                     <input type="text" id="reviewName" placeholder="Your Name" required>
+
                     <label>Rate Your Experience:</label>
+
                     <div class="rating-stars">
                         <input type="radio" name="rating" value="5" id="star5">
                         <label for="star5">★</label>
@@ -252,14 +267,16 @@
 
                         <input type="radio" name="rating" value="1" id="star1">
                         <label for="star1">★</label>
-                    </div> <textarea id="reviewText" placeholder="Write your review here..." required></textarea>
+                    </div>
+
+                    <textarea id="reviewText" placeholder="Write your review here..." required></textarea>
                     <button type="submit">Submit Review</button>
                 </form>
+
                 <p id="reviewMessage"></p>
             </div>
         </div>
     </section>
-
     <footer>
         <div class="footer-content">
 
@@ -286,8 +303,8 @@
 
             <div class="footer-links">
                 <h3>Legal</h3>
-                <a href="#" onclick="document.getElementById('privacy').showModal(); return false;">Privacy Policy</a>
-                <a href="#" onclick="document.getElementById('terms').showModal(); return false;">Terms & Conditions</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
             </div>
 
         </div>
@@ -297,12 +314,13 @@
         </div>
     </footer>
 
-
     <dialog id="privacy">
         <form method="dialog">
             <button class="close-btn">×</button>
         </form>
+
         <h2>Privacy Policy</h2>
+
         <h3>1. Purpose of the Website</h3>
         <p>
             TripFolioGo provides travel-planning information and tools, including
@@ -317,7 +335,6 @@
             or use website content for commercial purposes without permission.
         </p>
 
-    
         <h3>3. Personal Checklists and Saved Information</h3>
         <p>
             TripFolioGo allows users to create, customize, and manage personal
@@ -327,29 +344,28 @@
         </p>
     </dialog>
 
-
-
     <dialog id="terms">
         <form method="dialog">
             <button class="close-btn">×</button>
         </form>
 
-        <h2>Terms & Conditions</h2>
+        <h2>Terms &amp; Conditions</h2>
 
         <h3>1. Purpose of the Website</h3>
         <p>
-            TripFolioGo is a travel-planning website designed to help users organize their trips and discover useful travel information. 
-            Our features include destination exploration, travel guides, travel essentials checklists, language dictionaries, and travel recommendations.
+            TripFolioGo is a travel-planning website designed to help users organize
+            their trips and discover useful travel information. Our features include
+            destination exploration, travel guides, travel essentials checklists,
+            language dictionaries, and travel recommendations.
         </p>
 
         <h3>2. User Responsibilities</h3>
         <p>
             Users agree to use TripFolioGo responsibly and for lawful purposes.
             They are responsible for checking their travel documents, visa requirements,
-            and entry regulations before traveling. Users should also verify prices and,
-            availability directly with service providers.
+            and entry regulations before traveling. Users should also verify prices
+            and availability directly with service providers.
         </p>
-
 
         <h3>3. Limitation of Responsibility</h3>
         <p>
@@ -358,10 +374,7 @@
             changes in travel regulations, or losses resulting from reliance on
             information provided on the website or services offered by third parties.
         </p>
-
-
     </dialog>
-
 </body>
 
 </html>

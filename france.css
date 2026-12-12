@@ -116,26 +116,47 @@ nav a {
     font-size: 16px;
     font-weight: 600;
     color: var(--deep-blue);
-    transition: 0.3s;
+    transition: .3s ease;
 }
 
-nav a:hover {
+nav a:hover,
+nav a.active {
     color: var(--ocean-teal);
 }
 
 .account a {
+    display: inline-block;
     background: rgba(18, 59, 80, 0.9);
     color: white;
     padding: 11px 23px;
     border-radius: 25px;
     font-size: 14px;
-    transition: 0.3s;
+    transition: .3s;
 }
 
 .account a:hover {
     background: var(--ocean-teal);
     transform: translateY(-3px);
 }
+
+.btn {
+    display: inline-block;
+    padding: 14px 29px;
+    border: none;
+    border-radius: 25px;
+    background: var(--deep-blue);
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: var(--ocean-teal);
+    transform: translateY(-3px);
+}
+
 
 .hero {
     height: 690px;
