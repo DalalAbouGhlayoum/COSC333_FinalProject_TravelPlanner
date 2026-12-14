@@ -93,3 +93,7 @@ if(savedSearch !== null){
 
 
 loadExperiences();
+
+function openDialog(id) {
+    document.getElementById(id).showModal();
+}
