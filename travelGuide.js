@@ -84,5 +84,9 @@ function openRelatedGuide(guideId) {
 
 loadGuides()
 
+function openDialog(id) {
+    document.getElementById(id).showModal();
+}
+
 
 

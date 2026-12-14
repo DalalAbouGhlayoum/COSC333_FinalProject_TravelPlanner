@@ -349,5 +349,9 @@ cardsContainer.addEventListener("change", event => { // event is an object that 
 
 loadEssentials();
 
+function openDialog(id) {
+    document.getElementById(id).showModal();
+}
+
 
 
