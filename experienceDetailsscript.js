@@ -74,3 +74,7 @@ async function loadExperienceDetails() {
 }
 
 loadExperienceDetails();
+
+function openDialog(id) {
+    document.getElementById(id).showModal();
+}
