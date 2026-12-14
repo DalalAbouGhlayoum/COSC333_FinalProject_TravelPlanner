@@ -378,3 +378,7 @@ function createFeaturedCard(exp) {
 
 loadFeaturedExperiences();
 // Featured Experiences
+
+function openDialog(id) {
+    document.getElementById(id).showModal();
+}

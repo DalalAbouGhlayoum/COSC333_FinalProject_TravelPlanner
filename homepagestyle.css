@@ -1021,7 +1021,7 @@ footer {
 dialog {
     width: 50%;
     max-width: 700px;
-    max-height: 85vh;
+    max-height: 85vh;   
     overflow-y: auto;
     margin: auto;
     padding: 30px;
