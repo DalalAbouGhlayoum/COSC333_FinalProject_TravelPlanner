@@ -1,0 +1,46 @@
+@media (max-width: 1200px) {
+    .experiences .experience-container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .experiences .experience-card {
+        flex: 0 0 48%;
+        max-width: 48%;
+    }
+
+    .experience-container > p {
+        flex: 0 0 100%;
+        text-align: center;
+    }
+
+    .experience-card img {
+        width: 100%;
+        object-fit: cover;
+    }
+}
+
+@media (max-width: 700px) {
+    .experiences .experience-card {
+        flex-basis: 100%;
+        max-width: 100%;
+    }
+
+    .search-bar {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .search-bar input {
+        width: 100%;
+    }
+
+    dialog {
+        width: 92vw;
+        max-height: 85vh;
+        padding: 18px;
+    }
+}

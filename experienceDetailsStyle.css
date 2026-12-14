@@ -69,8 +69,33 @@
   margin-top: 10px;
 }
 
+@media (max-width: 1200px) {
+    .detail-page {
+        padding: 0 5%;
+    }
+
+    .detail-image {
+        max-height: 380px;
+    }
+}
+
 @media (max-width: 700px) {
-  #experienceDetail .schedule-item {
-      flex-wrap: wrap;
-  }
+    .detail-page {
+        margin: 20px auto;
+    }
+
+    .detail-image {
+        max-height: 240px;
+        margin-bottom: 18px;
+    }
+
+    .detail-title {
+        font-size: 26px;
+        line-height: 1.25;
+    }
+
+    .schedule-item {
+        flex-direction: column;
+        gap: 6px;
+    }
 }
